@@ -1,7 +1,7 @@
 // Chapter 7: System Analysis and Design
 const { d, P, H1, H2, H3, H4, bullets, numbered, T, F, Frow, table, caption } = require('./h.js');
 const R1 = '/tmp/claude-0/s/247347489629/scratchpad/rep/img1/';
-const MM = '/tmp/claude-0/s/247347489629/scratchpad/mmd/out/';
+const MM = '/tmp/claude-0/s/247347489629/scratchpad/dio/png/';
 const UM = '/home/user/autism_audiobook/deliverables/user_manual/img/';
 
 // FYP 1 style use case description table
@@ -55,7 +55,7 @@ function ch7() {
   add(H2('7.4 Use Case Diagram'));
   add(P('Figure 7.1 is the AP1 use case diagram for modules M1 to M7, which is still valid. Figure 7.2 shows the use cases of the modules added under this subtitle in AP2 (M10 to M13). The use cases of M8 and M9 are described in the Composing Song report and listed in Table 7.3.'));
   add(F(7, R1 + 'i-052-015.png', 'Use case diagram of the AP1 modules (M1 to M7).', 5.2, 5));
-  add(F(7, MM + 'usecase.png', 'Use case diagram of the AP2 modules M10 to M13.', 3.3, 8.6));
+  add(F(7, MM + 'usecase.png', 'Use case diagram of the AP2 modules M10 to M13.', 5.4, 8.5));
 
   add(H2('7.5 Use Case Descriptions'));
   add(P('The AP1 use cases UC-1 to UC-11 are kept, with two changes: UC-6 Generate Audiobook from Text is refined as UC4.1, and UC-10 Analyse Listening Behaviour moved to M12 as UC12.2 View smart tips. Their full descriptions are in the AP1 report. Table 7.3 lists every use case added in AP2, and Section 7.5.1 gives full descriptions of the use cases built under this subtitle, in the same template as AP1.'));
@@ -279,41 +279,42 @@ function ch7() {
   add(P('The interface follows the design rules from Chapter 4: one illustration per page, a pastel palette, rounded cards, large targets of at least 48 dp, the same taskbar position on every screen, and slow fades. The caregiver screens hold more information but use the same style, so a caregiver and child see one consistent app.'));
 
   add(H2('7.9 Class Diagram (Structural Model)'));
-  add(P('Figure 7.8 is the AP1 class diagram. Figure 7.9 shows the classes added or changed in AP2: the community classes (Friendship, Conversation, Message, HubPost, CommunityInvite), the adaptive-settings classes (AiSuggestion, TipLearning, TipOutcome) and the service classes that hold the algorithms (SettingsAdvisor, TipLearner, BookRecommender, GeminiService). Audiobook gained a visibility field and the methods visibleTo, openableBy and editableBy, which every endpoint uses to decide who may see, open or change a book.'));
+  add(P('Figure 7.8 is the AP1 class diagram. The classes added or changed in AP2 are shown in two diagrams so they can be read at page size. Figure 7.9 shows the community classes (CommunityInvite, Friendship, ContactSetting, Conversation, Message, HubPost, HubReaction, HubComment). Figure 7.10 shows the personalisation classes (ChildProfile, ChildSettings, ListeningHistory with the new session signals, MusicTasteCount, AiSuggestion, TipLearning, TipOutcome) and the service classes that hold the algorithms (SettingsAdvisor, TipLearner, BookRecommender, GeminiService). Audiobook gained a visibility field and the methods visibleTo, openableBy and editableBy, which every endpoint uses to decide who may see, open or change a book.'));
   add(F(7, R1 + 'i-079-027.png', 'AP1 class diagram of the AI-powered audiobook system.', 5.8, 5));
-  add(F(7, MM + 'classes.png', 'AP2 class diagram: community, adaptive settings and recommendation classes.', 5.2, 8.5));
+  add(F(7, MM + 'classes_comm.png', 'AP2 class diagram: community classes (M10).', 6.2, 7.5));
+  add(F(7, MM + 'classes_pers.png', 'AP2 class diagram: personalisation, adaptive settings and recommendation classes (M12, M13).', 6.2, 7.5));
 
   add(H2('7.10 Sequence Diagram (Behavioral Model)'));
-  add(P('Figures 7.10 to 7.20 are the AP1 sequence diagrams for UC-1 to UC-11. Figures 7.21 to 7.24 show the main AP2 flows of this subtitle. They follow the real API routes of the deployed backend.'));
+  add(P('Figures 7.11 to 7.21 are the AP1 sequence diagrams for UC-1 to UC-11. Figures 7.22 to 7.25 show the main AP2 flows of this subtitle. They follow the real API routes of the deployed backend.'));
   const uc1 = ['UC-1 Register Caregiver Account', 'UC-2 Login with PIN', 'UC-3 Manage Child Profile', 'UC-4 Configure Personalisation Settings', 'UC-5 Upload Story Content', 'UC-6 Generate Audiobook from Text', 'UC-7 Browse Content Library', 'UC-8 Play Audiobook', 'UC-9 View Listening Report', 'UC-10 Analyse Listening Behaviour (now UC12.2)', 'UC-11 Choose Background Music'];
   const seqImgs = ['i-080-028', 'i-080-029', 'i-081-030', 'i-081-031', 'i-082-032', 'i-082-033', 'i-083-034', 'i-083-035', 'i-084-036', 'i-084-037', 'i-085-038'];
   seqImgs.forEach((f, i) => add(F(7, R1 + f + '.png', 'Sequence diagram of ' + uc1[i] + '.', 5.6, 3.6)));
-  add(F(7, MM + 'seq_join.png', 'Sequence diagram of UC10.1 Join the community and invite a family.', 6.2, 5));
-  add(F(7, MM + 'seq_share.png', 'Sequence diagram of UC10.4 and UC10.5 Share a book and save a copy.', 6.2, 5));
-  add(F(7, MM + 'seq_tips.png', 'Sequence diagram of UC12.2 to UC12.4 View, apply or skip smart tips.', 6.3, 6.5));
-  add(F(7, MM + 'seq_recs.png', 'Sequence diagram of UC13.2 and UC13.3 Recommendations and Today\'s pick.', 6.0, 6.5));
+  add(F(7, MM + 'seq_join.png', 'Sequence diagram of UC10.1 Join the community and invite a family.', 6.2, 7.2));
+  add(F(7, MM + 'seq_share.png', 'Sequence diagram of UC10.4 and UC10.5 Share a book and save a copy.', 6.2, 7.2));
+  add(F(7, MM + 'seq_tips.png', 'Sequence diagram of UC12.2 to UC12.4 View, apply or skip smart tips.', 6.3, 7.6));
+  add(F(7, MM + 'seq_recs.png', 'Sequence diagram of UC13.2 and UC13.3 Recommendations and Today\'s pick.', 6.2, 7));
 
   add(H2('7.11 Entity Relationship Diagram (Data Model)'));
-  add(P('Figure 7.25 is the AP1 ERD. In AP2 the database grew to 49 migrations. Figure 7.26 shows the core and adaptive tables (listening history with the new session signals, AI suggestions, tip learning, tip outcomes and music taste counts), and Figure 7.27 shows the community tables. All business tables use UUID primary keys, and deleting an account cascades to its children, books and community data.'));
+  add(P('Figure 7.26 is the AP1 ERD. In AP2 the database grew to 49 migrations. Figure 7.27 shows the core and adaptive tables (listening history with the new session signals, AI suggestions, tip learning, tip outcomes and music taste counts), and Figure 7.28 shows the community tables. All business tables use UUID primary keys, and deleting an account cascades to its children, books and community data.'));
   add(F(7, R1 + 'i-086-039.png', 'AP1 entity relationship diagram.', 4.6, 5.5));
-  add(F(7, MM + 'erd_core.png', 'AP2 ERD: core, adaptive settings and music taste tables.', 6.3, 4.5));
+  add(F(7, MM + 'erd_core.png', 'AP2 ERD: core, adaptive settings and music taste tables.', 6.3, 5.5));
   add(F(7, MM + 'erd_comm.png', 'AP2 ERD: community tables.', 6.3, 3.5));
 
   add(H2('7.12 Component Diagram (Architecture Design - Logical View)'));
-  add(P('Figure 7.28 is the AP1 component diagram. It still describes the main components; AP2 added the community, insights and recommendation components shown in the architecture diagram (Figure 6.1).'));
+  add(P('Figure 7.29 is the AP1 component diagram. It still describes the main components; AP2 added the community, insights and recommendation components shown in the architecture diagram (Figure 6.1).'));
   add(F(7, R1 + 'i-087-040.png', 'Component diagram of the Audiobook for Autism system.', 5, 5.2));
 
   add(H2('7.13 Activity Diagram (Architecture Design - Dynamic View)'));
-  add(P('Figure 7.29 is the AP1 activity diagram of the main caregiver and child journey. Figure 7.30 shows the learning loop of M12: each session adds evidence, each time the user opens Insights the system checks earlier tips, finds new candidates, ranks them, and learns from the user\'s choice.'));
+  add(P('Figure 7.30 is the AP1 activity diagram of the main caregiver and child journey. Figure 7.31 shows the learning loop of M12: each session adds evidence, each time the user opens Insights the system checks earlier tips, finds new candidates, ranks them, and learns from the user\'s choice.'));
   add(F(7, R1 + 'i-088-041.png', 'Activity diagram of the caregiver and child journey (AP1).', 4.4, 6));
-  add(F(7, MM + 'activity.png', 'Activity diagram of the smart-tip learning loop (M12).', 3.4, 8.6));
+  add(F(7, MM + 'activity.png', 'Activity diagram of the smart-tip learning loop (M12).', 6.0, 8.5));
 
   add(H2('7.14 Deployment Diagram (Architecture Design - Deployment View)'));
-  add(P('In AP1 the backend ran on a local XAMPP server. Figure 7.31 shows the AP2 deployment: the Android app talks over HTTPS to a Railway web service that runs the Laravel API, a queue worker and the picture jobs, with a MySQL database and a persistent volume for media.'));
-  add(F(7, MM + 'deployment.png', 'Deployment diagram of the AP2 system on Railway.', 4.5, 4));
+  add(P('In AP1 the backend ran on a local XAMPP server. Figure 7.32 shows the AP2 deployment: the Android app talks over HTTPS to a Railway web service that runs the Laravel API, a queue worker and the picture jobs, with a MySQL database and a persistent volume for media.'));
+  add(F(7, MM + 'deployment.png', 'Deployment diagram of the AP2 system on Railway.', 6.3, 4));
 
   add(H2('7.15 Hierarchical Task Analysis (HTA) Diagram'));
-  add(P('Figure 7.32 is the HTA from AP1 for the main task of listening to an audiobook. In AP2 the child\'s task gained one optional step at the start, "pick today\'s mood", after which the child can open Today\'s pick or the shelf.'));
+  add(P('Figure 7.33 is the HTA from AP1 for the main task of listening to an audiobook. In AP2 the child\'s task gained one optional step at the start, "pick today\'s mood", after which the child can open Today\'s pick or the shelf.'));
   add(F(7, R1 + 'i-090-043.png', 'HTA diagram of the Audiobook for Autism system.', 6.2, 3));
 
   add(H2('7.16 Hardware and Software Specifications'));

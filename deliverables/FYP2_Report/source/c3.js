@@ -8,7 +8,7 @@ const fs = require('fs');
 
 const code = (lines) => lines.map((l, i) => new d.Paragraph({
   children: [new d.TextRun({ text: l || ' ', font: 'Consolas', size: 17 })],
-  shading: { fill: 'F3F3F3', type: d.ShadingType.CLEAR, color: 'auto' },
+  border: Object.assign({ left: { style: d.BorderStyle.SINGLE, size: 4, color: '808080', space: 6 }, right: { style: d.BorderStyle.SINGLE, size: 4, color: '808080', space: 6 } }, i === 0 ? { top: { style: d.BorderStyle.SINGLE, size: 4, color: '808080', space: 4 } } : {}, i === lines.length - 1 ? { bottom: { style: d.BorderStyle.SINGLE, size: 4, color: '808080', space: 4 } } : {}),
   spacing: { after: 0, line: 240 }, keepLines: true, keepNext: i < lines.length - 1,
   indent: { left: 200, right: 200 },
 }));
@@ -69,7 +69,7 @@ function ch8() {
   add(Frow(8, [UM + 'c02_profiles.jpg', UM + 'c03c_bookview.jpg', UM + 'c10_settings.jpg'], 'M2 and M3: child profiles, book view with pages, and per-child settings.', 1.9, 3.6));
 
   add(H3('8.5.2 M10 Community Hub'));
-  add(P('The community is opt-in. A caregiver or teenager joins from the Community tab, which sets is_community_member. Every community endpoint first checks membership, so content is never visible to non-members or signed-out users (NFR16). Families connect in two ways: by searching and sending a friend request, or by an invite code. Invite codes are 8 random upper-case characters, checked for collisions, and can be used once; redeeming one makes the redeemer a member, creates an accepted friendship and opens a direct chat in one step (Figure 7.21).'));
+  add(P('The community is opt-in. A caregiver or teenager joins from the Community tab, which sets is_community_member. Every community endpoint first checks membership, so content is never visible to non-members or signed-out users (NFR16). Families connect in two ways: by searching and sending a friend request, or by an invite code. Invite codes are 8 random upper-case characters, checked for collisions, and can be used once; redeeming one makes the redeemer a member, creates an accepted friendship and opens a direct chat in one step (Figure 7.22).'));
   add(P('Chats are conversations with participants, so one table supports both direct and group chats. Each participant row stores when that person last read the chat, which gives the unread count. A message can carry text, a book or both; a book can only be attached if the sender may open it. The Hub feed shows posts from members, minus anyone the viewer has blocked. Each person can leave a like and one emoji reaction per post (a new emoji replaces the old one), and comments. When an author deletes a post, the shared book is taken back out of the Hub.'));
   add(P('"Save to my library" copies the book and all its pages as a new private book owned by the saver, with source_audiobook_id pointing to the original. Pictures and narration files are reused rather than copied, and the recommender uses the original id so copies of the same book are treated as one book. Saving twice does not make a second copy.'));
   add(Frow(8, [SS + 'fig5_hub_feed.png', SS + 'fig6_friends.png', SS + 'fig7_chat.png', UM + 'c08b_invite.jpg'], 'M10 Community Hub: feed with reactions, friends and requests, chat with a shared book, and invite codes.', 1.5, 3.3));

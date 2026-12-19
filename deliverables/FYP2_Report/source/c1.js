@@ -1,7 +1,7 @@
 // Front matter and Chapters 1-6
 const { d, P, H1, H2, H3, H4, bullets, numbered, T, F, Frow, PB, blank, imgRun } = require('./h.js');
 const R1 = '/tmp/claude-0/s/247347489629/scratchpad/rep/img1/';
-const MM = '/tmp/claude-0/s/247347489629/scratchpad/mmd/out/';
+const MM = '/tmp/claude-0/s/247347489629/scratchpad/dio/png/';
 const C = d.AlignmentType.CENTER;
 
 function cover() {
@@ -19,7 +19,7 @@ function cover() {
     new d.Table({
       width: { size: 4800, type: d.WidthType.DXA }, columnWidths: [2400, 2400], alignment: C,
       rows: [
-        new d.TableRow({ children: ['Members Name', 'Matric No.'].map(t => require('./h.js').cell(t, 2400, { bold: true, fill: 'D9D9D9', center: true })) }),
+        new d.TableRow({ children: ['Members Name', 'Matric No.'].map(t => require('./h.js').cell(t, 2400, { bold: true, center: true })) }),
         new d.TableRow({ children: ['SOH CHANG ZHENG', '23004994'].map(t => require('./h.js').cell(t, 2400, { center: true })) }),
       ],
     }),
@@ -93,7 +93,7 @@ function ch2() {
       ['Sprint 4', '23 Nov to 13 Dec 2026', '15 default storybooks, music taste, cloud deployment, speed and interface fixes, user manual, user acceptance session at the pondok (11 December 2026).'],
       ['Sprint 5', '14 Dec to 27 Dec 2026', 'Review of the testing videos, final fixes, report and final viva.'],
     ], [1.2, 2, 5]),
-    ...F(2, MM + 'gantt.png', 'Academic Project II sprint timeline.', 6.3, 2),
+    ...F(2, MM + 'gantt.png', 'Academic Project II sprint timeline.', 6.3, 2.2),
     H2('2.6 Changes from Academic Project I'),
     P('The main changes made after AP1 are listed below. They come from the AP1 viva, supervisor meetings and the team\'s own review of the prototype.'),
     ...bullets([
@@ -330,7 +330,7 @@ function ch6() {
       ['AI service', 'Gemini API', 'Story writing, page illustrations, TTS narration and tip review, each with a fallback.'],
       ['Hosting', 'Railway', 'Builds from GitHub, runs migrations and the queue worker at start, persistent volume for media, HTTPS.'],
     ], [1.2, 1.6, 4]),
-    ...F(6, MM + 'architecture.png', 'System architecture of the deployed Audiobook for Autism system.', 6.3, 3.5),
+    ...F(6, MM + 'architecture.png', 'System architecture of the deployed Audiobook for Autism system.', 6.3, 3.2),
     H2('6.7 Implementation Tools'),
     ...T(6, 'Implementation tools used in AP2.', ['Layer', 'Tool / library', 'Purpose'], [
       ['Mobile UI', 'Flutter 3, Dart', 'Cross-platform mobile app (Android release build).'],

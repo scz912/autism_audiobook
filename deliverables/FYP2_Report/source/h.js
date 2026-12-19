@@ -87,8 +87,8 @@ function table(headers, rows, cols, o = {}) {
   const widths = cols.map(c => Math.floor(c / sum * total));
   widths[widths.length - 1] += total - widths.reduce((a, b) => a + b, 0);
   const trs = [];
-  if (headers) trs.push(new d.TableRow({ tableHeader: true, cantSplit: true, children: headers.map((h, i) => cell(h, widths[i], { bold: true, fill: o.headFill || 'D9E2F3', size: o.size })) }));
-  rows.forEach(r => trs.push(new d.TableRow({ cantSplit: true, children: r.map((c, i) => cell(c, widths[i], { size: o.size, bold: o.firstBold && i === 0, fill: o.firstFill && i === 0 ? 'F2F2F2' : undefined })) })));
+  if (headers) trs.push(new d.TableRow({ tableHeader: true, cantSplit: true, children: headers.map((h, i) => cell(h, widths[i], { bold: true, size: o.size })) }));
+  rows.forEach(r => trs.push(new d.TableRow({ cantSplit: true, children: r.map((c, i) => cell(c, widths[i], { size: o.size, bold: o.firstBold && i === 0 })) })));
   return new d.Table({ width: { size: total, type: d.WidthType.DXA }, columnWidths: widths, rows: trs });
 }
 // table + caption below (FYP 1 style) + spacer
