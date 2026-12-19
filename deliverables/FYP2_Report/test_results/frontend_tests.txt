@@ -1,0 +1,108 @@
+   Woah! You appear to be trying to run flutter as root.
+   We strongly recommend running the flutter tool without superuser privileges.
+  /
+📎
+00:00 +0: loading frontend/test/audio_safety_test.dart
+00:00 +0: frontend/test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) music is never louder than the ceiling
+00:00 +1: frontend/test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) warns only above the level where music competes with the voice
+00:00 +2: frontend/test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) the recommended level is below the warning and the ceiling
+00:00 +3: frontend/test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) fades last at least 300 ms (NFR5)
+00:00 +4: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
+00:00 +5: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
+00:00 +6: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
+00:00 +7: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
+00:00 +8: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
+00:00 +9: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
+00:00 +10: frontend/test/adaptive_layout_test.dart: marquee: long text rests, then scrolls left and loops
+00:01 +11: frontend/test/adaptive_layout_test.dart: marquee: still with reduced motion
+00:01 +12: frontend/test/adaptive_layout_test.dart: two lines: a title that fits sits still
+00:01 +13: frontend/test/adaptive_layout_test.dart: two lines: a 3-line title scrolls up, rests 1.5s at the end, loops
+00:01 +14: frontend/test/adaptive_layout_test.dart: shelf: spheres clear a 48dp button bar (cups: false)
+00:01 +15: frontend/test/adaptive_layout_test.dart: shelf: spheres clear a 48dp button bar (cups: true)
+00:02 +16: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
+00:02 +17: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
+00:03 +18: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
+00:03 +19: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
+00:03 +20: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
+00:04 +21: frontend/test/guardian_pin_dialog_test.dart: typing the PIN and tapping Exit does not leave a black screen
+00:05 +22: frontend/test/guardian_pin_dialog_test.dart: typing the PIN and tapping Exit does not leave a black screen
+00:05 +23: frontend/test/guardian_pin_dialog_test.dart: typing the PIN and tapping Exit does not leave a black screen
+00:05 +24: frontend/test/guardian_pin_dialog_test.dart: typing the PIN and tapping Exit does not leave a black screen
+00:05 +25: frontend/test/guardian_pin_dialog_test.dart: back while the PIN is checking does not leave a black screen
+00:05 +26: frontend/test/guardian_pin_dialog_test.dart: a wrong PIN keeps the dialog open
+00:11 +27: frontend/test/widget_test.dart: app builds without crashing
+00:11 +28: frontend/test/widget_test.dart: app builds without crashing
+00:11 +29: frontend/test/widget_test.dart: app builds without crashing
+00:11 +30: frontend/test/widget_test.dart: app builds without crashing
+00:11 +31: frontend/test/widget_test.dart: app builds without crashing
+00:11 +32: frontend/test/widget_test.dart: app builds without crashing
+00:11 +33: frontend/test/widget_test.dart: app builds without crashing
+00:11 +34: frontend/test/widget_test.dart: app builds without crashing
+00:11 +35: frontend/test/widget_test.dart: app builds without crashing
+00:11 +36: frontend/test/widget_test.dart: app builds without crashing
+00:11 +37: frontend/test/widget_test.dart: app builds without crashing
+00:12 +38: frontend/test/widget_test.dart: app builds without crashing
+00:12 +39: frontend/test/widget_test.dart: app builds without crashing
+00:12 +40: frontend/test/widget_test.dart: app builds without crashing
+00:12 +41: frontend/test/widget_test.dart: app builds without crashing
+00:12 +42: frontend/test/widget_test.dart: app builds without crashing
+00:12 +43: frontend/test/widget_test.dart: app builds without crashing
+00:12 +44: frontend/test/widget_test.dart: app builds without crashing
+00:12 +45: frontend/test/widget_test.dart: app builds without crashing
+00:12 +46: frontend/test/widget_test.dart: app builds without crashing
+00:12 +47: frontend/test/widget_test.dart: app builds without crashing
+00:12 +48: frontend/test/widget_test.dart: app builds without crashing
+00:12 +49: frontend/test/widget_test.dart: app builds without crashing
+00:12 +50: frontend/test/widget_test.dart: app builds without crashing
+00:12 +51: frontend/test/widget_test.dart: app builds without crashing
+00:12 +52: frontend/test/widget_test.dart: app builds without crashing
+00:12 +53: frontend/test/widget_test.dart: app builds without crashing
+00:12 +54: frontend/test/widget_test.dart: app builds without crashing
+00:12 +55: frontend/test/widget_test.dart: app builds without crashing
+00:12 +56: frontend/test/widget_test.dart: app builds without crashing
+00:12 +57: frontend/test/widget_test.dart: app builds without crashing
+00:12 +58: frontend/test/widget_test.dart: app builds without crashing
+00:12 +59: frontend/test/widget_test.dart: app builds without crashing
+00:12 +60: frontend/test/widget_test.dart: app builds without crashing
+00:12 +61: frontend/test/widget_test.dart: app builds without crashing
+00:12 +62: frontend/test/widget_test.dart: app builds without crashing
+00:12 +63: frontend/test/widget_test.dart: app builds without crashing
+00:12 +64: frontend/test/widget_test.dart: app builds without crashing
+00:12 +65: frontend/test/widget_test.dart: app builds without crashing
+00:12 +66: frontend/test/widget_test.dart: app builds without crashing
+00:12 +67: frontend/test/widget_test.dart: app builds without crashing
+00:12 +68: frontend/test/widget_test.dart: app builds without crashing
+00:12 +69: frontend/test/widget_test.dart: app builds without crashing
+00:12 +70: frontend/test/widget_test.dart: app builds without crashing
+00:12 +71: frontend/test/widget_test.dart: app builds without crashing
+00:12 +72: frontend/test/widget_test.dart: app builds without crashing
+00:12 +73: frontend/test/widget_test.dart: app builds without crashing
+00:12 +74: frontend/test/widget_test.dart: app builds without crashing
+00:12 +75: frontend/test/widget_test.dart: app builds without crashing
+00:12 +76: frontend/test/widget_test.dart: app builds without crashing
+00:12 +77: frontend/test/widget_test.dart: app builds without crashing
+00:12 +78: frontend/test/widget_test.dart: app builds without crashing
+00:12 +79: frontend/test/widget_test.dart: app builds without crashing
+00:12 +80: frontend/test/widget_test.dart: app builds without crashing
+00:12 +81: frontend/test/widget_test.dart: app builds without crashing
+00:12 +82: frontend/test/widget_test.dart: app builds without crashing
+00:12 +83: frontend/test/widget_test.dart: app builds without crashing
+00:12 +84: frontend/test/music_taste_test.dart: difficulty badge easy, medium and hard are green, yellow and orange
+00:12 +85: frontend/test/music_taste_test.dart: difficulty badge no difficulty: nothing shown
+00:12 +86: frontend/test/music_taste_test.dart: saving genre counts online plays per genre per day, from the first whole day kept
+00:12 +87: frontend/test/music_taste_test.dart: top genre banner every listening genre has a look of its own
+00:12 +88: frontend/test/music_taste_test.dart: top genre banner shows the genre, its line and the plays
+00:12 +89: frontend/test/guide_test.dart: guide blocks the page except the ringed spot it waits for
+00:13 +90: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
+00:13 +91: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
+00:13 +92: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
+00:13 +93: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
+00:13 +94: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
+00:13 +95: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
+00:13 +96: frontend/test/guide_test.dart: overlay: Paige, Next and Skip work at 412.0 px
+00:13 +97: frontend/test/guide_test.dart: overlay: Paige, Next and Skip work at 412.0 px
+00:13 +98: frontend/test/guide_test.dart: taskbar shows icons only; names stay for screen readers
+00:14 +99: frontend/test/child_guide_test.dart: first visit: the guide starts, and picking a mood moves it on
+00:15 +100: frontend/test/child_guide_test.dart: a child who has seen it is not shown it again
+00:16 +101: All tests passed!
+DONE
