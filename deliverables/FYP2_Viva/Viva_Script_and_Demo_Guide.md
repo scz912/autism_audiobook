@@ -17,48 +17,58 @@ Upload checklist:
 
 ## Part 1: Slide presentation script (about 5 minutes)
 
-About 650 words. At a normal, calm speed this is about 4 min 45 s. Practise once with a timer. If you run over, skip the lines marked *(optional)*.
+Slides: [Canva viva deck (FYP1 design)](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides. About 680 words, which is about 4 min 45 s at a calm speed. Practise once with a timer. If you run over, skip the lines marked *(optional)*.
 
 **Slide 1: Title** (15 s)
 > Assalamualaikum and good day. My name is Soh Chang Zheng. My project is Audiobook for Autism, and my subtitle is Visual Playlist. My supervisor is Dr. Nazean Jomhari, and my teammate Tiew Yi Xu works on the subtitle Composing the Song.
 
-**Slide 2: The Problem** (25 s)
-> Many autistic children are sensitive to sound and to busy screens. Sudden loud sounds, fast narration and moving pictures can cause sensory overload. Popular apps like Audible and Libby are made for general users. They only let you change the speed, and they have no visual support. Also, settings never adapt to the child, and families have no safe place to share suitable stories.
+**Slide 2: Problem Statement** (25 s)
+> Sudden sounds, fast narration and busy screens can overload autistic children. Apps like Audible and Libby only let you change the speed, with no calm visuals or caregiver control. Settings never adapt to the child, the right book is hard to find, and families have no safe place to share suitable stories.
 
-**Slide 3: Objectives** (30 s)
-> We have five objectives. In AP1, we found the design principles from the literature and a survey of 89 users, and we studied existing apps. In AP2, I built the sensory-safe app with a visual playlist and caregiver control. Then I added adaptive and social features: smart tips, book recommendations and a community hub. Finally, we evaluated usability and acceptance with autistic teenagers. A caregiver study is still to be done.
+**Slide 3: Objectives and Status** (25 s)
+> We have five objectives. The first two were done in AP1. This semester I built the sensory-safe app with a visual playlist and caregiver control, and I added smart tips, book recommendations and a community hub. The last objective is partly done: we tested with nine students, and a caregiver study is next.
 
-**Slide 4: The System** (30 s)
-> The system has 13 modules. Seven came from AP1, and six are new this semester. My part covers child profiles and settings, the content library, listening insights, the community hub, accounts with the Paige tour, AI adaptive settings and book recommendations. The app works for caregivers, for children in Child Mode, and for teenagers who use it alone. It supports English and Malay.
+**Slide 4: 13 Modules, One App** (20 s)
+> The system has 13 modules. My part is on the left, including four new modules: the community hub, accounts with the Paige tour, AI smart tips and book recommendations. My teammate's part, on the right, covers stories, music and the Al-Quran books.
 
-**Slide 5: Architecture** (20 s)
-> The app is built with Flutter for Android. It talks to a Laravel API with 90 endpoints, hosted on Railway. Data is stored in MySQL, and pictures and audio are kept in cloud storage. Google Gemini writes the stories, draws the pictures, reads the narration, and words the smart tips.
+**Slide 5: Technical Tools** (20 s)
+> The app is built with Flutter. It talks to a Laravel API with 90 endpoints, hosted on Railway. Data is stored in MySQL, with 49 migrations. Google Gemini writes the stories, draws the pictures, reads the narration, and words the smart tips.
 
-**Slide 6: Community Hub** (30 s)
-> The community hub is a members-only space for families. A caregiver joins and invites another family with a code. They can add friends, chat, and share a book to the feed. Other members can react, comment, and save their own private copy. All books are private by default. Three rules in the code decide who can see, open and edit each book, so nothing is shared by accident.
+**Slide 6: Use Case Diagram** (15 s)
+> This use case diagram shows the main actors: the caregiver, the child, the independent teenager, and Gemini.
 
-**Slide 7: Accounts and Paige** (20 s)
-> There are two account types. A caregiver account has child profiles and Child Mode. An independent account is for teenagers who use the app alone. When someone signs in for the first time, Paige, our book mascot, shows them around. Hands-on steps move on by themselves when the user does the action.
+**Slide 7: Community Hub** (30 s)
+> The community hub is a members-only space for families. A caregiver joins with an invite code, adds friends, chats one-to-one or in groups, and shares a book to the feed. Others can react, comment and save a private copy. All books are private by default, and three rules decide who can see, open and edit each book, so nothing is shared by accident.
 
 **Slide 8: AI Smart Tips** (35 s)
-> Smart tips suggest better settings for each child. First, the player saves simple signals, like going back a page, pausing, or changing the speed. Next, rules look at the last 30 days. Then a learner using Thompson sampling ranks the tips. It learns which tips caregivers accept, and which ones really helped after three more sessions. After that, Gemini picks at most three tips and words them simply. Gemini cannot add tips or change values. And nothing changes until the caregiver taps Apply.
+> Smart tips suggest better settings for each child, in six steps. The player saves simple signals after each book. Rules look at the last 30 days, and recent days count more. Guardrails keep every value safe. A learner using Thompson sampling ranks the tips by what caregivers accept and what really helped. Gemini picks at most three and words them simply, but it cannot change values. And nothing changes until the caregiver taps Apply.
 
 **Slide 9: Book Recommendations** (30 s)
-> The recommender suggests the next book. A finished book counts as liked, and a book stopped early counts as not liked. It finds books similar to the ones the child liked, using TF-IDF. It also finds books that children with the same taste liked. New children get popular books. Then it fits today's mood, level, age and music taste, and it keeps the list varied. Every pick shows a short reason, on Insights and as Today's pick on the child's home screen.
+> The recommender suggests the next book. A finished book counts as liked, and a book stopped early counts as not liked. It finds similar books using TF-IDF, books that children with the same taste liked, and popular books for a new child. Then it fits today's mood, level, age and music taste, keeps the list varied, and shows a short reason for every pick.
 
-**Slide 10: Sensory-Safe Design** (25 s)
-> The design rules from the literature are built into the app. Sound always fades in and out, with a volume limit. There is one calm picture per page, with read-along highlighting. Buttons are large, and text size and motion can be changed. If something goes wrong, the user sees a clear message. *(optional)* Every AI step still works when Gemini is not available.
+**Slide 10: Inside the App** (20 s)
+> Here are the real screens: the community feed, group chat, the Paige tour, the smart tips card, recommended books, and Today's pick on the child's home screen. The demo video shows them working.
 
-**Slide 11: Testing** (25 s)
-> For testing, we have 108 backend tests with 798 assertions, and 101 frontend tests. All of them pass. These cover the algorithms, privacy, error handling and accessibility. I also ran 18 system test cases against the functional requirements.
+**Slide 11: Sequence Diagram** (15 s)
+> This sequence diagram shows how a smart tip is made: from the session data, to the rules and the learner, to the Gemini review, and back to the caregiver. *(optional)* If Gemini is down, the plain rule tips are still shown.
 
-**Slide 12: User Acceptance Testing** (30 s)
-> On 11 December, we tested the app at a pondok for OKU in Nilai with autistic teenagers. Each student did five short tasks: listen to a story with music, follow the reading screen, answer an interactive story, try the piano or Al-Quran, and move around the app. We observed them, recorded videos, and asked simple questions in Malay. **[Say your main finding here, for example: "Most students could finish the tasks with little help, and the music level felt comfortable."]**
+**Slide 12: Class Diagram** (10 s)
+> This class diagram shows the main classes for personalisation, such as the child profile, settings, listening sessions and tip learning.
 
-**Slide 13: Conclusion** (20 s)
-> To conclude, we built a complete, sensory-safe audiobook app with adaptive and social features, and it is deployed on the cloud. Next, we plan a caregiver usability study, a longer study of the smart tips, and a Play Store release. Thank you.
+**Slide 13: Testing** (25 s)
+> For testing, we have 108 backend tests with 798 assertions, and 101 frontend tests. All of them pass. I also ran 18 end-to-end test cases on the live server, including error cases like Gemini being down.
 
-**Slide 14: Thank You** (end)
+**Slide 14: User Testing** (30 s)
+> We tested the app at a pondok in Nilai with nine autistic teenagers. We observed their behaviour. Most stayed calm while listening, and one covered his forehead during a story. Piano was the favourite for all three students who tried it, and four students accepted the Al-Quran audio.
+
+**Slide 15: Conclusion and Future Work** (20 s)
+> To conclude, all 13 modules are built and running on the cloud, all 209 automated tests pass, and real users have tried the app. Next, we plan a longer caregiver study and a Google Play release.
+
+**Slide 16: References** (5 s)
+> These are the main references used in this presentation.
+
+**Slide 17: Thank You** (5 s)
+> Thank you for listening.
 
 ### Recording tips (slides)
 - Use **Canva's built-in recorder**: Present → Present and record. It records your voice, your camera (optional) and the slides together, then gives you a link or an MP4 download.
@@ -113,5 +123,5 @@ About 650 words. At a normal, calm speed this is about 4 min 45 s. Practise once
   - "How do you know a tip helped?" → Wellbeing score (finish rate and less struggle) is compared before and after 3 more sessions.
   - "What if Gemini is down?" → Every AI step has a fallback; the tips still show in the learned order.
   - "How is children's privacy protected?" → Books are private by default, the hub is members only, no names are sent to AI, and music taste keeps only genre counts.
-  - "What did the UAT show?" → Your main findings from the videos.
+  - "What did the UAT show?" → 9 teenagers (7 on video, 2 in photos only). Most stayed calm, one covered his forehead during a story, piano was the favourite for the 3 who tried it, and 4 accepted the Al-Quran audio. Be clear that these are observations, not questionnaire scores, and that a caregiver study is next.
   - "Why no caregiver evaluation?" → Time on the testing day; the SUS plan is ready (Chapter 9.7).
