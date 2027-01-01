@@ -29,7 +29,8 @@ function ch7() {
     ['Caregiver', 'Primary', 'A parent, teacher or carer. Registers a caregiver account, creates child profiles, sets each child\'s settings, manages the library, views insights, smart tips and recommendations, and opens Child Mode.'],
     ['Child', 'Primary', 'An autistic child who uses Child Mode: picks a mood, plays books, answers story questions, plays the piano and sees Today\'s pick. Cannot leave Child Mode without the Guardian PIN.'],
     ['Independent user', 'Primary (new in AP2)', 'An autistic teenager who uses the app alone with a personal account: all features in one taskbar, their own settings, tips and recommendations, and no Child Mode.'],
-    ['Member', 'Primary (new in AP2)', 'A caregiver or independent user who has joined the community. Can add friends, chat, post to the feed and save shared books.'],
+    ['Registered user', 'Primary (new in AP2)', 'A caregiver or independent user with an account. Used in Figure 7.2 for the use cases both can do, so each line is drawn once. Caregiver and Independent user inherit from it.'],
+    ['Member', 'Primary (new in AP2)', 'A registered user who has joined the community. Can add friends, chat, post to the feed and save shared books.'],
     ['Gemini API', 'Secondary', 'Writes stories, draws illustrations, speaks narration and reviews setting tips.'],
     ['Music apps', 'Secondary (new in AP2)', 'YouTube and YouTube Music on Android. With permission, the song now playing is read from their media notification to count music genres.'],
   ], [1.3, 1.3, 5]));
@@ -53,7 +54,7 @@ function ch7() {
   ], [0.6, 1.7, 4.2, 1]));
 
   add(H2('7.4 Use Case Diagram'));
-  add(P('Figure 7.1 is the AP1 use case diagram for modules M1 to M7, which is still valid. Figure 7.2 shows the use cases of the modules added under this subtitle in AP2 (M10 to M13). The use cases of M8 and M9 are described in the Composing Song report and listed in Table 7.3.'));
+  add(P('Figure 7.1 is the AP1 use case diagram for modules M1 to M7, which is still valid. Figure 7.2 shows the use cases of the modules added under this subtitle in AP2 (M10 to M13). To keep the diagram readable, it uses actor generalisation. Caregiver and Independent user both inherit from Registered user, so a use case they share is linked once to Registered user. Independent user also inherits from Child (Listener), because a teenager listens to books in the same way as a child. The community use cases (M10) need the registered user to have joined the community first, as their pre-conditions in Section 7.5.1 state. The use cases of M8 and M9 are described in the Composing Song report and listed in Table 7.3.'));
   add(F(7, R1 + 'i-052-015.png', 'Use case diagram of the AP1 modules (M1 to M7).', 5.2, 5));
   add(F(7, MM + 'usecase.png', 'Use case diagram of the AP2 modules M10 to M13.', 5.4, 8.5));
 

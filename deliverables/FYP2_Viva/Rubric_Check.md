@@ -40,5 +40,5 @@ Rubric: WIA3002 Academic Project II, Viva Assessment Form (Panel).
 - One "Registered User" actor holds the shared use cases. Caregiver and Independent User inherit from it (generalisation), so their lines are not drawn twice.
 - The Child and the Independent User connect only to the listening use cases (UC12.1, UC13.1, UC13.3).
 - Connecting lines: 37 down to 17. Files: `diagrams/usecase_simplified.drawio` and `.png`.
-- The FYP 2 report still uses the older AP2 diagram with M11. It is still valid UML, just busier.
+- The FYP 2 report (Figure 7.2) now uses the same simpler style. It keeps M11, because the report still describes UC11.1 to UC11.5. The actor table adds "Registered user".
 
