@@ -29,8 +29,7 @@ function ch7() {
     ['Caregiver', 'Primary', 'A parent, teacher or carer. Registers a caregiver account, creates child profiles, sets each child\'s settings, manages the library, views insights, smart tips and recommendations, and opens Child Mode.'],
     ['Child', 'Primary', 'An autistic child who uses Child Mode: picks a mood, plays books, answers story questions, plays the piano and sees Today\'s pick. Cannot leave Child Mode without the Guardian PIN.'],
     ['Independent user', 'Primary (new in AP2)', 'An autistic teenager who uses the app alone with a personal account: all features in one taskbar, their own settings, tips and recommendations, and no Child Mode.'],
-    ['Registered user', 'Primary (new in AP2)', 'A caregiver or independent user with an account. Used in Figure 7.2 for the use cases both can do, so each line is drawn once. Caregiver and Independent user inherit from it.'],
-    ['Member', 'Primary (new in AP2)', 'A registered user who has joined the community. Can add friends, chat, post to the feed and save shared books.'],
+    ['Member', 'Primary (new in AP2)', 'A caregiver or independent user who has joined the community. Can add friends, chat, post to the feed and save shared books.'],
     ['Gemini API', 'Secondary', 'Writes stories, draws illustrations, speaks narration and reviews setting tips.'],
     ['Music apps', 'Secondary (new in AP2)', 'YouTube and YouTube Music on Android. With permission, the song now playing is read from their media notification to count music genres.'],
   ], [1.3, 1.3, 5]));
@@ -38,25 +37,25 @@ function ch7() {
   add(H2('7.3 Module Identification'));
   add(P('The system grew from 7 modules in AP1 to 13 modules in AP2. Every module has at least four functional requirements and four use cases. The AP1 modules keep their numbers and scope but were given names that say what they do. Table 7.2 lists all modules.'));
   add(T(7, 'Module identification for the system.', ['ID', 'Module', 'Responsibility', 'Built by'], [
-    ['M1', 'Login and Guardian PIN', 'Sign-up, sign-in with name and 4-digit PIN, 24-hour session token, Guardian PIN for Child Mode.', 'Shared'],
+    ['M1', 'Login and Guardian PIN', 'Sign-up, sign-in with name and 4-digit PIN, 24-hour session token, Guardian PIN for Child Mode.', 'Soh'],
     ['M2', 'Child Profiles and Settings', 'Create, edit and delete child profiles; per-child narrator voice, reading speed, text size, read-along, auto-turn, music and motion settings.', 'Soh'],
     ['M3', 'Content Library and Upload', 'Private library, upload text or audio, browse and filter, edit books and pages, protect books a child is reading.', 'Soh'],
     ['M4', 'AI Audiobook Creation', 'Gemini writes pages, draws illustrations and speaks narration; caregiver reviews before a child reads (FR7, FR62 to FR64).', 'Yi Xu'],
-    ['M5', 'Audiobook Player and Read-along', 'Storybook player with page illustrations, fades, volume ceiling, read-along highlighting and background music.', 'Shared'],
+    ['M5', 'Audiobook Player and Read-along', 'Storybook player with page illustrations, fades, volume ceiling, read-along highlighting and background music.', 'Yi Xu'],
     ['M6', 'Background Music Library', 'Curated background tracks, picker with tags, search and preview.', 'Yi Xu'],
     ['M7', 'Listening Insights', 'Listening time, sessions, completion, mood trends and recent activity per child.', 'Soh'],
     ['M8', 'Background Music Studio', 'Upload music, sensory-risk analysis, AI tagging, music taste from YouTube, piano composer.', 'Yi Xu'],
     ['M9', 'Interactive and Al-Quran Audiobooks', 'Branching story questions and an offline Al-Quran pack.', 'Yi Xu'],
     ['M10', 'Community Hub', 'Join and invite codes, friends, chat, feed with reactions and comments, save a shared book (FR40 to FR44); contact settings (FR45, Yi Xu).', 'Soh / Yi Xu'],
-    ['M11', 'Accounts and Onboarding', 'Caregiver and independent accounts, Paige first-run tours (FR46, FR48, FR49); starter library (FR47, Yi Xu).', 'Soh / Yi Xu'],
+    ['M11', 'Accounts and Onboarding', 'Caregiver and independent accounts, Paige first-run tours and the starter library (FR46 to FR49).', 'Yi Xu'],
     ['M12', 'AI Adaptive Settings', 'Session signals, rule-based tips, Thompson-sampling learner, Gemini review, apply, edit or skip (FR50 to FR55).', 'Soh'],
     ['M13', 'Book Recommendations', 'Hybrid recommender with reasons on Insights and as Today\'s pick (FR56 to FR61).', 'Soh'],
   ], [0.6, 1.7, 4.2, 1]));
 
   add(H2('7.4 Use Case Diagram'));
-  add(P('Figure 7.1 is the AP1 use case diagram for modules M1 to M7, which is still valid. Figure 7.2 shows the use cases of the modules added under this subtitle in AP2 (M10 to M13). To keep the diagram readable, it uses actor generalisation. Caregiver and Independent user both inherit from Registered user, so a use case they share is linked once to Registered user. Independent user also inherits from Child (Listener), because a teenager listens to books in the same way as a child. The community use cases (M10) need the registered user to have joined the community first, as their pre-conditions in Section 7.5.1 state. The use cases of M8 and M9 are described in the Composing Song report and listed in Table 7.3.'));
-  add(F(7, R1 + 'i-052-015.png', 'Use case diagram of the AP1 modules (M1 to M7).', 5.2, 5));
-  add(F(7, MM + 'usecase.png', 'Use case diagram of the AP2 modules M10 to M13.', 5.4, 8.5));
+  add(P('Figure 7.1 shows the use cases of the whole system after AP2, all 13 modules of both subtitles. Grey packages are the AP1 modules and their use cases UC-1 to UC-11, and the shaded packages are new or refined in AP2. Figure 7.2 shows only the modules built under this subtitle: M1, M2, M3 and M7 from AP1, and M10, M12 and M13 from AP2. A Member is a caregiver who has joined the community. The use cases of M4, M5, M6, M8, M9 and M11 are described in the Composing Song report and listed in Table 7.3.'));
+  add(F(7, MM + 'usecase_system.png', 'Use case diagram of the whole system after AP2 (M1 to M13).', 6.3, 8.5));
+  add(F(7, MM + 'usecase_visual_playlist.png', 'Use case diagram of the modules built under the Visual Playlist subtitle.', 6.3, 8.5));
 
   add(H2('7.5 Use Case Descriptions'));
   add(P('The AP1 use cases UC-1 to UC-11 are kept, with two changes: UC-6 Generate Audiobook from Text is refined as UC4.1, and UC-10 Analyse Listening Behaviour moved to M12 as UC12.2 View smart tips. Their full descriptions are in the AP1 report. Table 7.3 lists every use case added in AP2, and Section 7.5.1 gives full descriptions of the use cases built under this subtitle, in the same template as AP1.'));
@@ -132,6 +131,7 @@ function ch7() {
     exc: ['The book was never shared with the member: the copy is refused.'],
     post: 'The member owns a private copy; editing it does not change the original.', fr: 'FR44',
   }));
+  add(P('UC11.2 and UC11.3 belong to M11, built by Tiew Yi Xu. They are described here because the Visual Playlist modules rely on the account type and the first-run tour.'));
   add(UC('UC11.2', 'Register an Independent Account', {
     actor: 'Independent user (teenager)', goal: 'A teenager wants to use the app on their own, without a caregiver.',
     pre: 'The app is installed and online.',
@@ -222,10 +222,10 @@ function ch7() {
     ['FR43', 'Let members share an audiobook, text or both to a members-only feed, and like, react to and comment on posts; authors can delete their own posts and comments.', 'M10', 'Soh'],
     ['FR44', 'Let a member save a private copy of an audiobook shared in the feed or a chat.', 'M10', 'Soh'],
     ['FR45', 'Let members favourite, mute or block another member.', 'M10', 'Yi Xu'],
-    ['FR46', 'Offer two account types at sign-up: a caregiver account with child profiles and Child Mode, and an independent account for a teenager with all features in one taskbar and no Child Mode.', 'M11', 'Soh'],
+    ['FR46', 'Offer two account types at sign-up: a caregiver account with child profiles and Child Mode, and an independent account for a teenager with all features in one taskbar and no Child Mode.', 'M11', 'Yi Xu'],
     ['FR47', 'Give every new account its own copy of the default storybooks (updated in Sprint 4 from six starter books to the 15 default books).', 'M11', 'Yi Xu'],
-    ['FR48', 'Show a first-run tour led by the Paige mascot for each account type and on the upload screen.', 'M11', 'Soh'],
-    ['FR49', 'Move hands-on tour steps on when the user does the action, and let the user skip or replay the tour.', 'M11', 'Soh'],
+    ['FR48', 'Show a first-run tour led by the Paige mascot for each account type and on the upload screen.', 'M11', 'Yi Xu'],
+    ['FR49', 'Move hands-on tour steps on when the user does the action, and let the user skip or replay the tour.', 'M11', 'Yi Xu'],
     ['FR50', 'Record per session the pages reached, going back, pauses, Next taps, and reading speed, text size or voice changes.', 'M12', 'Soh'],
     ['FR51', 'Find setting tips with rules over the last 30 days (7-day half-life), each with a strength and a short reason in English and Malay.', 'M12', 'Soh'],
     ['FR52', 'Learn which kinds of tips work, per child and across families, from apply, edit or skip and from whether listening got better after 3 more sessions, and rank tips by it (Thompson sampling).', 'M12', 'Soh'],
