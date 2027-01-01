@@ -4,13 +4,14 @@ Soh Chang Zheng (23004994) · Audiobook for Autism: Visual Playlist
 
 Submission deadline: **Sunday 3 January 2027, 11:59 PM** (e-Supervision)
 
-**Viva slot: Thursday 7 January 2027, 12:00 pm to 12:30 pm (Malaysia time)**
-- Venue: Cynex Room 1, FSKTM, Universiti Malaya. Be there by **11:55 am** (the email asks for 5 minutes early, aim for 11:45).
+**Viva: Thursday 7 January 2027. Go in with Yi Xu at 11:30 am (Malaysia time)**
+- Your own slot is 12:00 pm to 12:30 pm, but Yi Xu's slot (11:30 am to 12:00 pm) comes first, and the email says partners come together at the first partner's slot. So the joint session most likely runs 11:30 am to 12:30 pm.
+- Venue: Cynex Room 1, FSKTM, Universiti Malaya. Be ready by **11:25 am** (5 minutes before Yi Xu's slot). Aim to arrive by 11:15.
 - Supervisor: Dr. Nazean Jomhari
 - Panel 1: Dr. Chiam Yin Kia
 - Panel 2: Dr. Nur Nasuha Binti Mohd Daud (organiser, reply to her if the slot does not suit you)
 - Backup panel: Dr. Nurbaini Binti Zainodin @ Zainuddin (only if Dr. Nasuha is on leave)
-- Partners come together at the **first partner's slot**. Check Yi Xu's slot. If it is earlier than 12:00 pm on 7 Jan, you both go at that time.
+- If unsure, ask Dr. Nasuha whether the joint session runs the full hour (11:30 to 12:30) or only Yi Xu's 30 minutes.
 
 Countdown:
 
@@ -20,7 +21,7 @@ Countdown:
 | Sun 3 Jan, before 11:59 PM | Upload everything to e-Supervision |
 | Mon 4 to Wed 6 Jan | Practise the Q&A below out loud with Yi Xu. Agree who answers shared questions (M1, M5, overall design) |
 | Wed 6 Jan night | Charge phone and laptop, check the Railway server is up, log in the demo accounts |
-| Thu 7 Jan, 11:45 am | Arrive at Cynex Room 1 |
+| Thu 7 Jan, 11:15 am | Arrive at Cynex Room 1 with Yi Xu |
 
 Upload checklist:
 - [ ] Slides (Canva link set to "Anyone with the link can view", or a PDF)
@@ -136,7 +137,7 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
 
 ### During the face-to-face viva (30 min)
 - Bring: phone (charged, app installed, demo accounts logged in), laptop with the slides PDF and the demo video offline, charger, HDMI or USB-C adapter, a printed copy of the report for your own reference.
-- 30 minutes is shared with Yi Xu if you go together. Plan on about 5 minutes for your part of the talk or demo, then questions. Let the panel lead.
+- You go in together with Yi Xu at 11:30 am. Plan on about 5 minutes for your part of the talk or demo, then questions. Let the panel lead.
 - If a live step fails (slow Wi-Fi or Gemini), say so calmly, then play that part of the demo video.
 - Be ready to show real evidence: test results (108 backend, 101 frontend, 18 system tests), the UAT photo (faces blurred), and the collaboration letter from Dr. Wong Yiing Siing.
 - Know your module split by heart: M2, M3, M7 from AP1, and M10, M12, M13 in AP2. M1 and M5 are shared. M11 is Yi Xu's.
