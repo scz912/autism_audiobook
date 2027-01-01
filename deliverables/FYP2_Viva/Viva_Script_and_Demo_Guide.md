@@ -26,7 +26,7 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
 > Sudden sounds, fast narration and busy screens can overload autistic children. Audible and Libby only let you change the speed, with no calm visuals or caregiver control. Settings never adapt to the child, the right book is hard to find, and families have no safe place to share stories.
 
 **Slide 3: Objectives and Status** (20 s)
-> We have five objectives. The first two were done in AP1. This semester I built the sensory-safe app and added smart tips, book recommendations and a community hub. The last objective is partly done: we tested with nine teenagers, and a caregiver study is next.
+> We have five objectives. The first two were done in AP1. This semester I built the sensory-safe app and added smart tips, book recommendations and a community hub. The last objective is partly done: we tested with nine autistic teenagers, and testing with caregivers is left for future work.
 
 **Slide 4: Methodology** (20 s)
 > We used user-centred design with Agile. Requirements came from the literature, an app review, a survey of 89 users and the AP1 viva. We designed the UI rules and UML diagrams, then built the system in five sprints, tested it, and improved it from the feedback.
@@ -65,7 +65,7 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
 > We worked with the pondok, with Dr. Wong Yiing Siing from the Music Department, with our 89 survey respondents, and with our supervisor. Their feedback shaped the work: for example, the session needed a real server, so we deployed to the cloud.
 
 **Slide 16: Conclusion and Future Work** (15 s)
-> To conclude, all 13 modules are built and running, all 209 automated tests pass, and real users have tried the app. Next are a caregiver study, a teacher account for centres, and a Google Play release.
+> To conclude, all 13 modules are built and running, all 209 automated tests pass, and real users have tried the app. For future work, we plan a study with caregivers, a teacher account for centres, and a Google Play release.
 
 **Slide 17: References** (3 s)
 > These are the main references.
@@ -126,5 +126,5 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
   - "How do you know a tip helped?" → Wellbeing score (finish rate and less struggle) is compared before and after 3 more sessions.
   - "What if Gemini is down?" → Every AI step has a fallback. The tips still show in the learned order.
   - "How is children's privacy protected?" → Books are private by default, the hub is members only, no names are sent to AI, and music taste keeps only genre counts.
-  - "What did the UAT show?" → 9 teenagers (7 on video, 2 in photos only). Most stayed calm, one covered his forehead during a story, piano was the favourite for the 3 who tried it, and 4 accepted the Al-Quran audio. Be clear that these are observations, not questionnaire scores, and that a caregiver study is next.
-  - "Why no caregiver evaluation?" → Time on the testing day. The SUS plan is ready (Chapter 9.7).
+  - "What did the UAT show?" → 9 teenagers (7 on video, 2 in photos only). Most stayed calm, one covered his forehead during a story, piano was the favourite for the 3 who tried it, and 4 accepted the Al-Quran audio. Be clear that these are observations, not questionnaire scores, and that caregiver testing is future work.
+  - "Why no caregiver evaluation?" → There was no time in this semester. The testing day at the pondok focused on the teenagers. The caregiver evaluation (SUS questionnaire and short interviews) is planned as future work, and the plan is in Chapter 9.7 of the report.

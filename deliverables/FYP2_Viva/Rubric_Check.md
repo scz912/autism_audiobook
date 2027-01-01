@@ -5,7 +5,7 @@ Rubric: WIA3002 Academic Project II, Viva Assessment Form (Panel).
 
 | # | Rubric item (weight) | What the rubric wants for "Exceeds" | Where the deck covers it | Status |
 |---|---|---|---|---|
-| 1 | Fulfilment of objectives (3%) | All objectives fulfilled | Slide 3: all five objectives with status. Objective 5 is honestly marked "partly" (caregiver study still to do) | Covered. The panel may ask about objective 5 |
+| 1 | Fulfilment of objectives (3%) | All objectives fulfilled | Slide 3: all five objectives with status. Objective 5 is honestly marked "partly": tested with 9 autistic teenagers, caregiver testing is future work | Covered. The panel may ask about objective 5 |
 | 2 | Fulfilment of requirements (3%) | Requirements testable, with a source, linked to use cases, justified | Slide 5 (bottom line): 64 FRs and 21 NFRs, each linked to a module and a use case (e.g. UC10.1 → FR40), with its source and an acceptance check. Slide 12 names NFR3, NFR5 and NFR6. Slide 13: system tests traced to FRs | Covered (added this round) |
 | 3 | Design and technical implementation (20%) | High-level explanation of the design methodology. Well-built modules. Add-on value | Slide 4: methodology (user-centred design, Agile, 5 sprints). Slides 6 and 7: tools and the use case diagram. Sequence and class diagrams are kept as backup slides 19 and 20 for questions, because they are too small to read in a recording. Slides 10–11: algorithms (Thompson sampling, TF-IDF, collaborative filtering, MMR, Gemini with guardrails) as add-on value | Covered (methodology slide added this round) |
 | 4 | System complexity, UI, UX (13%) | In-depth complexity. Appealing UI with logical flow. Innovative compared with conventional apps | Slides 8–11: the four modules, each with real app screenshots next to the explanation. Slide 12: sensory-safe design and how it differs from Audible or Libby. The demo video shows the flow | Covered. Show the flow clearly in the demo |
@@ -25,9 +25,10 @@ Rubric: WIA3002 Academic Project II, Viva Assessment Form (Panel).
 ## Still worth checking yourself
 - The collaboration letter. If the panel wants to see it, it is in your FYP1 deck and in e-Supervision.
 - The logbook: rubric item 7 asks for at least one collaboration activity to be recorded.
-- Objective 5 is only partly met. Be ready to explain why (it was a small group, and no caregiver study has been done yet) and what comes next.
+- Objective 5 is only partly met. Be ready to explain why: there was no time in this semester for caregiver testing, so it is future work, and the teenager group was small.
 
 ## Changes in the latest round
 - Screenshots now sit next to each module explanation (Community Hub, Accounts and Paige, Smart Tips, Recommendations). The separate "Inside the App" slide is gone.
 - Sequence and class diagrams moved to backup slides after Thank You.
 - No semicolons left on any slide.
+- Caregiver testing is now described as future work on slides 3, 14, 15 and 16, not as a next step this semester.
