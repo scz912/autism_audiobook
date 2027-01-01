@@ -4,6 +4,24 @@ Soh Chang Zheng (23004994) · Audiobook for Autism: Visual Playlist
 
 Submission deadline: **Sunday 3 January 2027, 11:59 PM** (e-Supervision)
 
+**Viva slot: Thursday 7 January 2027, 12:00 pm to 12:30 pm (Malaysia time)**
+- Venue: Cynex Room 1, FSKTM, Universiti Malaya. Be there by **11:55 am** (the email asks for 5 minutes early, aim for 11:45).
+- Supervisor: Dr. Nazean Jomhari
+- Panel 1: Dr. Chiam Yin Kia
+- Panel 2: Dr. Nur Nasuha Binti Mohd Daud (organiser, reply to her if the slot does not suit you)
+- Backup panel: Dr. Nurbaini Binti Zainodin @ Zainuddin (only if Dr. Nasuha is on leave)
+- Partners come together at the **first partner's slot**. Check Yi Xu's slot. If it is earlier than 12:00 pm on 7 Jan, you both go at that time.
+
+Countdown:
+
+| Date | What |
+|---|---|
+| Sat 2 Jan | Record the slide talk and the demo. Fill in the AI usage log and logbook |
+| Sun 3 Jan, before 11:59 PM | Upload everything to e-Supervision |
+| Mon 4 to Wed 6 Jan | Practise the Q&A below out loud with Yi Xu. Agree who answers shared questions (M1, M5, overall design) |
+| Wed 6 Jan night | Charge phone and laptop, check the Railway server is up, log in the demo accounts |
+| Thu 7 Jan, 11:45 am | Arrive at Cynex Room 1 |
+
 Upload checklist:
 - [ ] Slides (Canva link set to "Anyone with the link can view", or a PDF)
 - [ ] Recorded slide presentation (5 minutes max)
@@ -117,6 +135,11 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
 - Export as **MP4, 1080p**, check it is under 5:00, upload to Google Drive, set to "Anyone with the link can view", and test the link in incognito.
 
 ### During the face-to-face viva (30 min)
+- Bring: phone (charged, app installed, demo accounts logged in), laptop with the slides PDF and the demo video offline, charger, HDMI or USB-C adapter, a printed copy of the report for your own reference.
+- 30 minutes is shared with Yi Xu if you go together. Plan on about 5 minutes for your part of the talk or demo, then questions. Let the panel lead.
+- If a live step fails (slow Wi-Fi or Gemini), say so calmly, then play that part of the demo video.
+- Be ready to show real evidence: test results (108 backend, 101 frontend, 18 system tests), the UAT photo (faces blurred), and the collaboration letter from Dr. Wong Yiing Siing.
+- Know your module split by heart: M2, M3, M7 from AP1, and M10, M12, M13 in AP2. M1 and M5 are shared. M11 is Yi Xu's.
 - Bring the phone charged, with the demo accounts logged in, plus a backup (the recorded demo video on your laptop) in case the Wi-Fi is bad.
 - Questions you may get, so prepare short answers:
   - "Why Thompson sampling, and not just Gemini?" → It learns from very little data, explains itself, and Gemini can't change values (safety).
