@@ -123,7 +123,7 @@ function ch3() {
       'To identify autism-friendly audio and visual design principles for audiobook apps through a structured literature review and an online user survey.',
       'To analyse existing audiobook and AI audio apps and identify design gaps in supporting sensory-friendly, child-centred audiobook experiences for autistic children.',
       'To design and develop a sensory-friendly audiobook system with a visual playlist, child-centred navigation, and caregiver-managed personalisation that supports engagement, accessibility, and independent use by autistic children.',
-      'To develop adaptive and social features (AI adaptive settings, book recommendations, personal accounts with a guided tour, and a members-only community hub) that personalise the experience for each user and let families share suitable content safely.',
+      'To develop adaptive and social features (AI adaptive settings, book recommendations and a members-only community hub) that personalise the experience for each user and let families share suitable content safely.',
     ]),
     P('Objectives 1 and 2 were completed in AP1. Objective 3 was started in AP1 with the prototype and completed in AP2. Objective 4 was added in AP2. Section 10.1 shows how each objective was met.'),
   ];

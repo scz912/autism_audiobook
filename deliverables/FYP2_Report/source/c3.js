@@ -427,8 +427,8 @@ function ch10() {
     ['Common 3: evaluate usability and acceptance', 'Partly achieved', '209 automated tests passed, 18 system test cases, UAT with autistic teenagers; caregiver SUS still to be done (Chapter 9).'],
     ['Subtitle 1: audio and visual design principles', 'Achieved (AP1)', 'Design drivers and rules (Sections 4.1.6 and 4.1.7) applied in Section 8.7.'],
     ['Subtitle 2: analyse existing apps', 'Achieved (AP1)', 'Tables 4.2 and 4.3.'],
-    ['Subtitle 3: visual playlist, child navigation, caregiver personalisation', 'Achieved', 'M2, M3, M5, M7 and Child Mode (Sections 7.8 and 8.5.1).'],
-    ['Subtitle 4: adaptive and social features', 'Achieved', 'M10 to M13 (Sections 8.5.2 to 8.5.5) with their tests (Sections 9.2 to 9.4).'],
+    ['Subtitle 3: visual playlist, child navigation, caregiver personalisation', 'Achieved', 'M1, M2, M3, M7 and Child Mode, using the M5 player (Sections 7.8 and 8.5.1). UAT tasks 1, 2 and 5 with autistic teenagers (Section 9.6).'],
+    ['Subtitle 4: adaptive and social features', 'Achieved', 'M10, M12 and M13 (Sections 8.5.2, 8.5.4 and 8.5.5) with their tests (Sections 9.2 to 9.4). Today\'s pick (M13) was used by the teenagers in UAT task 5.'],
   ], [2.6, 1.3, 3.4]));
   add(H2('10.2 Summary of the Work'));
   add(P('This project set out to build an audiobook app that is safe and comfortable for autistic users. AP1 found from 21 recent studies, four existing apps and 89 survey responses that autistic users need predictable sound and visuals, settings for each child, and caregivers in control, and that no existing app offers these together. AP2 turned the design into a working system of 13 modules, deployed to the cloud and used by autistic teenagers at a pondok in Nilai.'));
