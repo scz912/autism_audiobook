@@ -34,11 +34,8 @@ Rubric: WIA3002 Academic Project II, Viva Assessment Form (Panel).
 - Caregiver testing is now described as future work on slides 3, 13, 14 and 15, not as a next step this semester.
 - Module ownership now matches Yi Xu's split: M11 Accounts and Onboarding is hers, so the Accounts and Paige slide was removed and "My 4 new modules" is now "My 3 new modules". Module names now match her slide.
 
-## Use case diagram simplified (slide 7)
+## Diagrams from the teammate (latest)
 
-- Now shows only my modules M10, M12 and M13. M11 Accounts and Onboarding is Yi Xu's, so it is left out of my slide.
-- One "Registered User" actor holds the shared use cases. Caregiver and Independent User inherit from it (generalisation), so their lines are not drawn twice.
-- The Child and the Independent User connect only to the listening use cases (UC12.1, UC13.1, UC13.3).
-- Connecting lines: 37 down to 17. Files: `diagrams/usecase_simplified.drawio` and `.png`.
-- The FYP 2 report (Figure 7.2) now uses the same simpler style. It keeps M11, because the report still describes UC11.1 to UC11.5. The actor table adds "Registered user".
-
+- Slide 7 now uses the teammate's diagram "modules built by Soh Chang Zheng": M1, M2, M3, M7, M10, M12 and M13, with Caregiver, Member, Child and Gemini.
+- Slide 5 follows the teammate's work breakdown: mine are M1, M2, M3, M7, M10, M12, M13. Yi Xu's are M4, M5, M6, M8, M9, M11. Nothing is marked shared any more.
+- Report: Figure 7.1 is the whole-system use case diagram, Figure 7.2 the Visual Playlist one, Figures 7.27 and 7.28 the teammate's ERDs, and the work breakdown is the new Figure 2.1. Ownership text, module table and FR46 to FR49 now match.

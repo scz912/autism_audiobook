@@ -19,7 +19,7 @@ Countdown:
 |---|---|
 | Sat 2 Jan | Record the slide talk and the demo. Fill in the AI usage log and logbook |
 | Sun 3 Jan, before 11:59 PM | Upload everything to e-Supervision |
-| Mon 4 to Wed 6 Jan | Practise the Q&A below out loud with Yi Xu. Agree who answers shared questions (M1, M5, overall design) |
+| Mon 4 to Wed 6 Jan | Practise the Q&A below out loud with Yi Xu. Agree who answers questions on how your modules connect (for example M5 Player with M12 and M13, and M11 accounts with M10) and the overall design |
 | Wed 6 Jan night | Charge phone and laptop, check the Railway server is up, log in the demo accounts |
 | Thu 7 Jan, 11:15 am | Arrive at Cynex Room 1 with Yi Xu |
 
@@ -51,13 +51,13 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
 > We used user-centred design with Agile. Requirements came from the literature, an app review, a survey of 89 users and the AP1 viva. We designed the UI rules and UML diagrams, then built the system in five sprints, tested it, and improved it from the feedback.
 
 **Slide 5: 13 Modules, One App** (20 s)
-> The system has 13 modules: seven from AP1 and six new ones. Three of the new modules are mine: the community hub, AI adaptive settings, which we call smart tips, and book recommendations. My teammate built the other three. There are 64 functional and 21 non-functional requirements. Each one links to a module and a use case, and has an acceptance check, so it can be tested.
+> The system has 13 modules: seven from AP1 and six new ones. I built seven of them. From AP1, login and guardian PIN, child profiles and settings, the content library, and listening insights. In AP2, three new modules: the community hub, AI adaptive settings, which we call smart tips, and book recommendations. My teammate built the other six. There are 64 functional and 21 non-functional requirements. Each one links to a module and a use case, and has an acceptance check, so it can be tested.
 
 **Slide 6: Technical Tools** (15 s)
 > The app is built with Flutter. It talks to a Laravel API with 90 endpoints on Railway, stores data in MySQL, and uses Gemini for stories, pictures, narration and the wording of smart tips.
 
 **Slide 7: Use Case Diagram** (10 s)
-> This use case diagram shows my three modules. A registered user, who is a caregiver or an independent teenager, uses the community hub, smart tips and recommendations. The child or teenager listens, and that listening feeds the tips and picks. Gemini AI helps write the tips.
+> This use case diagram shows the seven modules I built. The caregiver is the main actor. A member, which is a caregiver who joined the community, uses the community hub. The child listens and opens today's pick, and Gemini AI helps write the smart tips.
 
 **Slide 8: Community Hub** (25 s)
 > The community hub is a members-only space. A caregiver joins with an invite code, adds friends, chats, and shares a book to the feed. Others can react, comment and save a private copy. Books are private by default, and three rules decide who can see, open and edit each book. Here you can see the feed, friends and chat screens.
@@ -140,7 +140,7 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
 - You go in together with Yi Xu at 11:30 am. Plan on about 5 minutes for your part of the talk or demo, then questions. Let the panel lead.
 - If a live step fails (slow Wi-Fi or Gemini), say so calmly, then play that part of the demo video.
 - Be ready to show real evidence: test results (108 backend, 101 frontend, 18 system tests), the UAT photo (faces blurred), and the collaboration letter from Dr. Wong Yiing Siing.
-- Know your module split by heart: M2, M3, M7 from AP1, and M10, M12, M13 in AP2. M1 and M5 are shared. M11 is Yi Xu's.
+- Know your module split by heart: M1, M2, M3, M7 from AP1, and M10, M12, M13 in AP2. Yi Xu has M4, M5, M6, M8, M9 and M11.
 - Bring the phone charged, with the demo accounts logged in, plus a backup (the recorded demo video on your laptop) in case the Wi-Fi is bad.
 - Questions you may get, so prepare short answers:
   - "Why Thompson sampling, and not just Gemini?" → It learns from very little data, explains itself, and Gemini can't change values (safety).
