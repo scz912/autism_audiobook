@@ -36,104 +36,106 @@ Upload checklist:
 
 ## Part 1: Slide presentation script (about 5 minutes)
 
-Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, plus 2 backup slides after Thank You (sequence and class diagrams, only if the panel asks). About 700 words, roughly 4 min 50 s at a calm speed. If you run over, skip the lines marked *(optional)*.
+Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, plus 2 backup slides after Thank You (sequence and class diagrams, only if the panel asks). About 700 words, around 4 min 45 s at a calm pace. If you run over, skip the lines marked *(optional)*.
 
 **Slide 1: Title** (10 s)
-> Assalamualaikum and good day. I am Soh Chang Zheng. My project is Audiobook for Autism, subtitle Visual Playlist, supervised by Dr. Nazean Jomhari. My teammate Tiew Yi Xu works on Composing the Song.
+> Assalamualaikum and good day. My name is Soh Chang Zheng. My project is Audiobook for Autism, and my subtitle is Visual Playlist. My supervisor is Dr. Nazean Jomhari, and my teammate Tiew Yi Xu works on Composing the Song.
 
 **Slide 2: Problem Statement** (20 s)
-> Sudden sounds, fast narration and busy screens can overload autistic children. Audible and Libby only let you change the speed, with no calm visuals or caregiver control. Settings never adapt to the child, the right book is hard to find, and families have no safe place to share stories.
+> Autistic children can get overwhelmed by sudden sounds, fast narration and busy screens. Apps like Audible and Libby mostly just let you change the speed, with no calm visuals or caregiver control. Settings never adapt to the child, and families have no safe place to share stories.
 
 **Slide 3: Objectives and Status** (20 s)
-> We have five objectives. The first two were done in AP1. This semester I built the sensory-safe app and added smart tips, book recommendations and a community hub. The last objective is done with a small group: nine autistic teenagers tested the child side, and one caregiver, the ustaz who looks after them, tested the caregiver side.
+> We have five objectives. The first two were done in AP1. This semester I built the sensory-safe app and added smart tips, recommendations and a community hub. For the last one, nine autistic teenagers and one caregiver tested the app.
 
 **Slide 4: Methodology** (20 s)
-> We used user-centred design with Agile. Requirements came from the literature, an app review, a survey of 89 users and the AP1 viva. We designed the UI rules and UML diagrams, then built the system in five sprints, tested it, and improved it from the feedback.
+> We followed user-centred design with Agile. Requirements came from the literature, an app review, a survey of 89 users and our AP1 viva. Then we designed the UI and UML diagrams, built the system in five two-week sprints, and tested and improved it.
 
-**Slide 5: 13 Modules, One App** (20 s)
-> The system has 13 modules: seven from AP1 and six new ones. I built seven of them. From AP1, login and guardian PIN, child profiles and settings, the content library, and listening insights. In AP2, three new modules: the community hub, AI adaptive settings, which we call smart tips, and book recommendations. My teammate built the other six. There are 64 functional and 21 non-functional requirements. Each one links to a module and a use case, and has an acceptance check, so it can be tested.
+**Slide 5: 13 Modules, One App** (25 s)
+> The system has 13 modules, and seven are mine. From AP1, login and guardian PIN, child profiles, the content library and listening insights. In AP2 I added the community hub, AI adaptive settings, which we call smart tips, and book recommendations. Yi Xu built the other six. There are 64 functional and 21 non-functional requirements, each linked to a module and a use case so it can be tested.
 
 **Slide 6: Technical Tools** (15 s)
-> The app is built with Flutter. It talks to a Laravel API with 90 endpoints on Railway, stores data in MySQL, and uses Gemini for stories, pictures, narration and the wording of smart tips.
+> The app is built in Flutter. It talks to a Laravel API with 90 endpoints running on Railway, the data is in MySQL, and we use Gemini for stories, pictures, narration and the wording of the smart tips.
 
 **Slide 7: Use Case Diagram** (10 s)
-> This use case diagram shows the seven modules I built. The caregiver is the main actor. A member, which is a caregiver who joined the community, uses the community hub. The child listens and opens today's pick, and Gemini AI helps write the smart tips.
+> This is the use case diagram for my seven modules. The caregiver is the main actor. A member is a caregiver who has joined the community. The child listens and opens today's pick, and Gemini helps word the smart tips.
 
 **Slide 8: Community Hub** (25 s)
-> The community hub is a members-only space. A caregiver joins with an invite code, adds friends, chats, and shares a book to the feed. Others can react, comment and save a private copy. Books are private by default, and three rules decide who can see, open and edit each book. Here you can see the feed, friends and chat screens.
+> The community hub is a members-only space. A caregiver joins with an invite code, adds friends, chats and shares books to the feed. Other families can react, comment and save a private copy. Books stay private unless you share them. These are the feed, friends and chat screens.
 
 **Slide 9: AI Smart Tips** (30 s)
-> Smart tips suggest better settings for each child. The player saves simple signals after each book. Rules look at the last 30 days. Guardrails keep every value safe. A Thompson sampling learner ranks the tips by what caregivers accept and what really helped. Gemini words at most three tips but cannot change values, and nothing changes until the caregiver taps Apply, as in this tip card.
+> Smart tips suggest better settings for each child. After every book, the app saves simple signals, like going back a page or pausing a lot. Rules look at the last 30 days, and a Thompson sampling learner ranks the tips by what caregivers accept and what really helped. Gemini only words at most three tips. It can't change values, and nothing changes until the caregiver taps Apply.
 
 **Slide 10: Book Recommendations** (25 s)
-> The recommender treats a finished book as liked and a book stopped early as not liked. It finds similar books with TF-IDF, books that children with the same taste liked, and popular books for a new child. It fits today's mood, level, age and music taste, keeps the list varied, and explains every pick, as you can see on Insights and in Today's pick.
+> For recommendations, a finished book counts as liked and a book stopped early as not liked. The recommender uses TF-IDF for similar books, collaborative filtering for books that similar children liked, and popular books for new children. It adjusts for mood, level, age and music taste, and every pick comes with a reason.
 
 **Slide 11: Sensory-Safe Design** (15 s)
-> The design rules from the literature are built in: gentle sound fades, one calm picture per page, large buttons and reduced motion, and clear error messages. They are checked as requirements.
+> The design rules from the literature are built in: gentle sound fades, one calm picture per page, large buttons, reduced motion and clear error messages.
 
 **Slide 12: Testing** (20 s)
-> We have 108 backend unit and feature tests with 798 assertions, and 101 Flutter widget tests, all passing. I also ran 18 black-box system tests traced to the requirements on the live server, including error cases like Gemini being down.
+> For testing, we have 108 backend unit and feature tests with 798 assertions, and 101 Flutter widget tests, and all of them pass. I also ran 18 black-box system tests on the live server, traced to the requirements, including error cases like Gemini being down.
 
-**Slide 13: User Testing** (20 s)
-> We tested with nine autistic teenagers at a pondok in Nilai. Most stayed calm, one covered his forehead during a story, piano was the favourite for all three who tried it, and four accepted the Al-Quran audio. The ustaz then tried the caregiver features and answered our questionnaire. He rated every feature easy or useful, and his SUS score was 100. That is only one person, so we still plan a bigger study with parents.
+**Slide 13: User Testing** (25 s)
+> We tested with nine autistic teenagers at a pondok in Nilai. Most stayed calm, one covered his forehead during a story, the piano was the favourite for all three who tried it, and four were fine with the Al-Quran audio. The ustaz also tried the caregiver side and rated every feature easy or useful, with a SUS score of 100. That's only one person, so we still plan a bigger study with parents.
 
 **Slide 14: Stakeholder Collaboration** (20 s)
-> We worked with the pondok, with Dr. Wong Yiing Siing from the Music Department, with our 89 survey respondents, and with our supervisor. Their feedback shaped the work: for example, the session needed a real server, so we deployed to the cloud.
+> We worked with the pondok, Dr. Wong Yiing Siing from the Music Department, our 89 survey respondents and our supervisor. *(optional)* For example, the testing day needed the app to work outside campus, so we moved the backend to the cloud.
 
 **Slide 15: Conclusion and Future Work** (15 s)
-> To conclude, all 13 modules are built and running, all 209 automated tests pass, and real users have tried the app. For future work, we plan a usability study with more parents, a teacher account for centres, and a Google Play release.
+> To sum up, all 13 modules are built and running, all 209 automated tests pass, and real users have tried the app. Next, we'd like to run a usability study with more parents, add a teacher account for centres, and release the app on Google Play.
 
 **Slide 16: References** (3 s)
 > These are the main references.
 
 **Slide 17: Thank You** (2 s)
-> Thank you.
+> Thank you for listening.
 
 ### Recording tips (slides)
-- Use **Canva's built-in recorder**: Present → Present and record. It records your voice, your camera (optional) and the slides together, then gives you a link or an MP4 download.
-- Or use **Microsoft PowerPoint → Record**, **OBS Studio**, or **Zoom** (start a meeting alone, share the slides, and record).
-- Use earphones with a mic, record in a quiet room, and keep the video under 5:00. Aim for 4:45.
-- Don't read word by word. Glance at the script, then speak to the camera. Small pauses are fine.
+- Use **Canva's built-in recorder**: Present, then Present and record. It records your voice, your camera (optional) and the slides together, then gives you a link or an MP4.
+- Or use **PowerPoint Record**, **OBS Studio**, or **Zoom** (start a meeting alone, share the slides and record).
+- Use earphones with a mic in a quiet room. Keep it under 5:00 and aim for about 4:45.
+- Don't read word for word. Look at the script, then say it in your own way. Small pauses are fine.
 
 ---
 
 ## Part 2: Demo video (5 minutes max)
 
 ### Before you record
-1. **Prepare the data.** Smart tips and recommendations only show after some listening, so prepare it the day before:
-   - One **caregiver account** (for example "Demo Parent") with one child, "Adam", who has finished 4 or more books.
-   - Have Adam go back a page and pause a lot in a few books, so a **"slower reading speed" tip** appears.
-   - A **second account** (for example "Demo Family 2") that is already a friend, with one shared post in the hub.
-   - Check the Railway server is up and that pictures load.
-2. **Phone setup:** Turn on Do Not Disturb, full battery, Wi-Fi on, and close other apps. Set the media volume around 50% so the music can be heard but isn't loud.
+1. **Prepare the data the day before.** Smart tips and recommendations only appear after some listening:
+   - One **caregiver account** (for example "Demo Parent") with a child "Adam" who has finished 4 or more books.
+   - Let Adam go back a page and pause a lot in a few books, so a **"slower reading speed" tip** shows up.
+   - A **second account** (for example "Demo Family 2") that is already a friend, with one post in the hub.
+   - One short text story ready to paste for the upload step.
+   - Check the Railway server is up and pictures load.
+2. **Phone setup:** Do Not Disturb on, full battery, Wi-Fi on, other apps closed. Media volume around 50%.
 3. **How to record the phone screen:**
-   - **Easiest:** the Android built-in Screen Recorder (pull down quick settings → Screen recorder → turn on "Media sound" and "Microphone"). You can talk while you tap.
-   - **Better quality:** connect the phone to your laptop with **scrcpy** (free) and record the laptop screen with **OBS Studio**. Then your voice and the phone screen are in one video.
-4. Make a short **shot list** (below) and practise it once. If you make a mistake, just keep going. You can cut it later in **CapCut** or **Canva video**.
+   - **Easiest:** Android Screen Recorder (quick settings, Screen recorder, turn on "Media sound" and "Microphone"). You can talk while you tap.
+   - **Better quality:** connect the phone to the laptop with **scrcpy** (free) and record the laptop with **OBS Studio**.
+4. Practise the plan below once. If you make a mistake, keep going and cut it later in **CapCut** or **Canva video**.
 
-### Demo plan (about 4 min 45 s)
+### Demo plan (about 4 min 50 s)
 
-| Time | What to show | What to say (short) |
+| Time | What to show | What to say |
 |---|---|---|
-| 0:00–0:15 | App icon → welcome screen → language choice | "This is the app on an Android phone. It supports English and Malay." |
-| 0:15–0:40 | "Who is using the app?" → caregiver / just me → sign up with name and PIN → Paige tour starts | "There are two account types. Sign-up needs only a name and a 4-digit PIN. Paige shows new users around." |
-| 0:40–1:10 | Caregiver home → Profiles → open Adam → settings (voice, speed, text size, read-along) | "Each child has their own settings." |
-| 1:10–1:50 | Enter Child Mode with PIN → pick a mood → Today's pick → play a book: show the fade-in, read-along words, one picture per page, page turn | "Child Mode is calm and simple. The sound fades in, words light up as they are read, and Today's pick fits the mood." |
-| 1:50–2:05 | Exit Child Mode → type a **wrong PIN** (shows error) → right PIN | "The child cannot leave without the PIN, and a wrong PIN shows a clear message." |
-| 2:05–2:50 | Insights → listening summary → **Smart tips** → read one tip's reason and "helped" count → tap Apply | "Smart tips come from Adam's listening. Each tip shows why, and nothing changes until I tap Apply." |
-| 2:50–3:20 | Insights → **Recommended for you** → point at the reasons | "Each recommendation shows a reason, for example readers of this book also liked that one." |
-| 3:20–4:10 | Community → feed → share a book → switch to the second account (or second phone) → react → **Save to my library** → open a chat with a shared book | "Families share books in a members-only feed. Saving makes a private copy, so the original stays the same." |
-| 4:10–4:35 | Personal (teen) account → home and taskbar → top music genres card (if allowed) | "Teenagers can use the app on their own, with all features in one taskbar." |
-| 4:35–4:50 | (Optional) Quick look at the teammate's features: interactive question, piano | "My teammate built the music, interactive and Al-Quran parts." |
-| 4:50–5:00 | Back to home | "Thank you for watching." |
+| 0:00–0:15 | App icon, welcome screen, language choice | "This is our app on an Android phone. It works in English and Malay. I'll show the seven modules I built." |
+| 0:15–0:35 | **M1** Sign in with name and 4-digit PIN (Demo Parent) | "Login only needs a name and a 4-digit PIN. The same PIN is the guardian PIN for Child Mode." |
+| 0:35–1:05 | **M2** Profiles, open Adam, settings: voice, reading speed, text size, read-along, reduced animations | "Each child has their own profile and settings, so the app fits that child." |
+| 1:05–1:40 | **M3** Content library: search or filter, open a book, edit a page, then the upload screen with a pasted text story | "All books sit in a private library. I can search, edit a page, or upload my own story as text or audio. Books are private unless I share them." |
+| 1:40–2:10 | Child Mode with PIN, pick a mood, **Today's pick (M13)**, play a few seconds of a book | "In Child Mode the child picks a mood and gets Today's pick. While the child listens, the app saves simple signals for smart tips." |
+| 2:10–2:20 | Exit Child Mode, type a **wrong PIN** (error), then the right PIN | "The child can't leave without the PIN, and a wrong PIN shows a clear message." |
+| 2:20–2:40 | **M7** Insights: minutes, sessions, mood trend, recent activity | "Insights show how Adam has been listening." |
+| 2:40–3:15 | **M12** Smart tips: read one tip's reason and its "helped" count, then tap Apply and show the setting changed | "This tip comes from Adam's listening. It says why, and how often this kind of tip helped. Nothing changes until I tap Apply." |
+| 3:15–3:35 | **M13** Recommended for you, point at the reasons | "Every recommendation has a reason, like children who liked this book also liked that one." |
+| 3:35–4:35 | **M10** Community: friends list, share a book to the feed, switch to the second account, react, **Save to my library**, open a chat with a shared book. Try a wrong invite code once | "Families share books in a members-only feed. Saving makes a private copy, so the original stays the same. A wrong invite code is rejected." |
+| 4:35–4:50 | Back to home | "That's my part of the app. Thank you for watching." |
 
 ### Demo tips
-- **Show your own modules first and longest** (Community, Smart tips, Recommendations, Insights). Accounts and the Paige tour are M11, which is Yi Xu's module, so show them only briefly as part of the app flow. The rubric gives the most marks to design, technical complexity and UI/UX.
-- Show **one error case** (wrong PIN, or an invite code that doesn't exist). The rubric has marks for error handling.
-- Keep taps slow so viewers can follow. Hold each important screen for 2–3 seconds.
-- If AI story making is slow, don't wait on camera. Use a book that is already made.
-- Add simple captions in CapCut (for example "Smart tips", "Recommendations") if you don't want to talk the whole time.
-- Export as **MP4, 1080p**, check it is under 5:00, upload to Google Drive, set to "Anyone with the link can view", and test the link in incognito.
+- **Spend the most time on M10, M12 and M13**, since those are your new AP2 modules and the rubric gives most marks to design, technical work and UI/UX.
+- M5 (the player) and M11 (accounts and Paige) are Yi Xu's. Only pass through them as part of the flow and don't present them as yours.
+- Show **at least one error case** (wrong PIN or wrong invite code). There are marks for error handling.
+- Tap slowly and hold each important screen for 2 to 3 seconds.
+- If something loads slowly, don't wait on camera. Cut it later.
+- Add short captions in CapCut (for example "M12 Smart tips") if you don't want to talk the whole time.
+- Export as **MP4, 1080p**, check it's under 5:00, upload to Google Drive, set to "Anyone with the link can view", and test the link in incognito.
 
 ### During the face-to-face viva (30 min)
 - Bring: phone (charged, app installed, demo accounts logged in), laptop with the slides PDF and the demo video offline, charger, HDMI or USB-C adapter, a printed copy of the report for your own reference.
