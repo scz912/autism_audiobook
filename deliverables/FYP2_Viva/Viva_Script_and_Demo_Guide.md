@@ -44,8 +44,8 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
 **Slide 2: Problem Statement** (20 s)
 > Autistic children can get overwhelmed by sudden sounds, fast narration and busy screens. Apps like Audible and Libby mostly just let you change the speed, with no calm visuals or caregiver control. Settings never adapt to the child, and families have no safe place to share stories.
 
-**Slide 3: Objectives and Status** (20 s)
-> We have five objectives. The first two were done in AP1. This semester I built the sensory-safe app and added smart tips, recommendations and a community hub. For the last one, nine autistic teenagers and one caregiver tested the app.
+**Slide 3: Subtitle Objectives and Status** (20 s)
+> My subtitle has four objectives. The first two were done in AP1. This semester I finished the sensory-friendly app, and the fourth objective was added for the new smart tips, recommendations and community hub. For the common objective on evaluation, nine autistic teenagers and one caregiver tested the app.
 
 **Slide 4: Methodology** (20 s)
 > We followed user-centred design with Agile. Requirements came from the literature, an app review, a survey of 89 users and our AP1 viva. Then we designed the UI and UML diagrams, built the system in five two-week sprints, and tested and improved it.
@@ -149,6 +149,7 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
   - "How do you know a tip helped?" → Wellbeing score (finish rate and less struggle) is compared before and after 3 more sessions.
   - "What if Gemini is down?" → Every AI step has a fallback. The tips still show in the learned order.
   - "How is children's privacy protected?" → Books are private by default, the hub is members only, no names are sent to AI, and music taste keeps only genre counts.
+  - "Why four subtitle objectives when FYP 1 had three?" → The fourth was added in AP2 because the panel asked for more scope. The community hub, smart tips and recommendations needed their own objective. The three common objectives are the same, and number 3 now says "usability and acceptance" instead of "effectiveness".
   - "What did the UAT show?" → 9 teenagers (7 on video, 2 in photos only). Most stayed calm, one covered his forehead during a story, piano was the favourite for the 3 who tried it, and 4 accepted the Al-Quran audio. Be clear that these are observations, not questionnaire scores. One caregiver (the ustaz) also answered the caregiver questionnaire: all positive, SUS 100.
   - "How did you evaluate the caregiver side?" → The ustaz at the pondok, who cares for the teenagers every day, tried the caregiver screens and answered 21 questions plus the SUS by WhatsApp. He rated every feature easy, useful or yes, and the SUS score was 100. He did not want to be photographed, so there is no photo.
   - "Is one person enough?" → No. It shows a real caregiver could use every feature, but one perfect score can be politeness and does not prove there are no problems. A study with five or more parents is planned (Section 9.7).
