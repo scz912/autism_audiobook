@@ -45,7 +45,7 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
 > Sudden sounds, fast narration and busy screens can overload autistic children. Audible and Libby only let you change the speed, with no calm visuals or caregiver control. Settings never adapt to the child, the right book is hard to find, and families have no safe place to share stories.
 
 **Slide 3: Objectives and Status** (20 s)
-> We have five objectives. The first two were done in AP1. This semester I built the sensory-safe app and added smart tips, book recommendations and a community hub. The last objective is partly done: we tested with nine autistic teenagers, and testing with caregivers is left for future work.
+> We have five objectives. The first two were done in AP1. This semester I built the sensory-safe app and added smart tips, book recommendations and a community hub. The last objective is done with a small group: nine autistic teenagers tested the child side, and one caregiver, the ustaz who looks after them, tested the caregiver side.
 
 **Slide 4: Methodology** (20 s)
 > We used user-centred design with Agile. Requirements came from the literature, an app review, a survey of 89 users and the AP1 viva. We designed the UI rules and UML diagrams, then built the system in five sprints, tested it, and improved it from the feedback.
@@ -75,13 +75,13 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
 > We have 108 backend unit and feature tests with 798 assertions, and 101 Flutter widget tests, all passing. I also ran 18 black-box system tests traced to the requirements on the live server, including error cases like Gemini being down.
 
 **Slide 13: User Testing** (20 s)
-> We tested with nine autistic teenagers at a pondok in Nilai. Most stayed calm, one covered his forehead during a story, piano was the favourite for all three who tried it, and four accepted the Al-Quran audio.
+> We tested with nine autistic teenagers at a pondok in Nilai. Most stayed calm, one covered his forehead during a story, piano was the favourite for all three who tried it, and four accepted the Al-Quran audio. The ustaz then tried the caregiver features and answered our questionnaire. He rated every feature easy or useful, and his SUS score was 100. That is only one person, so we still plan a bigger study with parents.
 
 **Slide 14: Stakeholder Collaboration** (20 s)
 > We worked with the pondok, with Dr. Wong Yiing Siing from the Music Department, with our 89 survey respondents, and with our supervisor. Their feedback shaped the work: for example, the session needed a real server, so we deployed to the cloud.
 
 **Slide 15: Conclusion and Future Work** (15 s)
-> To conclude, all 13 modules are built and running, all 209 automated tests pass, and real users have tried the app. For future work, we plan a study with caregivers, a teacher account for centres, and a Google Play release.
+> To conclude, all 13 modules are built and running, all 209 automated tests pass, and real users have tried the app. For future work, we plan a usability study with more parents, a teacher account for centres, and a Google Play release.
 
 **Slide 16: References** (3 s)
 > These are the main references.
@@ -147,5 +147,6 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
   - "How do you know a tip helped?" → Wellbeing score (finish rate and less struggle) is compared before and after 3 more sessions.
   - "What if Gemini is down?" → Every AI step has a fallback. The tips still show in the learned order.
   - "How is children's privacy protected?" → Books are private by default, the hub is members only, no names are sent to AI, and music taste keeps only genre counts.
-  - "What did the UAT show?" → 9 teenagers (7 on video, 2 in photos only). Most stayed calm, one covered his forehead during a story, piano was the favourite for the 3 who tried it, and 4 accepted the Al-Quran audio. Be clear that these are observations, not questionnaire scores, and that caregiver testing is future work.
-  - "Why no caregiver evaluation?" → There was no time in this semester. The testing day at the pondok focused on the teenagers. The caregiver evaluation (SUS questionnaire and short interviews) is planned as future work, and the plan is in Chapter 9.7 of the report.
+  - "What did the UAT show?" → 9 teenagers (7 on video, 2 in photos only). Most stayed calm, one covered his forehead during a story, piano was the favourite for the 3 who tried it, and 4 accepted the Al-Quran audio. Be clear that these are observations, not questionnaire scores. One caregiver (the ustaz) also answered the caregiver questionnaire: all positive, SUS 100.
+  - "How did you evaluate the caregiver side?" → The ustaz at the pondok, who cares for the teenagers every day, tried the caregiver screens and answered 21 questions plus the SUS by WhatsApp. He rated every feature easy, useful or yes, and the SUS score was 100. He did not want to be photographed, so there is no photo.
+  - "Is one person enough?" → No. It shows a real caregiver could use every feature, but one perfect score can be politeness and does not prove there are no problems. A study with five or more parents is planned (Section 9.7).
