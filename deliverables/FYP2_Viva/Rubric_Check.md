@@ -33,3 +33,12 @@ Rubric: WIA3002 Academic Project II, Viva Assessment Form (Panel).
 - No semicolons left on any slide.
 - Caregiver testing is now described as future work on slides 3, 13, 14 and 15, not as a next step this semester.
 - Module ownership now matches Yi Xu's split: M11 Accounts and Onboarding is hers, so the Accounts and Paige slide was removed and "My 4 new modules" is now "My 3 new modules". Module names now match her slide.
+
+## Use case diagram simplified (slide 7)
+
+- Now shows only my modules M10, M12 and M13. M11 Accounts and Onboarding is Yi Xu's, so it is left out of my slide.
+- One "Registered User" actor holds the shared use cases. Caregiver and Independent User inherit from it (generalisation), so their lines are not drawn twice.
+- The Child and the Independent User connect only to the listening use cases (UC12.1, UC13.1, UC13.3).
+- Connecting lines: 37 down to 17. Files: `diagrams/usecase_simplified.drawio` and `.png`.
+- The FYP 2 report still uses the older AP2 diagram with M11. It is still valid UML, just busier.
+

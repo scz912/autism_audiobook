@@ -38,7 +38,7 @@ Slides: [Canva viva deck, FYP1 design](https://www.canva.com/d/qpRYGGDdgCykcNk),
 > The app is built with Flutter. It talks to a Laravel API with 90 endpoints on Railway, stores data in MySQL, and uses Gemini for stories, pictures, narration and the wording of smart tips.
 
 **Slide 7: Use Case Diagram** (10 s)
-> This use case diagram shows the modules added in AP2, with four actors: a member, the caregiver, the child, and Gemini AI.
+> This use case diagram shows my three modules. A registered user, who is a caregiver or an independent teenager, uses the community hub, smart tips and recommendations. The child or teenager listens, and that listening feeds the tips and picks. Gemini AI helps write the tips.
 
 **Slide 8: Community Hub** (25 s)
 > The community hub is a members-only space. A caregiver joins with an invite code, adds friends, chats, and shares a book to the feed. Others can react, comment and save a private copy. Books are private by default, and three rules decide who can see, open and edit each book. Here you can see the feed, friends and chat screens.
