@@ -17,7 +17,7 @@ Upload checklist:
 
 ## Part 1: Slide presentation script (about 5 minutes)
 
-Slides: [Canva viva deck (FYP1 design)](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides. About 680 words, which is about 4 min 45 s at a calm speed. Practise once with a timer. If you run over, skip the lines marked *(optional)*.
+Slides: [Canva viva deck](https://www.canva.com/d/euMZ7D1g1Qf8X8E), 17 slides. About 680 words, which is about 4 min 45 s at a calm speed. Practise once with a timer. If you run over, skip the lines marked *(optional)*.
 
 **Slide 1: Title** (15 s)
 > Assalamualaikum and good day. My name is Soh Chang Zheng. My project is Audiobook for Autism, and my subtitle is Visual Playlist. My supervisor is Dr. Nazean Jomhari, and my teammate Tiew Yi Xu works on the subtitle Composing the Song.
@@ -31,11 +31,11 @@ Slides: [Canva viva deck (FYP1 design)](https://www.canva.com/d/qpRYGGDdgCykcNk)
 **Slide 4: 13 Modules, One App** (20 s)
 > The system has 13 modules. My part is on the left, including four new modules: the community hub, accounts with the Paige tour, AI smart tips and book recommendations. My teammate's part, on the right, covers stories, music and the Al-Quran books.
 
-**Slide 5: Technical Tools** (20 s)
+**Slide 5: Architecture** (20 s)
 > The app is built with Flutter. It talks to a Laravel API with 90 endpoints, hosted on Railway. Data is stored in MySQL, with 49 migrations. Google Gemini writes the stories, draws the pictures, reads the narration, and words the smart tips.
 
 **Slide 6: Use Case Diagram** (15 s)
-> This use case diagram shows the main actors: the caregiver, the child, the independent teenager, and Gemini.
+> This use case diagram covers my four new modules. It has four actors: a member, who can be a caregiver or a teenager, the caregiver, the child, and Gemini AI.
 
 **Slide 7: Community Hub** (30 s)
 > The community hub is a members-only space for families. A caregiver joins with an invite code, adds friends, chats one-to-one or in groups, and shares a book to the feed. Others can react, comment and save a private copy. All books are private by default, and three rules decide who can see, open and edit each book, so nothing is shared by accident.
