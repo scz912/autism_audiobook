@@ -1,7 +1,6 @@
 # AP2 Logbook Entries for e-Supervision
 
-Soh Chang Zheng (23004994). Same meetings as Tiew Yi Xu's logbook, because we attended together.
-The WhatsApp discussion on 11/11/2026 about renaming the title is left out, because the title stayed the same.
+Soh Chang Zheng (23004994). Same meetings as Yi Xu's logbook since we went together.
 
 ---
 
@@ -13,14 +12,12 @@ The WhatsApp discussion on 11/11/2026 about renaming the title is left out, beca
 
 **Discussion/Summary**
 
-Met Dr. Nazean at PONDOKU @ UM with Yi Xu to show the progress of the app and get feedback on what should be added. Dr. Nazean suggested making the interface more attractive for autistic children while keeping it calm and simple. We also planned the next meetup.
+Yi Xu and I met Dr. Nazean at PONDOKU @ UM to show her our app progress. She gave feedback on what to add, and said the UI should look more attractive for autistic children but still stay calm and not too busy. We also set the next meetup.
 
 **Agreed Action Items**
 
-- Improve the child interface so it is more attractive for autistic children (colours, pictures, layout) without making it busy.
-- Continue building the new modules and show the progress at the next meeting.
-
-**Supporting Documents:** none (no photo taken).
+- Improve the UI so it looks nicer for the kids (colours, pictures, layout).
+- Keep working on the new modules and show Dr. Nazean at the next meeting.
 
 ---
 
@@ -32,13 +29,13 @@ Met Dr. Nazean at PONDOKU @ UM with Yi Xu to show the progress of the app and ge
 
 **Discussion/Summary**
 
-Met Dr. Nazean at PONDOKU @ UM to show our progress. The project title stays the same. We discussed adding a music genre analyser for Yi Xu's part, which tracks the genres a user listens to on YouTube so the app can learn their music taste. We also planned the dates for the next meetup and for the user testing visit to PONDOKU in Nilai, Negeri Sembilan.
+Showed Dr. Nazean our progress again at PONDOKU @ UM. We kept the same project title. We talked about adding a music genre analyser for Yi Xu's part, where the app checks what genres the user listens to on YouTube so it knows their music taste. We also talked about when to go to PONDOKU Nilai for user testing.
 
 **Agreed Action Items**
 
-- Yi Xu to add the YouTube music genre analyser (music taste tracking).
-- Soh to continue the AI adaptive settings (smart tips) and book recommendations, which can use the music taste.
-- Confirm the date for the user testing at PONDOKU Nilai.
+- Yi Xu adds the YouTube music genre analyser.
+- I continue the smart tips and book recommendations.
+- Fix the date for the user testing at Nilai.
 
 ---
 
@@ -50,14 +47,12 @@ Met Dr. Nazean at PONDOKU @ UM to show our progress. The project title stays the
 
 **Discussion/Summary**
 
-Met Dr. Nazean at PONDOKU @ UM to show the final progress of the completed application. We went through the app together and finalised it for user testing. We also confirmed the date to go to PONDOKU in Nilai for the user testing.
+Met Dr. Nazean to show her the finished app. We went through it together and finalised it for the user testing. We also confirmed the date to go to PONDOKU Nilai.
 
 **Agreed Action Items**
 
-- Fix the remaining small issues and deploy the app to the cloud so it can be used outside campus.
-- Prepare the user manual, the testing questions and the phones for the user testing on 11 December.
-
-**Supporting Documents:** User manual (optional).
+- Fix the small bugs left and put the app on the cloud server so it works outside campus.
+- Get the user manual, testing questions and phones ready for 11 December.
 
 ---
 
@@ -69,15 +64,15 @@ Met Dr. Nazean at PONDOKU @ UM to show the final progress of the completed appli
 
 **Discussion/Summary**
 
-Went to PONDOKU Nilai (81 Jalan Lili 3, Laman Lili, Nilai Impian, Nilai) to carry out user testing with the autistic teenagers. We observed how they used the app, their reactions to the stories, read-along, piano and Al-Quran audio, and whether the background music made them uncomfortable. We recorded videos and photos for our analysis.
+Went to PONDOKU Nilai (81 Jalan Lili 3, Laman Lili, Nilai Impian, Nilai) to test our app with the autistic teenagers. We watched how they used it, how they reacted to the stories, piano and Al-Quran audio, and whether the background music bothered them. We took videos and photos so we could go through them later.
 
 **Agreed Action Items**
 
-- Review the testing videos and record the observations in the feedback sheet.
-- Fix any issues found during testing.
-- Write the user acceptance testing results in the FYP 2 report.
+- Go through the videos and fill in the feedback sheet.
+- Fix any problems we saw during the testing.
+- Write the testing results into the FYP 2 report.
 
-**Supporting Documents:** testing photos with faces blurred (uat4_blur.jpg, uat5_blur.jpg). Do not upload photos where faces can be seen.
+**Supporting Documents:** the testing photos with faces blurred (uat4_blur.jpg, uat5_blur.jpg). Don't upload photos where faces can be seen.
 
 ---
 
@@ -89,9 +84,9 @@ Went to PONDOKU Nilai (81 Jalan Lili 3, Laman Lili, Nilai Impian, Nilai) to carr
 
 **Discussion/Summary**
 
-Invited by Dr. Nazean to her HCI lecture session at Stroustrup Lab, FSKTM. We showed the app to the HCI students so they could give their views on how our frontend can be improved.
+Dr. Nazean invited us to her HCI class at Stroustrup Lab, FSKTM. We showed our app to the HCI students and they gave their opinions on how our frontend can be better.
 
 **Agreed Action Items**
 
-- Consider the HCI students' suggestions for the frontend.
-- Finish the FYP 2 report, slides and recorded videos for the final viva.
+- Look through the students' comments and improve the frontend where we can.
+- Finish the report, slides and videos for the final viva.
