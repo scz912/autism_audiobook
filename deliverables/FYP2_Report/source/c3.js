@@ -391,7 +391,19 @@ function ch9() {
   ]));
 
   add(H2('9.7 Caregiver Evaluation'));
-  add(P('The caregiver evaluation planned in AP1 was not carried out within AP2, because the testing day at the pondok focused on the teenagers and there was no time for caregivers to try the caregiver features. This is a limitation of the evaluation of objective 3. The planned method, ready to use, is:'));
+  add(P('After the UAT day, one caregiver tried the caregiver side of the app: an ustaz (teacher) at the pondok who looks after the autistic teenagers every day. He used the caregiver screens at the pondok and then answered a short questionnaire in English and Malay, sent to him by WhatsApp. He did not wish to be photographed or recorded, so there is no photo or video of this part. The questionnaire had 21 items on the caregiver features (Table 9.11) and the ten SUS items (Brooke, 1996).'));
+  add(T(9, 'Caregiver questionnaire answers (one caregiver, a teacher at the pondok).', ['Module', 'What was asked', 'Answer'], [
+    ['M1 Login and Guardian PIN', 'Signing up and logging in with a name and PIN. Whether the Guardian PIN keeps the child in Child Mode.', 'Easy. Yes.'],
+    ['M2 Child Profiles and Settings', 'Adding a child profile. Whether the child settings are useful for an autistic child.', 'Easy. Useful.'],
+    ['M3 Content Library and Upload', 'Uploading a story. Finding, filtering and editing books.', 'Easy. Easy.'],
+    ['M7 Listening Insights', 'Whether the listening report is easy to understand and helps follow the child\'s progress.', 'Easy. Yes.'],
+    ['M12 AI Adaptive Settings', 'Whether the smart tips and reasons are easy to understand, whether he likes that nothing changes until he applies a tip, and whether he would apply the tips.', 'Easy. Yes. Yes.'],
+    ['M13 Book Recommendations', 'Whether the recommended books and Today\'s pick suit the child, and whether the reasons help him trust them.', 'Suitable. Yes.'],
+    ['M10 Community Hub', 'Joining and adding a friend, whether he would share books with other families, and whether he feels his books stay private.', 'Easy. Yes. Yes.'],
+    ['Overall', 'Overall impression, suitability for families with an autistic child, whether he would recommend the app, and what to improve.', 'Good. Yes. Yes. No changes suggested.'],
+  ], [1.7, 3.8, 1.5]));
+  add(P('He answered every SUS item in the most positive way (5 for the positive statements and 1 for the negative ones), which gives a SUS score of 100. In person he said the app was overall quite okay and suitable for families with autistic children.'));
+  add(P('This result must be read with care. It comes from one caregiver, who is a teacher rather than a parent and who knew the researchers, so politeness may have raised the scores, and a perfect score from one person does not show that the caregiver side has no problems. It does show that a caregiver who works with autistic teenagers every day could use every caregiver feature and found them suitable. The larger study planned in AP1 is still needed:'));
   add(numbered([
     'Recruit 5 or more caregivers or teachers of autistic children through the supervisor\'s network.',
     'Each caregiver does five tasks: create a child profile and settings, upload or generate a book, open Child Mode and exit with the PIN, read insights and act on a smart tip, and join the community and share a book.',
@@ -424,7 +436,7 @@ function ch10() {
   add(T(10, 'Achievement of the project objectives.', ['Objective', 'Status', 'Evidence'], [
     ['Common 1: identify autism-friendly requirements', 'Achieved (AP1)', 'Literature review, product review and survey (Chapters 4 and 6).'],
     ['Common 2: design and develop the system', 'Achieved', '13 modules built, tested and deployed (Chapters 7 and 8).'],
-    ['Common 3: evaluate usability and acceptance', 'Partly achieved', '209 automated tests passed, 18 system test cases, UAT with autistic teenagers; caregiver SUS still to be done (Chapter 9).'],
+    ['Common 3: evaluate usability and acceptance', 'Achieved (small sample)', '209 automated tests passed, 18 system test cases, UAT with 9 autistic teenagers, and one caregiver who rated every caregiver feature positively with a SUS score of 100. A larger caregiver study is still needed (Chapter 9).'],
     ['Subtitle 1: audio and visual design principles', 'Achieved (AP1)', 'Design drivers and rules (Sections 4.1.6 and 4.1.7) applied in Section 8.7.'],
     ['Subtitle 2: analyse existing apps', 'Achieved (AP1)', 'Tables 4.2 and 4.3.'],
     ['Subtitle 3: visual playlist, child navigation, caregiver personalisation', 'Achieved', 'M1, M2, M3, M7 and Child Mode, using the M5 player (Sections 7.8 and 8.5.1). UAT tasks 1, 2 and 5 with autistic teenagers (Section 9.6).'],
@@ -443,7 +455,7 @@ function ch10() {
   ]));
   add(H2('10.4 Limitations'));
   add(bullets([
-    'The caregiver evaluation (SUS) has not been done yet.',
+    'Only one caregiver, a teacher at the pondok, evaluated the caregiver features, so the SUS score of 100 cannot be generalised to parents.',
     'The UAT group was small and the session short, so long-term effects on engagement or comprehension are not shown.',
     'Smart tips and recommendations were tested with unit and feature tests and sample data, but not yet with weeks of real listening.',
     'The release is Android only; music-taste tracking also needs Android and the user\'s own phone.',
@@ -451,7 +463,7 @@ function ch10() {
   ]));
   add(H2('10.5 Future Work'));
   add(bullets([
-    'Run the caregiver evaluation with SUS and interviews, and a longer study (for example four weeks) to see whether smart tips and recommendations improve completion and comfort.',
+    'Run the caregiver evaluation with five or more parents, with SUS and interviews, and a longer study (for example four weeks) to see whether smart tips and recommendations improve completion and comfort.',
     'Use the UAT results to adjust default settings, wording and the tour.',
     'Release on the Google Play Store and build the iOS version.',
     'Add a teacher or centre account that manages a group of children, for schools and pondok.',
@@ -470,7 +482,7 @@ function ch10() {
     ['Risks', 'AI cost and policy changes, protecting children\'s data, and the need for research evidence before making claims about learning.'],
   ], [1.6, 5]));
   add(H2('10.7 Closing Remarks'));
-  add(P('The project shows that one app can combine sensory safety, personalisation that adapts with the user, caregiver control and safe sharing for autistic users. With the caregiver evaluation and a longer study, the system can become a useful tool for inclusive learning for autistic children and teenagers in Malaysia.'));
+  add(P('The project shows that one app can combine sensory safety, personalisation that adapts with the user, caregiver control and safe sharing for autistic users. With a larger caregiver evaluation and a longer study, the system can become a useful tool for inclusive learning for autistic children and teenagers in Malaysia.'));
   return o;
 }
 
