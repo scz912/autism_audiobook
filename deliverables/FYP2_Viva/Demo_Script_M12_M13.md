@@ -2,104 +2,126 @@
 
 Soh Chang Zheng (23004994) · Audiobook for Autism: Visual Playlist
 
-This is a more detailed version of the M12 and M13 part of the demo video. It takes about **2 minutes 15 seconds**. A full 5-minute plan that fits it is at the end.
+**Idea of the demo:** one caregiver account with two children, **Adam** and **Bob**. The same app gives them different tips and different books, because it learns from each child's own listening. That's the easiest way to show the panel it really is personalised.
+
+Length: about **2 min 30 s** (clips 1 to 3). Clip 4 is optional and adds about 30 s.
 
 ---
 
-## 1. Set up the demo data (the day before)
+## 1. Set up the data
 
-Smart tips and recommendations only appear after real listening, so the data has to be ready before you record. Each step below is what the app's rules need.
+### Adam: a child who struggles a bit (already done)
+Your screen already shows what we need:
+- Smart tips: **2 pending**
+  - **Reading speed 1.00× → 0.90×**: "Slower speed helps you follow the story better."
+  - **Read-along highlight Off → On**: "Lit words help you read along easily."
+- Both have the small ✨ mark, which means Gemini checked and worded them.
+- Recommended for you: 3 books, each **Fits a calm mood**, at Medium, Hard and Easy.
 
-### For M12 Smart tips (child "Adam")
+Don't tap Apply on anything before recording. If you already did, set speed back to 1.0 and read-along back to Off in Adam's settings, then tap **Check again**.
 
-1. In Adam's profile settings, set **Reading speed 1.0**, **Auto-play next page ON** and **Read-along highlight OFF**.
-   - Read-along has to be off, or the read-along tip can never appear.
-2. In Child Mode, let Adam listen to **at least 3 sessions** (3 books, or the same book 3 times), all within the last 30 days. Use the 4-page default books.
-3. In **every** session, tap **Back** once or twice and **Pause** a couple of times. Let one session stop before halfway.
-   - Why: the rules need at least 3 sessions with pages. Going back on 1 page in 4 (0.25 per page) is already "a lot". With the pauses and the early stop, the struggle score goes over 0.4.
-4. This should give you three tips, one per setting:
-   - **Reading speed 1.0 → 0.9**: "Lots of going back and pausing. Slower may help."
-   - **Read-along highlight Off → On**: "Lit-up words help to follow the story."
-   - **Auto-play next page On → Off**: "You often go back. Turn pages yourself instead."
-5. On Insights, pick Adam and tap **Check now** once to make sure the tips come up. Don't apply any of them yet.
+### Bob: a new child (already done)
+Also ready, as long as Bob has **no** listening yet:
+- Smart tips: **No tips yet**, with a **Check now** button.
+- Recommended for you: **Just right for you** (two Hard books) and **Loved by other readers** (Kucing Comel Bernama Oren).
+- Below that: **No listening activity yet**.
 
-### For M13 Recommendations
+**Record clips 1 to 3 before Bob listens to anything.** Once Bob plays a book, his "new child" screen is gone.
 
-1. Let Adam **finish 4 or more books** (4 is where the list becomes fully personal). Pick a mood in Child Mode, for example **Calm**.
-2. For "Readers of ... liked it", collaborative filtering needs **at least 2 other children** who finished the same book as Adam *and* another book Adam hasn't read:
-   - In the second account (Demo Family 2), make **two children**, for example Sara and Ben.
-   - Let both finish "Book A" (one Adam also finished) and "Book C" (one Adam hasn't read).
-   - Starter books work across families, because copies are matched by their original.
-3. Make a **new child "Lina"** with no listening at all. She shows the cold start.
-4. Check **Insights → Recommended for you** for Adam and for Lina, and note which reasons come up. The app shows the single reason that added most to each pick's score, so it may not always be the one you planned.
-
-### Before you press record
-- Internet on. Gemini is only used to check and word the tips, so without it the tips still show, just without the "Checked by AI" mark.
-- Sign in as Demo Parent, with Insights open.
+### Bob after listening (only for the optional clip 4)
+After clips 1 to 3 are recorded, give Bob the opposite habits to Adam, a fast and confident reader:
+1. In Bob's settings: **Reading speed 1.0**, **Auto-play next page ON**, **Text size normal**, **Read-along ON**.
+2. In Child Mode, let Bob listen to **3 or more books** and **finish every one**.
+3. On every page, tap **Next** before the page turns by itself. **Never tap Back.**
+4. In every session, tap **Bigger text** in the player the same number of times, for example twice.
+5. You should then get different tips from Adam's:
+   - **Reading speed 1.0 → 1.1**, roughly "You skip ahead a lot. A bit faster may suit you."
+   - **Text size → bigger**, roughly "You often make the words bigger."
+   - Gemini may word them a little differently.
+6. Tap **Check now** on Bob once to make sure the tips are there.
 
 ---
 
-## 2. M12 AI Adaptive Settings (about 1 min 20 s)
+## 2. Clip 1: Adam's smart tips (about 60 s)
 
 | Time | What to show | What to say |
 |---|---|---|
-| 0:00–0:10 | Insights page. Select **Adam** at the top | "This is M12, AI Adaptive Settings. The app looks at how Adam has been listening and suggests setting changes for him." |
-| 0:10–0:25 | Tap **Check now** ("Checking…"), then the **Smart tips** card with up to 3 tips | "While Adam listens, the player saves simple signals: going back a page, pausing, tapping Next, stopping early, and any speed or text-size changes he made himself. It never records his voice or what he says." |
-| 0:25–0:40 | Point at the first tip: **Reading speed, Now 1.0 → New 0.9**, and its reason | "Every tip says why. Here Adam goes back and pauses a lot, so reading a little slower may help. Tips come from rules first, and last week counts twice as much as the week before. If a child keeps choosing a setting himself, that choice wins over our guess." |
-| 0:40–0:50 | Point at the **Checked by AI** mark (and **Helped n of m times before** if it shows) | "Then a learning model, Thompson sampling, ranks the tips by what worked before for Adam and for other children. Gemini only picks and words the best three. It can't invent a new setting or a new value." |
-| 0:50–1:00 | Tap **Apply** on the speed tip. It shows **Applied**. Open Adam's settings to show speed 0.9, then go back | "Nothing changes until I tap Apply. Now Adam's reading speed is 0.9." |
-| 1:00–1:10 | On the read-along tip tap **Edit**, change the value in "Change it", **Save**. On the auto-play tip tap **Skip** (**Skipped**) | "I can also edit a tip or skip it. Each answer teaches the model. Apply counts as a full yes, Edit as half a yes, and Skip as a no." |
-| 1:10–1:20 | Stay on the card | "The app also checks whether a tip really helped. After three more sessions it compares how many books Adam finishes and how much he struggles, before and after. That result counts more than my tap, so tips that don't help stop coming." |
-
-**If no tips show:** the card says "Listen to a few more books first" (fewer than 3 sessions) or "All good! Nothing to change". Say: "With little listening, the app waits instead of guessing." Then cut to a recorded take that has tips.
-
-**If "Not much listening yet. Tips may change." shows:** that means fewer than 5 sessions, so the app marks the tips as low confidence. It's fine to point at it, since it shows the app is honest about how sure it is.
+| 0:00–0:08 | Insights. Viewing: tap **Adam** | "This is M12, AI Adaptive Settings. I have two children in one account, Adam and Bob. First, Adam." |
+| 0:08–0:20 | Smart tips card, **2 pending** | "While Adam listens, the player saves simple signals: going back a page, pausing, tapping Next, stopping early, and any speed or text changes he makes himself. Adam goes back and pauses a lot." |
+| 0:20–0:32 | Point at **Reading speed 1.00× → 0.90×** and its reason | "So the app suggests a slightly slower speed, and it says why: a slower speed helps him follow the story. The tip comes from rules first, with last week counting twice as much as the week before." |
+| 0:32–0:40 | Point at the small ✨ mark | "The ✨ means Gemini checked it. A learning model called Thompson sampling ranks the tips by what has worked before, and Gemini only chooses and words the best ones. It can't make up its own setting or value." |
+| 0:40–0:50 | Point at **Read-along highlight Off → On** | "The second tip turns on read-along, so the words light up as they're read. There are never more than three tips, one per setting." |
+| 0:50–1:00 | Tap **Apply** on reading speed (it shows **Applied**). Tap **Skip** on read-along | "Nothing changes until I tap Apply. Apply, Edit and Skip all teach the model. After three more sessions, the app checks whether Adam finished more books and struggled less, and that result counts more than my tap." |
 
 ---
 
-## 3. M13 Book Recommendations (about 55 s)
+## 3. Clip 2: Bob, a new child (about 25 s)
 
 | Time | What to show | What to say |
 |---|---|---|
-| 0:00–0:10 | Scroll down Insights to **Recommended for you** (Adam selected): 3 books | "This is M13, Book Recommendations. It picks three books for Adam from the family's own library, and each one says why." |
-| 0:10–0:30 | Point at each reason, for example **Like "Book A"**, **Readers of "Book A" liked it**, **Fits a calm mood**, **Just right for you** | "There are two main parts. Content-based filtering finds books like the ones Adam enjoyed, by topic, category, difficulty and the music. Collaborative filtering finds what other children who liked the same book also liked. It also uses today's mood and picks a difficulty just above what he usually finishes." |
-| 0:30–0:38 | Point out the three picks are different kinds of book | "The list is kept varied, so it isn't three almost identical books, and a book he just finished is pushed down." |
-| 0:38–0:48 | Switch the child to **Lina** (no history). Her picks show **Loved by other readers** or **New** | "Lina is new, so there's no history yet. She gets books other children loved. As she listens, the list moves from popular books to her own taste." |
-| 0:48–0:55 | Tap one pick. It opens a preview | "The caregiver can preview a pick. The same recommender gives the child **Today's pick** in Child Mode, so it all runs on our own server with no outside service." |
-
-If you have time, also show **Child Mode → pick a mood → Today's pick** (10 s): "The child picks a mood and gets one book, the top pick for that mood."
+| 0:00–0:10 | Viewing: tap **Bob**. Smart tips shows **No tips yet** | "Bob is new and hasn't listened yet. The app doesn't guess. It needs at least three sessions before it suggests anything." |
+| 0:10–0:25 | Tap **Check now**. It still shows no tips, or "Listen to a few more books first". Scroll to **No listening activity yet** | "So for Bob it waits. A tip with no evidence could upset a sensitive child, so no data means no tip." |
 
 ---
 
-## 4. Full 5-minute plan with the longer M12 and M13
+## 4. Clip 3: recommendations, Adam vs Bob (about 60 s)
+
+| Time | What to show | What to say |
+|---|---|---|
+| 0:00–0:08 | Still on **Bob**, scroll to **Recommended for you** | "This is M13, Book Recommendations. Every pick says why." |
+| 0:08–0:25 | Point at **Just right for you** on the two Hard books, then **Loved by other readers** on Kucing Comel Bernama Oren | "Bob has no history, so this is the cold start. 'Just right for you' means the book is made for his age group, and 'Loved by other readers' is a book other children rated highly. That rating is a Bayesian average, so a book with only one good rating can't jump to the top." |
+| 0:25–0:35 | Tap **Adam** at the top, scroll to **Recommended for you** | "Now Adam, in the same account. His list is completely different." |
+| 0:35–0:50 | Point at **Fits a calm mood** on all three, and the Medium, Hard and Easy badges | "Adam picked Calm as his mood today, so the app chose books whose background music is calm or gentle. The list is also kept varied: one easy, one medium and one hard, not three of the same, and a book he just finished is pushed down." |
+| 0:50–1:00 | Tap the ▶ on one pick to open it, then come back | "Under the hood it mixes content-based filtering, books like the ones he enjoyed, with collaborative filtering, what children who liked the same books also liked. As a child listens more, it moves from popular books to their own taste. The same pick shows to the child as Today's pick." |
+
+---
+
+## 5. Clip 4 (optional): Bob after listening (about 30 s)
+
+Record this only after Bob's listening from section 1.
+
+| Time | What to show | What to say |
+|---|---|---|
+| 0:00–0:12 | Viewing: **Bob**. Smart tips now shows his tips (speed up, bigger text) | "A few days later, Bob has listened to some books. He finishes them and taps Next a lot, so his tip is the opposite of Adam's: a little faster." |
+| 0:12–0:22 | Point at the **text size** tip | "He also made the text bigger himself in every book. When a child keeps choosing the same thing, that choice wins over our guess." |
+| 0:22–0:30 | Scroll to his **Recommended for you** | "And his books have changed too, now based on what he finished. Same app, two children, two different results." |
+
+---
+
+## 6. Where it goes in the 5-minute video
 
 | Time | Part |
 |---|---|
 | 0:00–0:10 | App icon, welcome screen, English or Malay |
 | 0:10–0:25 | **M1** Sign in with name and PIN |
-| 0:25–0:45 | **M2** Adam's profile and settings (speed 1.0, read-along off, so the tips make sense later) |
-| 0:45–1:10 | **M3** Library: search, open a book, upload a pasted text story |
-| 1:10–1:35 | Child Mode with PIN, pick a mood, **Today's pick**, play a few seconds, wrong PIN then right PIN |
-| 1:35–1:50 | **M7** Insights: minutes, sessions, mood trend |
-| 1:50–3:10 | **M12** Smart tips (section 2) |
-| 3:10–4:05 | **M13** Recommended for you (section 3) |
-| 4:05–4:50 | **M10** Community: your own community, invite code, share a book, second account saves a copy, wrong code |
+| 0:25–0:40 | **M2** Profiles: Adam and Bob, and Adam's settings |
+| 0:40–1:05 | **M3** Library: search, open a book, upload a pasted text story |
+| 1:05–1:25 | Child Mode with PIN, pick a mood, Today's pick, wrong PIN then right PIN |
+| 1:25–1:35 | **M7** Insights: sessions and recent activity |
+| 1:35–2:35 | **M12** Clip 1, Adam's tips |
+| 2:35–3:00 | **M12** Clip 2, Bob is new |
+| 3:00–4:00 | **M13** Clip 3, Adam vs Bob |
+| 4:00–4:50 | **M10** Community: your own community, invite code, share a book, second account saves a copy, wrong code |
 | 4:50–5:00 | "Thank you for watching" |
 
-Tips for recording:
-- Record M12 and M13 as their own clips, so a slow load can be cut.
-- Hold on each reason for 2 to 3 seconds and point with a tap, or add a caption in CapCut ("M12 Smart tips", "M13 Recommended for you").
-- Apply the speed tip only once. If you need a second take, set the speed back to 1.0 first and tap **Check again**.
+If you add clip 4, shorten M3 and M10 by 15 s each.
+
+**Recording tips**
+- Record each clip on its own and join them in CapCut, so any slow loading can be cut.
+- Hold each reason on screen for 2 to 3 seconds, or add a caption ("M12 Smart tips", "M13 Recommended for you").
+- For Adam, apply the speed tip only once. For a retake, set speed back to 1.0 and tap **Check again**.
+- The reasons on screen are whichever added most to each pick. If they change on the day, say what you see and keep the same explanation.
 
 ---
 
-## 5. Questions the panel may ask about M12 and M13
+## 7. Questions the panel may ask
 
 - **"Where is the AI?"** Three places. Learning from feedback (Thompson sampling), the hybrid recommender (content-based and collaborative filtering), and Gemini choosing and wording the tips. The rules come first so every tip can be explained.
+- **"Why are Adam's and Bob's results different?"** Everything is worked out per child from their own sessions: going back, pausing, Next taps, finishing, their own setting changes and today's mood. Bob has no sessions, so he gets no tips and cold-start books.
 - **"Why Thompson sampling?"** It learns from very little data, which suits a small app. It still tries a tip it's unsure about now and then, so good tips aren't missed. It also shares what worked across children, so a new child gets a sensible start.
-- **"What can Gemini change?"** Nothing directly. It only chooses from our candidate tips and writes the sentence. The server checks the setting and value, and only known settings and safe values pass (reading speed 0.5 to 2.0). When the rules guess a speed from struggle or rushing, they stay between 0.6 and 1.5. If Gemini is down, the tips show in the learned order.
+- **"What can Gemini change?"** Nothing directly. It only chooses from our candidate tips and writes the sentence. The server only accepts known settings and safe values (reading speed 0.5 to 2.0), and when the rules guess a speed they stay between 0.6 and 1.5. If Gemini is down, the tips still show in the learned order, just without the ✨ mark.
 - **"How do you know a tip helped?"** A wellbeing score, half books finished and half less struggle, is saved when a tip is applied. It's compared after 3 more sessions, or after 14 days with at least one. Up by 0.1 or more counts as helped, down by 0.1 as not helped.
-- **"Why at most three tips?"** So the caregiver isn't overloaded. There's one tip per setting, the strongest first.
-- **"How does the recommender handle a new child?"** Popularity (a Bayesian average rating), then it moves to personal taste as history grows. It's fully personal at 4 books.
+- **"Why did all of Adam's picks say 'Fits a calm mood'?"** Each pick shows the one reason that added most to its score. Today's mood was the strongest part for Adam, but his history, the book's difficulty and the variety step were also used.
+- **"How does the recommender handle a new child?"** Popularity, as a Bayesian average rating, plus fit. For a new child, fit means the book's age group matches the child's age. Once they finish books, it also means a difficulty just above what they usually finish. It moves to personal taste as history grows, and is fully personal at 4 books.
 - **"Is it tested?"** SettingsAdvisorTest (10), TipLearnerTest (5) and TipLearningTest (4) for M12. BookRecommenderTest (8) and RecommendationTest (2) for M13. All pass, as part of the 232 automated tests.
 - **"Privacy?"** Only the signals listed above are saved. No names go to Gemini. The recommender uses the app's own data and runs on our server.
