@@ -71,7 +71,7 @@ After clips 1 to 3, make Bob the opposite of Adam, a fast and confident reader:
 | 0:08–0:25 | Point at **Just right for you**, then **Loved by other readers** | "Because Bob is new, the app doesn't know what he likes yet. So it picks books made for his age, and a book other kids really enjoyed. One good rating isn't enough to push a book to the top. It needs a few." |
 | 0:25–0:35 | Tap **Adam**, scroll to **Recommended for you** | "Now look at Adam, same account. Completely different list." |
 | 0:35–0:50 | Point at **Fits a calm mood**, and the Easy, Medium and Hard labels | "Adam said he felt calm today, so he gets books with calm, gentle music. And it mixes things up, one easy, one medium, one hard, so he doesn't get three books that are all the same. A book he's just finished won't come straight back either." |
-| 0:50–1:00 | Tap ▶ on one book, then go back | "Behind this, it looks at books similar to the ones he liked, and at what other kids who liked the same books went on to enjoy. The more he listens, the more the picks are about him. His top pick is also what he sees as Today's pick in Child Mode." |
+| 0:50–1:00 | Tap ▶ on one book, then go back | "The app finds books in two ways: books similar to the ones Adam liked, and books that other kids who liked the same stories also enjoyed. New kids like Bob start with popular books, and the more they listen, the more the picks are about them. The top book here is also what Adam sees as Today's pick in Child Mode." |
 
 ---
 
