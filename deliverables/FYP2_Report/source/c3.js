@@ -23,11 +23,11 @@ function ch8() {
   add(H2('8.2 Development Environment'));
   add(T(8, 'Development environment.', ['Part', 'Technology', 'Notes'], [
     ['Mobile app', 'Flutter (stable channel), Dart', 'One codebase; Android APK release build.'],
-    ['Backend', 'Laravel 11, PHP 8.2+', 'REST API, queue worker, Artisan commands for pictures and music.'],
+    ['Backend', 'Laravel 12, PHP 8.2+', 'REST API, queue worker, Artisan commands for pictures and music.'],
     ['Database', 'MySQL 8', 'Local MariaDB/MySQL for tests, managed MySQL on Railway in production.'],
     ['AI', 'Gemini API', 'Text: gemini-2.5-flash; images: gemini-2.5-flash-image; Gemini text-to-speech.'],
     ['Hosting', 'Railway', 'Builds from the GitHub repository; persistent volume for media.'],
-    ['Testing', 'PHPUnit, flutter_test', '108 backend tests, 101 frontend tests.'],
+    ['Testing', 'PHPUnit, flutter_test', '108 backend tests, 114 frontend tests.'],
     ['Collaboration', 'Git, GitHub', 'One shared repository, scz912/audiobook_system.'],
   ], [1.2, 2, 4]));
 
@@ -232,7 +232,8 @@ function ch9() {
     ['Backend unit tests', 'PHPUnit', '36', '', 'All passed'],
     ['Backend feature (integration) tests', 'PHPUnit + MySQL test database', '72', '', 'All passed'],
     ['Backend total', 'php artisan test', '108', '798', '108 passed, 0 failed'],
-    ['Frontend unit and widget tests', 'flutter test', '101', '', '101 passed, 0 failed'],
+    ['Frontend unit and widget tests', 'flutter test', '114', '', '114 passed, 0 failed'],
+    ['All automated tests', '', '222', '', '222 passed, 0 failed'],
   ], [2.6, 2.4, 1.1, 1.1, 1.6]));
 
   add(H2('9.2 Unit Testing'));
@@ -285,7 +286,7 @@ function ch9() {
     ['DrawDefaultBooksTest, DrawMissingPicturesTest', 'Missing pictures are drawn and shared with copies; failed runs finish next time.', 'M4', '5', 'Pass'],
     ['ExampleTest', 'The application responds.', '-', '1', 'Pass'],
   ], [2.1, 3.6, 1, 0.6, 0.7], { size: 17 }));
-  add(P('Frontend tests (Table 9.4) use flutter_test to check widgets and helpers without a phone. Several tests run at more than one screen width, which is why 101 test cases ran.'));
+  add(P('Frontend tests (Table 9.4) use flutter_test to check widgets and helpers without a phone. Several tests run at more than one screen width, which is why 114 test cases ran.'));
   add(T(9, 'Frontend unit and widget tests.', ['Test file', 'What it checks', 'Tests', 'Result'], [
     ['adaptive_layout_test', 'Layouts at different widths and text sizes, scrolling titles, reduced motion, 48 dp taskbar.', '11', 'Pass'],
     ['audio_safety_test', 'Volume ceiling, warning level, fades of at least 300 ms, PIN to enter Child Mode.', '5', 'Pass'],
@@ -296,6 +297,7 @@ function ch9() {
     ['whole_words_text_test', 'Words are never split across lines.', '2', 'Pass'],
     ['music_taste_test', 'Reading song titles in many languages and scripts, music versus non-music videos, genre lookup (M8).', '61', 'Pass'],
     ['piano_synth_test', 'Piano notes and recording (M8).', '4', 'Pass'],
+    ['quran_pack_test', 'Al-Quran pack: all 114 chapters and 6236 verses listed, each chapter\'s file and size, Malay meanings, search, HTTPS download link, licences, and broken data does not crash the player (M9).', '13', 'Pass'],
     ['widget_test', 'The app starts.', '1', 'Pass'],
   ], [2, 4, 0.7, 0.7], { size: 18 }));
 
@@ -343,7 +345,7 @@ function ch9() {
   add(H3('9.6.1 Objectives'));
   add(P('The UAT aimed to find out whether autistic users can use the main features of the app with little help, whether the sound and visuals feel comfortable, and whether they like the app and would use it again.'));
   add(H3('9.6.2 Participants, Setting and Ethics'));
-  add(P('The session took place on Friday, 11 December 2026, from 10:00 a.m. to 11:30 a.m., at a pondok (residential religious school) for persons with disabilities (OKU) in Nilai, Negeri Sembilan, arranged through the supervisor. [[Number]] autistic teenagers took part, [[age range and gender, if allowed]]. Each participant used the app one at a time on an Android phone with the researcher beside them (Figure 9.1). Permission was given by [[the pondok management / guardians]], and sessions were video recorded for analysis. Faces of participants are blurred in this report and no names are used; participants are called P1, P2 and so on.'));
+  add(P('The session took place on Friday, 11 December 2026, from 10:00 a.m. to 11:30 a.m., at a pondok (residential religious school) for persons with disabilities (OKU) in Nilai, Negeri Sembilan, arranged through the supervisor. Nine autistic teenagers and young adults took part (P1 to P9), aged 15 to 25 and mostly about 18. Eight answered the questions. P9 has high support needs and could not respond to questions, so he was observed only and is left out of the answer counts. Each participant used the app one at a time on the researcher\'s Android phone, because most of them do not own a phone, with the researcher beside them (Figure 9.1). Permission was given by [[the pondok management / guardians]], and sessions were video recorded for analysis. Faces of participants are blurred in this report and no names are used; participants are called P1, P2 and so on.'));
   add(Frow(9, [PH + 'uat4_blur.jpg', PH + 'uat5_blur.jpg'], 'User acceptance session at the pondok in Nilai (participants\' faces blurred).', 3.0, 2.2));
   add(H3('9.6.3 Procedure and Instrument'));
   add(P('Because the participants are teenagers with autism and some have limited speech or reading, a long questionnaire was not suitable. Each participant did five short tasks (Table 9.7) while the researchers observed. After each task the researcher asked two to five short questions in Malay (or English), and the participant answered by speaking, pointing or nodding, using three simple choices (for example Happy / Okay / Sad, or Yes / A little / No). The full 25-question bilingual instrument is in Appendix C. Answers were recorded from the videos into the feedback spreadsheet after the session.'));
@@ -351,39 +353,40 @@ function ch9() {
     ['1. Listen to a story with music', 'Played a default book with background music.', 'A1 to A8', 'M5 player, M6 music, sensory safety'],
     ['2. The reading screen', 'Followed the read-along words and turned pages.', 'A9 to A13', 'M5 read-along, M2 settings, illustrations'],
     ['3. An interactive story', 'Answered a question in an interactive book.', 'A14, A15', 'M9 interactive books'],
-    ['4. Piano or Al-Quran (optional)', 'Played the piano or listened to a chapter.', 'A16, A17', 'M8 piano, M9 Al-Quran'],
+    ['4. Piano and Al-Quran', 'Played the piano and listened to a chapter.', 'A16, A17', 'M8 piano, M9 Al-Quran'],
     ['5. Getting around the app', 'Followed Paige and found screens using the taskbar.', 'A18 to A20', 'M11 tour, navigation, M13 Today\'s pick'],
     ['Wrap-up', 'Said what they liked and would change.', 'A21 to A25', 'Overall acceptance'],
   ], [1.8, 2.6, 1, 2.2]));
-  add(P('The researchers also used an observation checklist while watching the videos (Table 9.8), so that behaviour, not only answers, is counted.'));
-  add(T(9, 'Observation checklist used with the videos.', ['Area', 'What was observed'], [
-    ['Task completion', 'Completed alone, completed with a hint, completed with help, or not completed.'],
-    ['Comfort', 'Signs of discomfort such as covering ears, turning away, asking to stop; signs of calm such as steady attention.'],
-    ['Engagement', 'Smiling, pointing at pictures, repeating words, asking for more, time spent on the task.'],
-    ['Navigation', 'Finding the right button, mistakes, use of Paige\'s hints, use of Back.'],
-    ['Sound and visuals', 'Reaction to music level, voice clarity, page speed and pictures.'],
-  ], [1.6, 5]));
+  add(P('The researchers also filled in an observation checklist (B1 to B10) for every participant while watching the videos with sound (Table 9.8), so that behaviour, not only answers, is counted. Both subtitles used the same instrument and the same results sheet.'));
+  add(T(9, 'Observation checklist used with the videos.', ['Item', 'What was observed'], [
+    ['B1 to B4', 'Signs that the music may not be safe: covering ears or moving away, flinching or startling, asking to stop, more stimming or rocking than at the start.'],
+    ['B5 to B8', 'Signs of comfort and engagement: calm during the music, focused on the story, use of the music volume slider, finishing the story.'],
+    ['B9', 'How many times the participant needed help, and with what.'],
+    ['B10', 'Minutes to finish each task, as a measure of how quickly each screen was understood.'],
+  ], [1.2, 5.4]));
   add(H3('9.6.4 Results'));
-  add(P('[[Fill Tables 9.9 and 9.10 from the videos and the spreadsheet. Write counts, not percentages, because the group is small.]]'));
-  add(T(9, 'UAT task completion.', ['Task', 'Completed alone', 'With a hint or help', 'Not completed', 'Main observations'], [
-    ['1. Listen to a story with music', '[[ ]]', '[[ ]]', '[[ ]]', '[[ ]]'],
-    ['2. The reading screen', '[[ ]]', '[[ ]]', '[[ ]]', '[[ ]]'],
-    ['3. An interactive story', '[[ ]]', '[[ ]]', '[[ ]]', '[[ ]]'],
-    ['4. Piano or Al-Quran (optional)', '[[ ]]', '[[ ]]', '[[ ]]', '[[ ]]'],
-    ['5. Getting around the app', '[[ ]]', '[[ ]]', '[[ ]]', '[[ ]]'],
-  ], [2, 1.1, 1.2, 1.1, 2.4], { size: 18 }));
+  add(P('Counts of answers are out of the 8 participants who answered (P1 to P8). Observations are out of all 9. All 8 did all five tasks, including both the piano and the Al-Quran, and all 9 finished the story without stopping early.'));
+  add(T(9, 'UAT task results (P1 to P8).', ['Task', 'Done', 'Median minutes (range)', 'Main observations'], [
+    ['1. Listen to a story with music', '8 of 8', '3 (1 to 4)', 'All calm. No one covered their ears, startled or asked to stop. No one changed the music volume.'],
+    ['2. The reading screen', '8 of 8', '2 (1 to 5)', 'All 8 said the words were big enough and the highlight helped. Some needed help to replay a page.'],
+    ['3. An interactive story', '8 of 8', '2 (1 to 5)', 'All 8 liked choosing what happens. Choosing an answer was "okay" for 5.'],
+    ['4. Piano and Al-Quran', '8 of 8', '2.5 (1 to 5)', 'The Al-Quran was rated happy by all 8. Four needed help tapping the piano keys.'],
+    ['5. Getting around the app', '8 of 8', '3 (3 to 4)', 'Most rated the mascot and the buttons "okay". One needed help moving between pages.'],
+  ], [2, 0.8, 1.3, 3.2], { size: 18 }));
+  const uat = {"A1": [8, 0, 0, 0], "A2": [8, 0, 0, 0], "A3": [8, 0, 0, 0], "A4": [8, 0, 0, 0], "A5": [3, 5, 0, 0], "A6": [5, 3, 0, 0], "A7": [8, 0, 0, 0], "A8": [6, 0, 0, 2], "A9": [8, 0, 0, 0], "A10": [8, 0, 0, 0], "A11": [8, 0, 0, 0], "A12": [3, 3, 0, 2], "A13": [8, 0, 0, 0], "A14": [3, 5, 0, 0], "A15": [8, 0, 0, 0], "A16": [2, 6, 0, 0], "A17": [8, 0, 0, 0], "A18": [2, 6, 0, 0], "A19": [2, 6, 0, 0], "A20": [5, 0, 0, 3], "A21": [8, 0, 0, 0], "A22": [3, 5, 0, 0]};
   const qs = JSON.parse(fs.readFileSync(__dirname + '/uat_q.json', 'utf8')).slice(1);
-  add(T(9, 'UAT answers by question (number of participants).', ['No.', 'Question', 'Positive (Happy / No problem / Just right)', 'Neutral (Okay / A little)', 'Negative (Sad / Problem)'],
-    qs.filter(r => !String(r[5]).startsWith('Open')).map(r => [r[0], r[3], '[[ ]]', '[[ ]]', '[[ ]]']), [0.6, 3.6, 1.3, 1.1, 1.1], { size: 17 }));
-  add(P('Note for A1 to A3 and A20, "No" is the positive answer (the music was not too loud, did not surprise them, nothing confused them). The options of A5 in the spreadsheet were Happy / Okay / Sad; they should be read as Clear / A little / Not clear.'));
+  add(T(9, 'UAT answers by question (number of participants, n = 8).', ['No.', 'Question', 'Positive', 'Neutral (Okay / Maybe)', 'Negative', 'Don\'t know'],
+    qs.filter(r => uat[r[0]]).map(r => [r[0], r[3], ...uat[r[0]].map(String)]), [0.55, 3.3, 0.8, 1.0, 0.8, 0.8], { size: 17 }));
+  add(P('Positive means Happy, Yes, Just right, Calm, or No for the questions where "no" is the good answer (A1 to A3, A7 and A20). No participant chose a sad face or a negative answer on any question. A "Don\'t know" usually meant the participant could not think of an answer or did not understand the question, so it is reported as given and not counted for or against the app.'));
+  add(P('In the observations, none of the 9 covered their ears, startled, asked to stop or became more restless (B1 to B4), and all 9 looked calm during the music and stayed focused on the story (B5, B6). Four participants put a hand on their forehead or head while reading; with sound and in context this looked like a normal reading habit, not discomfort. Each participant who answered needed help 4 to 7 times (median 5). About four of these were the researcher introducing the three kinds of books and the piano. The rest were mostly tapping the piano keys and replaying a story or page. P9 was guided through every step (15 times) but was calm, focused and finished the story.'));
   add(H3('9.6.5 Open Answers and Discussion'));
-  add(P('**What participants liked most (A23):** [[ ]]'));
-  add(P('**What they did not like or found uncomfortable (A24):** [[ ]]'));
-  add(P('**What they would change (A25):** [[ ]]'));
-  add(P('**Discussion:** [[Link the results to the design rules. For example: did the volume ceiling and fades keep the music comfortable (A1 to A3)? Did read-along help them follow (A10)? Did Paige help them learn the app (A18)? Which tasks needed the most help, and what will be changed?]]'));
+  add(P('**What participants liked most (A23):** the audiobooks (4), the Al-Quran (3) and the piano (1).'));
+  add(P('**What they did not like or found uncomfortable (A24):** no dislike was named. Two said no and six said they did not know.'));
+  add(P('**What they would change (A25):** all eight said they did not know. This question was hard for the group.'));
+  add(P('**Discussion:** the sensory-safety rules held up. The volume ceiling and fades kept the music comfortable, since no one found it too loud or surprising and no sign of distress was seen (A1 to A3, B1 to B4). Read-along and text size worked well: all 8 said the words were big enough, the highlight helped and the pages turned at a good speed (A9 to A11). Acceptance was high, with all 8 saying they liked the app and no one saying they would not use it again. Ease of use is the weakest area. The mascot, the buttons and choosing answers were mostly "okay" rather than "happy", and most help was needed with the piano keys and replaying. The caregiver made the same point (Section 9.7). Changes to consider are a clearer replay button, a hint on how to play the piano, and fewer items on the Stories screen (NFR1).'));
   add(H3('9.6.6 Limitations of the UAT'));
   add(bullets([
-    'The group was small and from one pondok, so the results describe this group and cannot be generalised.',
+    'The group was small and from one pondok, so the results describe this group and cannot be generalised. P9 could not answer, so his results are observations only.',
     'The session was short (about 90 minutes for all participants), so it measures first use, not long-term benefit.',
     'Answers were simplified to three choices and some were given by pointing, so the researcher\'s interpretation matters; the videos were used to reduce this.',
     'The adaptive features (smart tips and recommendations) need several sessions of history, so they could not be judged in one session; Today\'s pick was seen only with default books.',
@@ -391,19 +394,24 @@ function ch9() {
   ]));
 
   add(H2('9.7 Caregiver Evaluation'));
-  add(P('After the UAT day, one caregiver tried the caregiver side of the app: an ustaz (teacher) at the pondok who looks after the autistic teenagers every day. He used the caregiver screens at the pondok and then answered a short questionnaire in English and Malay, sent to him by WhatsApp. He did not wish to be photographed or recorded, so there is no photo or video of this part. The questionnaire had 21 items on the caregiver features (Table 9.11) and the ten SUS items (Brooke, 1996).'));
-  add(T(9, 'Caregiver questionnaire answers (one caregiver, a teacher at the pondok).', ['Module', 'What was asked', 'Answer'], [
-    ['M1 Login and Guardian PIN', 'Signing up and logging in with a name and PIN. Whether the Guardian PIN keeps the child in Child Mode.', 'Easy. Yes.'],
-    ['M2 Child Profiles and Settings', 'Adding a child profile. Whether the child settings are useful for an autistic child.', 'Easy. Useful.'],
-    ['M3 Content Library and Upload', 'Uploading a story. Finding, filtering and editing books.', 'Easy. Easy.'],
-    ['M7 Listening Insights', 'Whether the listening report is easy to understand and helps follow the child\'s progress.', 'Easy. Yes.'],
-    ['M12 AI Adaptive Settings', 'Whether the smart tips and reasons are easy to understand, whether he likes that nothing changes until he applies a tip, and whether he would apply the tips.', 'Easy. Yes. Yes.'],
-    ['M13 Book Recommendations', 'Whether the recommended books and Today\'s pick suit the child, and whether the reasons help him trust them.', 'Suitable. Yes.'],
-    ['M10 Community Hub', 'Joining and adding a friend, whether he would share books with other families, and whether he feels his books stay private.', 'Easy. Yes. Yes.'],
-    ['Overall', 'Overall impression, suitability for families with an autistic child, whether he would recommend the app, and what to improve.', 'Good. Yes. Yes. No changes suggested.'],
-  ], [1.7, 3.8, 1.5]));
-  add(P('He answered every SUS item in the most positive way (5 for the positive statements and 1 for the negative ones), which gives a SUS score of 100. In person he said the app was overall quite okay and suitable for families with autistic children.'));
-  add(P('This result must be read with care. It comes from one caregiver, who is a teacher rather than a parent and who knew the researchers, so politeness may have raised the scores, and a perfect score from one person does not show that the caregiver side has no problems. It does show that a caregiver who works with autistic teenagers every day could use every caregiver feature and found them suitable. The larger study planned in AP1 is still needed:'));
+  add(P('One caregiver tried the caregiver side of the app: an ustaz (teacher) at the pondok who looks after the autistic teenagers every day. He filled in the caregiver part of the shared testing instrument, which has 18 statements rated from 1 (strongly disagree) to 5 (strongly agree) and five open questions (Table 9.11). He did not wish to be photographed or recorded.'));
+  add(T(9, 'Caregiver questionnaire answers (one caregiver, a teacher at the pondok).', ['Area', 'Statement', 'Score'], [
+    ['Music safety', 'C1 to C6: comfortable volume, no sudden loud parts, gentle fades, music matched the story, helpful tags, trust in the loud-music warning.', '5 each'],
+    ['Usefulness', 'C7 The app helps my child enjoy listening to stories.', '5'],
+    ['', 'C8 Choosing or uploading calm background music is useful.', '5'],
+    ['', 'C9 The AI-made audiobooks suit my child\'s age and reading level.', '5'],
+    ['', 'C10 The listening insights and smart tips help me understand what works for my child.', '3'],
+    ['Ease of use', 'C11 It was easy to set up a profile and change my child\'s settings.', '4'],
+    ['', 'C12 It was easy to make or upload an audiobook.', '3'],
+    ['', 'C13 The Guardian PIN made me feel in control of what my child can access.', '5'],
+    ['', 'C14 I could use the app without help after the mascot tour.', '5'],
+    ['Overall acceptance', 'C15 My child would want to use this app again.', '4'],
+    ['', 'C16 I would use this app with my child at home.', '4'],
+    ['', 'C17 I would recommend this app to other families of autistic children.', '5'],
+    ['', 'C18 I feel my child\'s information is kept private.', '5'],
+  ], [1.5, 4.5, 0.8], { size: 18 }));
+  add(P('He agreed (4 or 5) with 16 of the 18 statements, and the median score was 5. The two neutral scores were on my modules: the insights and smart tips (C10) and making or uploading a book (C12). His open answers explain why. Nothing about the music bothered the children (C19), and they reacted best to the audiobooks, the Al-Quran and the piano (C20). He found the Al-Quran most useful and the community hub least useful so far, because he had not yet used it with other caregivers, although he could see it being useful later, like WhatsApp (C21). It was his first time using the app, so he could not yet say what would stop him using it regularly (C22), and the one change he suggested was a simpler interface (C23).'));
+  add(P('These answers fit the design. Smart tips only appear after several listening sessions, and the community hub needs other families, so neither can show its value in one visit. The suggestion for a simpler interface matches what the UAT found about the buttons and the mascot. The result must still be read with care: it comes from one caregiver, who is a teacher rather than a parent and who knew the researchers. The larger study planned in AP1 is still needed:'));
   add(numbered([
     'Recruit 5 or more caregivers or teachers of autistic children through the supervisor\'s network.',
     'Each caregiver does five tasks: create a child profile and settings, upload or generate a book, open Child Mode and exit with the PIN, read insights and act on a smart tip, and join the community and share a book.',
@@ -412,20 +420,30 @@ function ch9() {
   ]));
 
   add(H2('9.8 Requirements Validation Summary'));
-  add(T(9, 'Validation of measurable non-functional requirements.', ['NFR', 'Target', 'How it was checked', 'Result'], [
-    ['NFR3', 'Touch targets of at least 48 dp', 'adaptive_layout_test', 'Met'],
-    ['NFR5', 'Fades of at least 300 ms, no jump above the ceiling', 'audio_safety_test', 'Met'],
-    ['NFR6', 'No moving text with reduced motion', 'adaptive_layout_test', 'Met'],
-    ['NFR10', 'Hashed PIN, PIN to enter and exit Child Mode', 'audio_safety_test, guardian_pin_dialog_test, code review', 'Met'],
-    ['NFR14', 'English and Malay', 'Manual check, bilingual tip reasons', 'Met'],
-    ['NFR15', 'No child names sent to AI', 'TipLearningTest (review payload) and code review', 'Met'],
-    ['NFR16', 'Community content for members only; books private by default', 'AudiobookVisibilityTest, CommunitySharingTest', 'Met'],
-    ['NFR17', 'Only genre counts stored for music taste', 'MusicTasteSyncTest, music_taste_test', 'Met'],
-    ['NFR18', 'Fallback for every AI step', 'TipLearningTest, DrawMissingPicturesTest', 'Met'],
-    ['NFR19', 'A reason with every tip and recommendation', 'RecommendationTest, SettingsAdvisorTest', 'Met'],
-    ['NFR20', 'Tips and recommendations without an external ML service, about 2 s', 'Design; [[time the endpoints on the Railway server]]', 'Partly checked'],
-    ['NFR21', 'Cloud deployment with HTTPS', 'Used at the pondok session', 'Met'],
-  ], [0.8, 2.4, 2.8, 1.1], { size: 18 }));
+  add(P('All 21 non-functional requirements were tested with a measurement, a test or an inspection (Table 9.12). Sixteen are met and five are partly met. The five gaps are small and each has a reason: keeping the child screens useful after the scope grew (NFR1, NFR3), Gemini narration giving no word timings (NFR4), Android only giving song titles, not genres (NFR17), and the cost of a second narration voice (NFR18). Timings were taken on a test server on the same computer, so a real phone on mobile data will be a little slower.'));
+  add(T(9, 'Validation of the non-functional requirements.', ['NFR', 'Target', 'How it was checked', 'Result', 'Evidence'], [
+    ["NFR1", "Large buttons, calm colours, few elements per screen", "Tappable elements counted and measured on the emulator", "Partly met", "Child Home and the player have 10 elements, all at least 60 dp tall, in a pastel palette. The Stories screen has 14 elements and a 40 dp Back button."],
+    ["NFR2", "Create a profile and assign content in three steps or fewer", "Walk-through on the emulator with a new account, counting taps", "Met", "Two steps: tap Add your first child, fill in the details and tap Save."],
+    ["NFR3", "Adjustable text size, touch targets of at least 48 dp", "Emulator measurement, adaptive_layout_test", "Partly met", "Text size is saved and the player has Smaller and Bigger buttons. The Stories Back button (40 dp) and two caregiver icons (36 dp) are below 48 dp."],
+    ["NFR4", "Word-by-word read-along with the audio", "Timing of 3 narration clips against the real pauses", "Partly met", "The highlight follows the voice, on average 0.38 s off and at most 0.64 s, because Gemini narration gives no word timings."],
+    ["NFR5", "Fade-in of at least 300 ms, no jump above the ceiling", "Unit tests (audio_safety_test) and code inspection", "Met", "Fades of 400 ms, and background music can never go above 60%."],
+    ["NFR6", "Slow page transitions, no moving text with reduced motion", "Code inspection", "Met", "Pages change with a slow 480 ms eased slide."],
+    ["NFR7", "Playback starts within 2 s", "6 timed runs on the emulator", "Met", "Median 0.77 s (0.73 to 0.79 s)."],
+    ["NFR8", "Speed and volume changes within 250 ms", "20 speed and 20 volume changes timed in a test build", "Met", "All 40 applied within 1 ms."],
+    ["NFR9", "Recover from network drops without abrupt audio", "Server link cut 2 s into a page on the emulator", "Met", "The playing page finished normally because its clip was already downloaded."],
+    ["NFR10", "Hashed PIN, PIN to enter and exit Child Mode", "Automated tests and code inspection", "Met", "PINs are hashed with bcrypt and checked with Hash::check."],
+    ["NFR11", "AI content private until shared", "Automated feature tests (AudiobookVisibilityTest, 10 tests)", "Met", "Other caregivers cannot see or change a book unless it is shared on purpose."],
+    ["NFR12", "One Flutter codebase, Android release", "Building and running the app", "Met", "One Flutter codebase. A release APK was built and run on an Android emulator."],
+    ["NFR13", "Code organised by module, tests for every new module", "Code inspection and a check of the test folders", "Met", "M8 to M13 each have automated tests."],
+    ["NFR14", "English and Malay", "Automated count of the string tables", "Met", "818 English and 818 Malay entries, none missing."],
+    ["NFR15", "No child details sent to AI", "Code inspection of every Gemini request", "Met", "Stories send only the topic, age group, page count and language. Tips send age, listening numbers and settings, never a name or ID."],
+    ["NFR16", "Community content for members only, books private by default", "API calls and automated feature tests", "Met", "The Hub feed returned 401 without sign-in."],
+    ["NFR17", "Music taste stores only genre counts", "Code and database inspection", "Partly met", "The server stores only child, day, genre and count. On the phone, titles wait in a small log until the app turns them into counts."],
+    ["NFR18", "A fallback for every AI step", "Server started with no Gemini key, TipLearningTest", "Partly met", "Stories, tips, tagging and pictures all fall back. Narration has no backup voice."],
+    ["NFR19", "A reason with every tip and recommendation", "API calls after 20 recorded listening sessions", "Met", "All tips and recommendations came with a reason in English and Malay."],
+    ["NFR20", "Tips and recommendations in about 2 s, no external ML service", "10 timed calls of each", "Met", "Recommendations median 0.68 s, smart tips median 0.71 s, all in plain PHP."],
+    ["NFR21", "Cloud deployment with HTTPS", "Requests to the live server from outside Railway", "Met", "Answered over HTTPS in 0.41 s with a valid certificate, and plain HTTP is redirected to HTTPS."],
+  ], [0.6, 1.7, 1.6, 0.8, 2.3], { size: 16 }));
   return o;
 }
 
@@ -436,7 +454,7 @@ function ch10() {
   add(T(10, 'Achievement of the project objectives.', ['Objective', 'Status', 'Evidence'], [
     ['Common 1: identify autism-friendly requirements', 'Achieved (AP1)', 'Literature review, product review and survey (Chapters 4 and 6).'],
     ['Common 2: design and develop the system', 'Achieved', '13 modules built, tested and deployed (Chapters 7 and 8).'],
-    ['Common 3: evaluate usability and acceptance', 'Achieved (small sample)', '209 automated tests passed, 18 system test cases, UAT with 9 autistic teenagers, and one caregiver who rated every caregiver feature positively with a SUS score of 100. A larger caregiver study is still needed (Chapter 9).'],
+    ['Common 3: evaluate usability and acceptance', 'Achieved (small sample)', '222 automated tests passed, 18 system test cases, UAT with 9 autistic teenagers (no signs of discomfort, all 8 who answered liked the app), and one caregiver who agreed with 16 of 18 statements. A larger caregiver study is still needed (Chapter 9).'],
     ['Subtitle 1: audio and visual design principles', 'Achieved (AP1)', 'Design drivers and rules (Sections 4.1.6 and 4.1.7) applied in Section 8.7.'],
     ['Subtitle 2: analyse existing apps', 'Achieved (AP1)', 'Tables 4.2 and 4.3.'],
     ['Subtitle 3: visual playlist, child navigation, caregiver personalisation', 'Achieved', 'M1, M2, M3, M7 and Child Mode, using the M5 player (Sections 7.8 and 8.5.1). UAT tasks 1, 2 and 5 with autistic teenagers (Section 9.6).'],
@@ -444,7 +462,7 @@ function ch10() {
   ], [2.6, 1.3, 3.4]));
   add(H2('10.2 Summary of the Work'));
   add(P('This project set out to build an audiobook app that is safe and comfortable for autistic users. AP1 found from 21 recent studies, four existing apps and 89 survey responses that autistic users need predictable sound and visuals, settings for each child, and caregivers in control, and that no existing app offers these together. AP2 turned the design into a working system of 13 modules, deployed to the cloud and used by autistic teenagers at a pondok in Nilai.'));
-  add(P('Under the Visual Playlist subtitle, AP2 added three modules. The Community Hub gives families a members-only place to make friends, chat and share books, with books private by default and a private copy when saving a shared book. AI Adaptive Settings turns simple session signals into at most three setting tips, learns from the user\'s choices and from whether listening improved using Thompson sampling, and uses Gemini only to choose and word tips inside guardrails. Book Recommendations combines content-based and collaborative filtering, popularity, mood, difficulty, age and music taste, keeps the list varied with MMR and explains every pick. All parts are covered by automated tests, which passed (108 backend and 101 frontend).'));
+  add(P('Under the Visual Playlist subtitle, AP2 added three modules. The Community Hub gives families a members-only place to make friends, chat and share books, with books private by default and a private copy when saving a shared book. AI Adaptive Settings turns simple session signals into at most three setting tips, learns from the user\'s choices and from whether listening improved using Thompson sampling, and uses Gemini only to choose and word tips inside guardrails. Book Recommendations combines content-based and collaborative filtering, popularity, mood, difficulty, age and music taste, keeps the list varied with MMR and explains every pick. All parts are covered by automated tests, which passed (108 backend and 114 frontend).'));
   add(H2('10.3 Contributions'));
   add(bullets([
     'A complete, deployed audiobook system for autistic users in Malaysia that combines sensory-safe playback, a visual playlist, per-child settings, AI content and safe sharing in English and Malay.',
@@ -455,7 +473,7 @@ function ch10() {
   ]));
   add(H2('10.4 Limitations'));
   add(bullets([
-    'Only one caregiver, a teacher at the pondok, evaluated the caregiver features, so the SUS score of 100 cannot be generalised to parents.',
+    'Only one caregiver, a teacher at the pondok, evaluated the caregiver features, so his answers cannot be generalised to parents.',
     'The UAT group was small and the session short, so long-term effects on engagement or comprehension are not shown.',
     'Smart tips and recommendations were tested with unit and feature tests and sample data, but not yet with weeks of real listening.',
     'The release is Android only; music-taste tracking also needs Android and the user\'s own phone.',
@@ -542,6 +560,7 @@ function appendix() {
   add(P(' ', { after: 120 }));
   add(P('Final line of the frontend test run (flutter test, 19 December 2026):', { align: d.AlignmentType.LEFT }));
   add(code(['00:16 +101: All tests passed!']));
+  add(P('The final run on 2 January 2027 added the 13 Al-Quran pack tests (quran_pack_test), and all 114 frontend tests and all 108 backend tests passed, 222 in total.', { align: d.AlignmentType.LEFT }));
   add(P(' ', { after: 120 }));
   add(P('The full outputs are saved as backend_tests.txt and frontend_tests.txt next to this report.', { align: d.AlignmentType.LEFT }));
   add(H2('Appendix F: Consent and Privacy Note for the UAT'));
