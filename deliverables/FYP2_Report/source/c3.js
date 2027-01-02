@@ -27,7 +27,7 @@ function ch8() {
     ['Database', 'MySQL 8', 'Local MariaDB/MySQL for tests, managed MySQL on Railway in production.'],
     ['AI', 'Gemini API', 'Text: gemini-2.5-flash; images: gemini-2.5-flash-image; Gemini text-to-speech.'],
     ['Hosting', 'Railway', 'Builds from the GitHub repository; persistent volume for media.'],
-    ['Testing', 'PHPUnit, flutter_test', '108 backend tests, 114 frontend tests.'],
+    ['Testing', 'PHPUnit, flutter_test', '115 backend tests, 117 frontend tests.'],
     ['Collaboration', 'Git, GitHub', 'One shared repository, scz912/audiobook_system.'],
   ], [1.2, 2, 4]));
 
@@ -52,7 +52,8 @@ function ch8() {
   add(P('Every protected route goes through a session-token middleware. The app sends Authorization: Bearer <token>, and the middleware finds the caregiver and extends the 24-hour session. PINs are hashed with bcrypt. Every request is validated, and errors come back in one JSON shape with a code (for example NOT_FOUND, BLOCKED, IN_USE), which the app turns into a friendly message.'));
   add(P('Privacy rules are put in one place instead of in each screen. The Audiobook model has three checks: visibleTo (the book is in my library), openableBy (I may open it, because it is mine or was shared with me in the Hub or a chat) and editableBy (I own it). Every controller that touches a book uses these checks. Insights, tips and recommendations first check that the child belongs to the caller, so asking for another family\'s child returns "Child profile not found". Table 8.3 lists the main endpoints of this subtitle.'));
   add(T(8, 'Main API endpoints of the Visual Playlist modules.', ['Module', 'Endpoint (POST)', 'Purpose'], [
-    ['M10', '/community/join, /community/invites/create, /community/invites/accept', 'Join and invite codes.'],
+    ['M10', '/community/create, /community/list, /community/members, /community/leave', 'Start, list and leave communities.'],
+    ['M10', '/community/invites/create, /community/invites/accept', 'Invite codes for one community.'],
     ['M10', '/friends/search, /friends/request, /friends/respond, /friends/remove', 'Friends.'],
     ['M10', '/chat/list, /chat/{id}/messages, /chat/{id}/send', 'Direct and group chat, unread counts.'],
     ['M10', '/hub/feed, /hub/create, /hub/{id}/react, /hub/{id}/comment', 'Members-only feed.'],
@@ -69,8 +70,8 @@ function ch8() {
   add(Frow(8, [UM + 'c02_profiles.jpg', UM + 'c03c_bookview.jpg', UM + 'c10_settings.jpg'], 'M2 and M3: child profiles, book view with pages, and per-child settings.', 1.9, 3.6));
 
   add(H3('8.5.2 M10 Community Hub'));
-  add(P('The community is opt-in. A caregiver or teenager joins from the Community tab, which sets is_community_member. Every community endpoint first checks membership, so content is never visible to non-members or signed-out users (NFR16). Families connect in two ways: by searching and sending a friend request, or by an invite code. Invite codes are 8 random upper-case characters, checked for collisions, and can be used once; redeeming one makes the redeemer a member, creates an accepted friendship and opens a direct chat in one step (Figure 7.22).'));
-  add(P('Chats are conversations with participants, so one table supports both direct and group chats. Each participant row stores when that person last read the chat, which gives the unread count. A message can carry text, a book or both; a book can only be attached if the sender may open it. The Hub feed shows posts from members, minus anyone the viewer has blocked. Each person can leave a like and one emoji reaction per post (a new emoji replaces the old one), and comments. When an author deletes a post, the shared book is taken back out of the Hub.'));
+  add(P('There is no single open community. A caregiver or teenager starts their own community from the Community tab, for example for a support group or a class, and becomes its owner. Other families can only get in with an invite code from a member, so nobody can walk into a community with one tap. One account can be in several communities and switches between them at the top of the Community tab. The communities and community_members tables hold this, and each hub post and invite code belongs to one community (Figure 7.28). Every community endpoint checks that the caller is in the community they are asking about, so the feed, likes, comments, shared books, friend search, friend requests and new chats only reach people in the same community (NFR16). Invite codes are 8 random upper-case characters, checked for collisions, and can be used once; redeeming one adds the family to that community, creates an accepted friendship and opens a direct chat in one step (Figure 7.22). The owner can leave only when nobody else is left, and then the community is deleted. Families who had joined the old shared hub were moved into one starting community by the migration, with their posts and unused codes.'));
+  add(P('Chats are conversations with participants, so one table supports both direct and group chats. Each participant row stores when that person last read the chat, which gives the unread count. A message can carry text, a book or both; a book can only be attached if the sender may open it. The Hub feed shows posts from the community being viewed, minus anyone the viewer has blocked. Each person can leave a like and one emoji reaction per post (a new emoji replaces the old one), and comments. When an author deletes a post, the shared book is taken back out of the Hub.'));
   add(P('"Save to my library" copies the book and all its pages as a new private book owned by the saver, with source_audiobook_id pointing to the original. Pictures and narration files are reused rather than copied, and the recommender uses the original id so copies of the same book are treated as one book. Saving twice does not make a second copy.'));
   add(Frow(8, [SS + 'fig5_hub_feed.png', SS + 'fig6_friends.png', SS + 'fig7_chat.png', UM + 'c08b_invite.jpg'], 'M10 Community Hub: feed with reactions, friends and requests, chat with a shared book, and invite codes.', 1.5, 3.3));
 
@@ -227,13 +228,13 @@ function ch9() {
   const o = []; const add = (...x) => x.forEach(i => Array.isArray(i) ? o.push(...i) : o.push(i));
   add(H1('9.0 System Evaluation'));
   add(H2('9.1 Testing Strategy'));
-  add(P('The system was evaluated in five layers (Section 6.2.4). Automated tests run on every change and protect the algorithms and privacy rules; system tests check each functional requirement on the working system; requirements validation checks measurable NFRs; and user acceptance testing checks whether the intended users can use and accept the app. Table 9.1 summarises the automated tests on the final code (run on 19 December 2026).'));
+  add(P('The system was evaluated in five layers (Section 6.2.4). Automated tests run on every change and protect the algorithms and privacy rules; system tests check each functional requirement on the working system; requirements validation checks measurable NFRs; and user acceptance testing checks whether the intended users can use and accept the app. Table 9.1 summarises the automated tests on the final code (last run on 2 January 2027).'));
   add(T(9, 'Summary of automated test results.', ['Level', 'Tool', 'Test cases', 'Assertions', 'Result'], [
     ['Backend unit tests', 'PHPUnit', '36', '', 'All passed'],
-    ['Backend feature (integration) tests', 'PHPUnit + MySQL test database', '72', '', 'All passed'],
-    ['Backend total', 'php artisan test', '108', '798', '108 passed, 0 failed'],
-    ['Frontend unit and widget tests', 'flutter test', '114', '', '114 passed, 0 failed'],
-    ['All automated tests', '', '222', '', '222 passed, 0 failed'],
+    ['Backend feature (integration) tests', 'PHPUnit + MySQL test database', '79', '', 'All passed'],
+    ['Backend total', 'php artisan test', '115', '860', '115 passed, 0 failed'],
+    ['Frontend unit and widget tests', 'flutter test', '117', '', '117 passed, 0 failed'],
+    ['All automated tests', '', '232', '', '232 passed, 0 failed'],
   ], [2.6, 2.4, 1.1, 1.1, 1.6]));
 
   add(H2('9.2 Unit Testing'));
@@ -271,6 +272,7 @@ function ch9() {
     ['AudiobookVisibilityTest', 'Library holds only my books; uploads and AI books are private; others cannot change my book; old public books become private; sharing rules; deleting a post un-shares the book.', 'M3, M10', '10', 'Pass'],
     ['CommunitySharingTest', 'Accepting a friend adds both chat lists; books shared in chat can be opened; cannot share a book you cannot open; saving makes one private copy.', 'M10', '6', 'Pass'],
     ['FriendRequestAnswersTest', 'Sender sees accept or decline; can ask again; answers only shown to the sender; invited member sees people to befriend.', 'M10', '5', 'Pass'],
+    ['CommunitiesTest', 'Starting a community makes you its owner; two families with their own communities cannot see each other; a code lets a family into that community only; codes work once; outsiders cannot reach posts, people, chats or books; leaving; members list.', 'M10', '7', 'Pass'],
     ['HubReactionsTest', 'One emoji per person; reactions separate from likes; only offered emoji accepted.', 'M10', '3', 'Pass'],
     ['ContactSettingsTest', 'Favourites pinned; blocking stops messages both ways and hides people from search and feed; chat background.', 'M10 (FR45)', '5', 'Pass'],
     ['IndependentAccountTest', 'Teenager gets an independent account and a profile; parent account has no profile yet; unknown type rejected.', 'M11', '3', 'Pass'],
@@ -286,7 +288,7 @@ function ch9() {
     ['DrawDefaultBooksTest, DrawMissingPicturesTest', 'Missing pictures are drawn and shared with copies; failed runs finish next time.', 'M4', '5', 'Pass'],
     ['ExampleTest', 'The application responds.', '-', '1', 'Pass'],
   ], [2.1, 3.6, 1, 0.6, 0.7], { size: 17 }));
-  add(P('Frontend tests (Table 9.4) use flutter_test to check widgets and helpers without a phone. Several tests run at more than one screen width, which is why 114 test cases ran.'));
+  add(P('Frontend tests (Table 9.4) use flutter_test to check widgets and helpers without a phone. Several tests run at more than one screen width, which is why 117 test cases ran.'));
   add(T(9, 'Frontend unit and widget tests.', ['Test file', 'What it checks', 'Tests', 'Result'], [
     ['adaptive_layout_test', 'Layouts at different widths and text sizes, scrolling titles, reduced motion, 48 dp taskbar.', '11', 'Pass'],
     ['audio_safety_test', 'Volume ceiling, warning level, fades of at least 300 ms, PIN to enter Child Mode.', '5', 'Pass'],
@@ -298,13 +300,14 @@ function ch9() {
     ['music_taste_test', 'Reading song titles in many languages and scripts, music versus non-music videos, genre lookup (M8).', '61', 'Pass'],
     ['piano_synth_test', 'Piano notes and recording (M8).', '4', 'Pass'],
     ['quran_pack_test', 'Al-Quran pack: all 114 chapters and 6236 verses listed, each chapter\'s file and size, Malay meanings, search, HTTPS download link, licences, and broken data does not crash the player (M9).', '13', 'Pass'],
+    ['community_model_test', 'Communities and the community an invite code opens are read safely from the server (M10).', '3', 'Pass'],
     ['widget_test', 'The app starts.', '1', 'Pass'],
   ], [2, 4, 0.7, 0.7], { size: 18 }));
 
   add(H2('9.4 System Testing'));
   add(P('System test cases check each functional requirement of this subtitle from the user\'s side. "Auto" means the case is covered by an automated feature test that passed. "Manual" means it was done by hand on the running app while the user manual screenshots were made (Flutter web build with a local backend). [[Re-run the manual cases on the Android release and update this column.]]'));
   add(T(9, 'System test cases for the Visual Playlist requirements.', ['ID', 'FR', 'Steps', 'Expected result', 'Result'], [
-    ['ST01', 'FR40', 'Join the community, create a code, redeem it on a second account.', 'Both are members and friends with a chat. A signed-out feed request is refused.', 'Pass (auto + manual)'],
+    ['ST01', 'FR40', 'Start a community, create a code, redeem it on a second account. A third account starts its own community.', 'The first two share a community and are friends with a chat. The third cannot see their posts or find them. A signed-out feed request is refused.', 'Pass (auto + manual)'],
     ['ST02', 'FR41', 'Search, send, accept and decline requests between two accounts; remove a friend.', 'Both friend lists update; sender sees the answer.', 'Pass (auto + manual)'],
     ['ST03', 'FR42', 'Send text, a book, and both in a direct chat and a group chat.', 'Messages appear; unread count rises and clears when opened.', 'Pass (auto + manual)'],
     ['ST04', 'FR43', 'Post a book and text; react and comment from a second account; delete as author.', 'Post visible to members; one emoji per person; author can delete.', 'Pass (auto + manual)'],
@@ -414,7 +417,7 @@ function ch9() {
   add(P('These answers fit the design. Smart tips only appear after several listening sessions, and the community hub needs other families, so neither can show its value in one visit. The suggestion for a simpler interface matches what the UAT found about the buttons and the mascot. The result must still be read with care: it comes from one caregiver, who is a teacher rather than a parent and who knew the researchers. The larger study planned in AP1 is still needed:'));
   add(numbered([
     'Recruit 5 or more caregivers or teachers of autistic children through the supervisor\'s network.',
-    'Each caregiver does five tasks: create a child profile and settings, upload or generate a book, open Child Mode and exit with the PIN, read insights and act on a smart tip, and join the community and share a book.',
+    'Each caregiver does five tasks: create a child profile and settings, upload or generate a book, open Child Mode and exit with the PIN, read insights and act on a smart tip, and start a community and share a book.',
     'Each caregiver fills in the System Usability Scale (Brooke, 1996). The score is SUS = 2.5 × [Σ(odd item − 1) + Σ(5 − even item)], from 0 to 100, and a score of 68 or more is above average (Lewis, 2018).',
     'A short interview asks whether the tips and recommendations were useful and trusted.',
   ]));
@@ -437,7 +440,7 @@ function ch9() {
     ["NFR13", "Code organised by module, tests for every new module", "Code inspection and a check of the test folders", "Met", "M8 to M13 each have automated tests."],
     ["NFR14", "English and Malay", "Automated count of the string tables", "Met", "818 English and 818 Malay entries, none missing."],
     ["NFR15", "No child details sent to AI", "Code inspection of every Gemini request", "Met", "Stories send only the topic, age group, page count and language. Tips send age, listening numbers and settings, never a name or ID."],
-    ["NFR16", "Community content for members only, books private by default", "API calls and automated feature tests", "Met", "The Hub feed returned 401 without sign-in."],
+    ["NFR16", "Community content for members only, books private by default", "API calls and automated feature tests", "Met", "The Hub feed returned 401 without sign-in, and another community's feed, posts and people returned 404."],
     ["NFR17", "Music taste stores only genre counts", "Code and database inspection", "Partly met", "The server stores only child, day, genre and count. On the phone, titles wait in a small log until the app turns them into counts."],
     ["NFR18", "A fallback for every AI step", "Server started with no Gemini key, TipLearningTest", "Partly met", "Stories, tips, tagging and pictures all fall back. Narration has no backup voice."],
     ["NFR19", "A reason with every tip and recommendation", "API calls after 20 recorded listening sessions", "Met", "All tips and recommendations came with a reason in English and Malay."],
@@ -454,7 +457,7 @@ function ch10() {
   add(T(10, 'Achievement of the project objectives.', ['Objective', 'Status', 'Evidence'], [
     ['Common 1: identify autism-friendly requirements', 'Achieved (AP1)', 'Literature review, product review and survey (Chapters 4 and 6).'],
     ['Common 2: design and develop the system', 'Achieved', '13 modules built, tested and deployed (Chapters 7 and 8).'],
-    ['Common 3: evaluate usability and acceptance', 'Achieved (small sample)', '222 automated tests passed, 18 system test cases, UAT with 9 autistic teenagers (no signs of discomfort, all 8 who answered liked the app), and one caregiver who agreed with 16 of 18 statements. A larger caregiver study is still needed (Chapter 9).'],
+    ['Common 3: evaluate usability and acceptance', 'Achieved (small sample)', '232 automated tests passed, 18 system test cases, UAT with 9 autistic teenagers (no signs of discomfort, all 8 who answered liked the app), and one caregiver who agreed with 16 of 18 statements. A larger caregiver study is still needed (Chapter 9).'],
     ['Subtitle 1: audio and visual design principles', 'Achieved (AP1)', 'Design drivers and rules (Sections 4.1.6 and 4.1.7) applied in Section 8.7.'],
     ['Subtitle 2: analyse existing apps', 'Achieved (AP1)', 'Tables 4.2 and 4.3.'],
     ['Subtitle 3: visual playlist, child navigation, caregiver personalisation', 'Achieved', 'M1, M2, M3, M7 and Child Mode, using the M5 player (Sections 7.8 and 8.5.1). UAT tasks 1, 2 and 5 with autistic teenagers (Section 9.6).'],
@@ -462,7 +465,7 @@ function ch10() {
   ], [2.6, 1.3, 3.4]));
   add(H2('10.2 Summary of the Work'));
   add(P('This project set out to build an audiobook app that is safe and comfortable for autistic users. AP1 found from 21 recent studies, four existing apps and 89 survey responses that autistic users need predictable sound and visuals, settings for each child, and caregivers in control, and that no existing app offers these together. AP2 turned the design into a working system of 13 modules, deployed to the cloud and used by autistic teenagers at a pondok in Nilai.'));
-  add(P('Under the Visual Playlist subtitle, AP2 added three modules. The Community Hub gives families a members-only place to make friends, chat and share books, with books private by default and a private copy when saving a shared book. AI Adaptive Settings turns simple session signals into at most three setting tips, learns from the user\'s choices and from whether listening improved using Thompson sampling, and uses Gemini only to choose and word tips inside guardrails. Book Recommendations combines content-based and collaborative filtering, popularity, mood, difficulty, age and music taste, keeps the list varied with MMR and explains every pick. All parts are covered by automated tests, which passed (108 backend and 114 frontend).'));
+  add(P('Under the Visual Playlist subtitle, AP2 added three modules. The Community Hub lets each family start a private community and invite others with a code, a place to make friends, chat and share books, with books private by default and a private copy when saving a shared book. AI Adaptive Settings turns simple session signals into at most three setting tips, learns from the user\'s choices and from whether listening improved using Thompson sampling, and uses Gemini only to choose and word tips inside guardrails. Book Recommendations combines content-based and collaborative filtering, popularity, mood, difficulty, age and music taste, keeps the list varied with MMR and explains every pick. All parts are covered by automated tests, which passed (115 backend and 117 frontend).'));
   add(H2('10.3 Contributions'));
   add(bullets([
     'A complete, deployed audiobook system for autistic users in Malaysia that combines sensory-safe playback, a visual playlist, per-child settings, AI content and safe sharing in English and Malay.',
@@ -560,7 +563,7 @@ function appendix() {
   add(P(' ', { after: 120 }));
   add(P('Final line of the frontend test run (flutter test, 19 December 2026):', { align: d.AlignmentType.LEFT }));
   add(code(['00:16 +101: All tests passed!']));
-  add(P('The final run on 2 January 2027 added the 13 Al-Quran pack tests (quran_pack_test), and all 114 frontend tests and all 108 backend tests passed, 222 in total.', { align: d.AlignmentType.LEFT }));
+  add(P('The run on 2 January 2027 added the 13 Al-Quran pack tests (quran_pack_test). The final run the same day added the private community tests (7 in CommunitiesTest and 3 in community_model_test), and all 117 frontend tests and all 115 backend tests (860 assertions) passed, 232 in total.', { align: d.AlignmentType.LEFT }));
   add(P(' ', { after: 120 }));
   add(P('The full outputs are saved as backend_tests.txt and frontend_tests.txt next to this report.', { align: d.AlignmentType.LEFT }));
   add(H2('Appendix F: Consent and Privacy Note for the UAT'));

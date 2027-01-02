@@ -29,7 +29,7 @@ function ch7() {
     ['Caregiver', 'Primary', 'A parent, teacher or carer. Registers a caregiver account, creates child profiles, sets each child\'s settings, manages the library, views insights, smart tips and recommendations, and opens Child Mode.'],
     ['Child', 'Primary', 'An autistic child who uses Child Mode: picks a mood, plays books, answers story questions, plays the piano and sees Today\'s pick. Cannot leave Child Mode without the Guardian PIN.'],
     ['Independent user', 'Primary (new in AP2)', 'An autistic teenager who uses the app alone with a personal account: all features in one taskbar, their own settings, tips and recommendations, and no Child Mode.'],
-    ['Member', 'Primary (new in AP2)', 'A caregiver or independent user who has joined the community. Can add friends, chat, post to the feed and save shared books.'],
+    ['Member', 'Primary (new in AP2)', 'A caregiver or independent user who has started a community or joined one with an invite code. Can add friends, chat, post to the feed and save shared books.'],
     ['Gemini API', 'Secondary', 'Writes stories, draws illustrations, speaks narration and reviews setting tips.'],
     ['Music apps', 'Secondary (new in AP2)', 'YouTube and YouTube Music on Android. With permission, the song now playing is read from their media notification to count music genres.'],
   ], [1.3, 1.3, 5]));
@@ -46,7 +46,7 @@ function ch7() {
     ['M7', 'Listening Insights', 'Listening time, sessions, completion, mood trends and recent activity per child.', 'Soh'],
     ['M8', 'Background Music Studio', 'Upload music, sensory-risk analysis, AI tagging, music taste from YouTube, piano composer.', 'Yi Xu'],
     ['M9', 'Interactive and Al-Quran Audiobooks', 'Branching story questions and an offline Al-Quran pack.', 'Yi Xu'],
-    ['M10', 'Community Hub', 'Join and invite codes, friends, chat, feed with reactions and comments, save a shared book (FR40 to FR44); contact settings (FR45, Yi Xu).', 'Soh / Yi Xu'],
+    ['M10', 'Community Hub', 'Start a private community or join one with an invite code, friends, chat, feed with reactions and comments, save a shared book (FR40 to FR44); contact settings (FR45, Yi Xu).', 'Soh / Yi Xu'],
     ['M11', 'Accounts and Onboarding', 'Caregiver and independent accounts, Paige first-run tours and the starter library (FR46 to FR49).', 'Yi Xu'],
     ['M12', 'AI Adaptive Settings', 'Session signals, rule-based tips, Thompson-sampling learner, Gemini review, apply, edit or skip (FR50 to FR55).', 'Soh'],
     ['M13', 'Book Recommendations', 'Hybrid recommender with reasons on Insights and as Today\'s pick (FR56 to FR61).', 'Soh'],
@@ -66,7 +66,7 @@ function ch7() {
     ['UC4.4', 'Review and edit a generated book', 'Caregiver', 'FR64'],
     ['UC8.1 to UC8.6', 'Upload a music track; check sensory risk; tag with AI; allow music taste tracking; match books to music taste; compose on the piano', 'Caregiver, Independent user, Child, Gemini, music apps', 'FR28 to FR33'],
     ['UC9.1 to UC9.5', 'Create an interactive audiobook; answer a story question; download or remove Al-Quran chapters; listen offline; view sources and licences', 'Caregiver, Child', 'FR34 to FR39'],
-    ['UC10.1', 'Join the community and invite a family', 'Caregiver / Member', 'FR40'],
+    ['UC10.1', 'Start a community and invite a family', 'Caregiver / Member', 'FR40'],
     ['UC10.2', 'Manage friends', 'Member', 'FR41'],
     ['UC10.3', 'Chat with friends', 'Member', 'FR42'],
     ['UC10.4', 'Post and react in the feed', 'Member', 'FR43'],
@@ -90,13 +90,13 @@ function ch7() {
   ], [1, 3.6, 2.2, 1.2], { size: 18 }));
 
   add(H3('7.5.1 Detailed Use Case Descriptions (Visual Playlist)'));
-  add(UC('UC10.1', 'Join the Community and Invite a Family', {
+  add(UC('UC10.1', 'Start a Community and Invite a Family', {
     actor: 'Caregiver or independent user (becomes a Member)',
-    goal: 'The user wants to join the members-only community and connect with a family they know.',
+    goal: 'The user wants a private community for families they know, for example a support group or a class, and wants to bring another family into it.',
     pre: 'The user is signed in. The phone is online.',
-    main: ['The user opens the Community tab.', 'The app explains that the community is for members only and shows a Join button.', 'The user taps Join. The app marks the account as a member and opens the Hub.', 'The user opens Friends and taps Invite a family, then Create a new code.', 'The app shows an 8-character invite code that the user can copy or share.', 'The other family enters the code under Redeem code.', 'The system marks the code as used, makes the other family a member, makes the two accounts friends and opens a direct chat between them.'],
-    alt: ['The other family is already a member: redeeming the code only adds the friendship and chat.', 'The user does not want to join yet: they leave the tab and nothing is shared.'],
-    exc: ['The code does not exist: the app says "Invite code not found".', 'The code was already used: the app says "This invite was already used".', 'The user enters their own code: the app says they cannot accept their own invite.', 'A signed-out request to the feed is refused by the server.'],
+    main: ['The user opens the Community tab.', 'The app explains that communities are private and offers Start a community or an invite code box.', 'The user taps Start a community and types a name. The system creates the community with the user as its owner and opens the invite page.', 'The user taps Create a new code.', 'The app shows an 8-character invite code for that community that the user can copy or share.', 'The other family enters the code under Redeem code.', 'The system marks the code as used, adds the other family to that community only, makes the two accounts friends and opens a direct chat between them.'],
+    alt: ['The user already has a community: they tap its name at the top of the Community tab to switch, start another one or leave.', 'The other family is already in another community: they keep it and the new one appears in their list.', 'The user does not want to start one yet: they leave the tab and nothing is shared.'],
+    exc: ['The code does not exist: the app says "Invite code not found".', 'The code was already used: the app says "This invite was already used".', 'The user enters their own code: the app says they cannot accept their own invite.', 'The family is already in that community: the app says so and the code stays unused.', 'A request for another community\'s feed or posts is refused by the server.'],
     post: 'Both accounts are members, are friends, and have a direct chat.', fr: 'FR40',
   }));
   add(UC('UC10.2', 'Manage Friends', {
@@ -216,7 +216,7 @@ function ch7() {
     ['FR33', 'Provide an in-app C major piano that records a melody and saves it as an MP3.', 'M8', 'Yi Xu'],
     ['FR34 to FR36', 'Interactive audiobooks: question pages with 2 to 4 choices, shared or split answer pages, the child taps a choice and the story follows it.', 'M9', 'Yi Xu'],
     ['FR37 to FR39', 'Al-Quran pack: download and remove chapters with sizes, offline playback one page per verse, sources and licences shown.', 'M9', 'Yi Xu'],
-    ['FR40', 'Let a caregiver choose to join the community and invite another family with a shareable code. Only signed-in members can see community content.', 'M10', 'Soh'],
+    ['FR40', 'Let a caregiver start their own private community and invite another family into it with a shareable code. Only members of a community can see its posts, people and shared books.', 'M10', 'Soh'],
     ['FR41', 'Let members search for members, send, accept or decline friend requests, and remove friends.', 'M10', 'Soh'],
     ['FR42', 'Let members chat one-to-one or in a group, sending text, an audiobook or both, and show unread counts.', 'M10', 'Soh'],
     ['FR43', 'Let members share an audiobook, text or both to a members-only feed, and like, react to and comment on posts; authors can delete their own posts and comments.', 'M10', 'Soh'],
@@ -262,7 +262,7 @@ function ch7() {
     ['NFR13', 'Maintainability', 'The code shall be organised by module, and each new module shall have automated tests.'],
     ['NFR14', 'Localisation', 'The interface shall be available in English and Malay.'],
     ['NFR15', 'Privacy', 'No personally identifiable information about the child shall be sent to external AI services.'],
-    ['NFR16', 'Privacy', 'Community content shall be visible only to signed-in members; books are private by default and shared only on purpose.'],
+    ['NFR16', 'Privacy', 'Community content shall be visible only to members of that community; books are private by default and shared only on purpose.'],
     ['NFR17', 'Privacy', 'Music taste shall store only genre counts per day, never song titles or listening history, and only after the user allows access.'],
     ['NFR18', 'Reliability', 'Every AI step (story, picture, narration, tip review) shall have a fallback so the app keeps working when Gemini is unavailable.'],
     ['NFR19', 'Explainability', 'Every smart tip and every recommendation shall show a short reason in the user\'s language.'],
@@ -290,13 +290,13 @@ function ch7() {
   const uc1 = ['UC-1 Register Caregiver Account', 'UC-2 Login with PIN', 'UC-3 Manage Child Profile', 'UC-4 Configure Personalisation Settings', 'UC-5 Upload Story Content', 'UC-6 Generate Audiobook from Text', 'UC-7 Browse Content Library', 'UC-8 Play Audiobook', 'UC-9 View Listening Report', 'UC-10 Analyse Listening Behaviour (now UC12.2)', 'UC-11 Choose Background Music'];
   const seqImgs = ['i-080-028', 'i-080-029', 'i-081-030', 'i-081-031', 'i-082-032', 'i-082-033', 'i-083-034', 'i-083-035', 'i-084-036', 'i-084-037', 'i-085-038'];
   seqImgs.forEach((f, i) => add(F(7, R1 + f + '.png', 'Sequence diagram of ' + uc1[i] + '.', 5.6, 3.6)));
-  add(F(7, MM + 'seq_join.png', 'Sequence diagram of UC10.1 Join the community and invite a family.', 6.2, 7.2));
+  add(F(7, MM + 'seq_join.png', 'Sequence diagram of UC10.1 Start a community and invite a family.', 6.2, 7.2));
   add(F(7, MM + 'seq_share.png', 'Sequence diagram of UC10.4 and UC10.5 Share a book and save a copy.', 6.2, 7.2));
   add(F(7, MM + 'seq_tips.png', 'Sequence diagram of UC12.2 to UC12.4 View, apply or skip smart tips.', 6.3, 7.6));
   add(F(7, MM + 'seq_recs.png', 'Sequence diagram of UC13.2 and UC13.3 Recommendations and Today\'s pick.', 6.2, 7));
 
   add(H2('7.11 Entity Relationship Diagram (Data Model)'));
-  add(P('Figure 7.26 is the AP1 ERD. In AP2 the database grew to 49 migrations. Figure 7.27 shows the core and adaptive tables (listening history with the new session signals, AI suggestions, tip learning, tip outcomes and music taste counts), and Figure 7.28 shows the community tables. All business tables use UUID primary keys, and deleting an account cascades to its children, books and community data.'));
+  add(P('Figure 7.26 is the AP1 ERD. In AP2 the database grew to 50 migrations. Figure 7.27 shows the core and adaptive tables (listening history with the new session signals, AI suggestions, tip learning, tip outcomes and music taste counts), and Figure 7.28 shows the community tables. All business tables use UUID primary keys, and deleting an account cascades to its children, books and community data.'));
   add(F(7, R1 + 'i-086-039.png', 'AP1 entity relationship diagram.', 4.6, 5.5));
   add(F(7, MM + 'erd_core.png', 'AP2 ERD: core, adaptive settings and music taste tables.', 6.3, 5.5));
   add(F(7, MM + 'erd_comm.png', 'AP2 ERD: community tables.', 6.3, 3.5));

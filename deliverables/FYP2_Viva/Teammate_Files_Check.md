@@ -51,3 +51,9 @@ Both can't go into the reports as they are. A SUS of 100 next to "make the UI si
 ## Done (2 January 2027)
 
 All the changes in section 3 were made in the report, slides 3, 12, 13 and 15, and the script. The test total is 222 (108 backend + 114 frontend), confirmed by Yi Xu's updated reports.
+
+## Update 2 Jan 2027: private communities
+
+The Community Hub changed so each caregiver starts their own private community and others join only with an invite code (it used to be one shared community anyone could join with one tap). This added 10 tests, so the totals are now **232 automated tests (115 backend with 860 assertions, 117 frontend)**. My report, slides 8, 12 and 15, and the script use 232.
+
+**Tell Yi Xu** to change 222 to 232 (and 108 to 115, 114 to 117) in his report and NFR report, so both reports match.

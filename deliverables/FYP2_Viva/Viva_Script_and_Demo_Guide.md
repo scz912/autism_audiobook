@@ -57,10 +57,10 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
 > The app is built in Flutter. It talks to a Laravel API with 90 endpoints running on Railway, the data is in MySQL, and we use Gemini for stories, pictures, narration and the wording of the smart tips.
 
 **Slide 7: Use Case Diagram** (10 s)
-> This is the use case diagram for my seven modules. The caregiver is the main actor. A member is a caregiver who has joined the community. The child listens and opens today's pick, and Gemini helps word the smart tips.
+> This is the use case diagram for my seven modules. The caregiver is the main actor. A member is a caregiver who has started a community or joined one with a code. The child listens and opens today's pick, and Gemini helps word the smart tips.
 
 **Slide 8: Community Hub** (25 s)
-> The community hub is a members-only space. A caregiver joins with an invite code, adds friends, chats and shares books to the feed. Other families can react, comment and save a private copy. Books stay private unless you share them. These are the feed, friends and chat screens.
+> Each caregiver can start their own private community, for example for a support group or a class, and other families can only get in with an invite code. Inside, they add friends, chat and share books to the feed. Other families can react, comment and save a private copy. Books stay private unless you share them. These are the feed, friends and chat screens.
 
 **Slide 9: AI Smart Tips** (30 s)
 > Smart tips suggest better settings for each child. After every book, the app saves simple signals, like going back a page or pausing a lot. Rules look at the last 30 days, and a Thompson sampling learner ranks the tips by what caregivers accept and what really helped. Gemini only words at most three tips. It can't change values, and nothing changes until the caregiver taps Apply.
@@ -72,7 +72,7 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
 > The design rules from the literature are built in: gentle sound fades, one calm picture per page, large buttons, reduced motion and clear error messages.
 
 **Slide 12: Testing** (20 s)
-> For testing, we have 108 backend and 114 Flutter tests, 222 in total, and all of them pass. I also ran 18 black-box system tests traced to the requirements. All 21 non-functional requirements were measured: sixteen are met and five are partly met.
+> For testing, we have 115 backend and 117 Flutter tests, 232 in total, and all of them pass. I also ran 18 black-box system tests traced to the requirements. All 21 non-functional requirements were measured: sixteen are met and five are partly met.
 
 **Slide 13: User Testing** (25 s)
 > We tested with nine autistic teenagers at a pondok in Nilai. Eight answered our questions and one was observed only. No one showed discomfort with the music, and all eight liked the app. The weak point was ease of use, since most needed some help with the buttons. The ustaz agreed with 16 of our 18 caregiver statements and suggested a simpler interface.
@@ -81,7 +81,7 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
 > We worked with the pondok, Dr. Wong Yiing Siing from the Music Department, our 89 survey respondents and our supervisor. *(optional)* For example, the testing day needed the app to work outside campus, so we moved the backend to the cloud.
 
 **Slide 15: Conclusion and Future Work** (15 s)
-> To sum up, all 13 modules are built and running, all 222 automated tests pass, and real users have tried the app. Next, we'd like to run a usability study with more parents, make the child screens simpler, add a teacher account for centres, and release the app on Google Play.
+> To sum up, all 13 modules are built and running, all 232 automated tests pass, and real users have tried the app. Next, we'd like to run a usability study with more parents, make the child screens simpler, add a teacher account for centres, and release the app on Google Play.
 
 **Slide 16: References** (3 s)
 > These are the main references.
@@ -125,7 +125,7 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
 | 2:20–2:40 | **M7** Insights: minutes, sessions, mood trend, recent activity | "Insights show how Adam has been listening." |
 | 2:40–3:15 | **M12** Smart tips: read one tip's reason and its "helped" count, then tap Apply and show the setting changed | "This tip comes from Adam's listening. It says why, and how often this kind of tip helped. Nothing changes until I tap Apply." |
 | 3:15–3:35 | **M13** Recommended for you, point at the reasons | "Every recommendation has a reason, like children who liked this book also liked that one." |
-| 3:35–4:35 | **M10** Community: friends list, share a book to the feed, switch to the second account, react, **Save to my library**, open a chat with a shared book. Try a wrong invite code once | "Families share books in a members-only feed. Saving makes a private copy, so the original stays the same. A wrong invite code is rejected." |
+| 3:35–4:35 | **M10** Community: tap the community name to show it is your own private community, create an invite code, share a book to the feed, switch to the second account (already in the community), react, **Save to my library**, open a chat with a shared book. Try a wrong invite code once | "Each family starts its own private community and lets others in with a code. Saving makes a private copy, so the original stays the same. A wrong invite code is rejected." |
 | 4:35–4:50 | Back to home | "That's my part of the app. Thank you for watching." |
 
 ### Demo tips
@@ -141,7 +141,7 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
 - Bring: phone (charged, app installed, demo accounts logged in), laptop with the slides PDF and the demo video offline, charger, HDMI or USB-C adapter, a printed copy of the report for your own reference.
 - You go in together with Yi Xu at 11:30 am. Plan on about 5 minutes for your part of the talk or demo, then questions. Let the panel lead.
 - If a live step fails (slow Wi-Fi or Gemini), say so calmly, then play that part of the demo video.
-- Be ready to show real evidence: test results (108 backend, 114 frontend, 222 in total, 18 system tests, 21 NFRs measured), the UAT photo (faces blurred), and the collaboration letter from Dr. Wong Yiing Siing.
+- Be ready to show real evidence: test results (115 backend, 117 frontend, 232 in total, 18 system tests, 21 NFRs measured), the UAT photo (faces blurred), and the collaboration letter from Dr. Wong Yiing Siing.
 - Know your module split by heart: M1, M2, M3, M7 from AP1, and M10, M12, M13 in AP2. Yi Xu has M4, M5, M6, M8, M9 and M11.
 - Bring the phone charged, with the demo accounts logged in, plus a backup (the recorded demo video on your laptop) in case the Wi-Fi is bad.
 - Questions you may get, so prepare short answers:
@@ -151,5 +151,6 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
   - "How is children's privacy protected?" → Books are private by default, the hub is members only, no names are sent to AI, and music taste keeps only genre counts.
   - "Why four subtitle objectives when FYP 1 had three?" → The fourth was added in AP2 because the panel asked for more scope. The community hub, smart tips and recommendations needed their own objective. The three common objectives are the same, and number 3 now says "usability and acceptance" instead of "effectiveness".
   - "What did the UAT show?" → 9 teenagers. 8 answered every question (P1 to P8), and P9 has high support needs so he was observed only. No signs of discomfort with the music for anyone. All 8 liked the app and rated the Al-Quran happy. Ease of use was the weakest part (mascot and buttons mostly "okay", about 5 helps each, mostly piano keys and replay). These come from the videos, watched with sound, in the shared results sheet.
+  - "Can anyone just join the community?" → No. There is no single open community. Each caregiver starts their own private community and becomes its owner, and other families can only get in with a one-time invite code from a member. A family can be in more than one community and switches at the top of the Community tab. The server checks the community on every request, so posts, people and shared books never leak between communities. We changed this after testing, when we saw that the old Join button put every new user into one shared hub.
   - "How did you evaluate the caregiver side?" → The ustaz, who cares for the teenagers every day, filled in our caregiver form: 18 statements from 1 to 5 and 5 open questions. He agreed with 16 of 18 (median 5). He gave 3 to smart tips and insights and 3 to uploading a book, because it was his first visit and smart tips need several sessions to appear. He said the community hub was least useful so far because he had not used it with other caregivers yet, and he suggested a simpler interface.
   - "Is one person enough?" → No. It shows a real caregiver could use the caregiver side and found it suitable, but it is one teacher, not a parent. A study with five or more parents is planned (Section 9.7).
