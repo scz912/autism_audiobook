@@ -128,6 +128,8 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
 | 3:35–4:35 | **M10** Community: tap the community name to show it is your own private community, create an invite code, share a book to the feed, switch to the second account (already in the community), react, **Save to my library**, open a chat with a shared book. Try a wrong invite code once | "Each family starts its own private community and lets others in with a code. Saving makes a private copy, so the original stays the same. A wrong invite code is rejected." |
 | 4:35–4:50 | Back to home | "That's my part of the app. Thank you for watching." |
 
+For a more detailed M12 and M13 demo (about 2 min 15 s, with data setup), see **Demo_Script_M12_M13.md**.
+
 ### Demo tips
 - **Spend the most time on M10, M12 and M13**, since those are your new AP2 modules and the rubric gives most marks to design, technical work and UI/UX.
 - M5 (the player) and M11 (accounts and Paige) are Yi Xu's. Only pass through them as part of the flow and don't present them as yours.
