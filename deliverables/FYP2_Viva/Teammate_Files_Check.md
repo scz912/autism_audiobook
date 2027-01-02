@@ -47,3 +47,7 @@ Both can't go into the reports as they are. A SUS of 100 next to "make the UI si
 ## 4. Reply you can send Yi Xu
 
 > 看了你的 UAT 报告和 results sheet，很完整，我这边统一用你的数据：学生部分用你的 P1 到 P9，caregiver 用你的 Part C，SUS 我拿掉。有两个要跟你确认：(1) 前端测试到底是 101 还是 114？你的 Frontend 报告写 101，NFR 报告写 114，总数 222，我们两份报告和 slides 要用同一个数字。(2) Laravel 是 12 不是 11，我的报告会改，你的也检查一下。还有 NFR 结果我会照你的 21 条（16 met，5 partly met）写进我的报告。
+
+## Done (2 January 2027)
+
+All the changes in section 3 were made in the report, slides 3, 12, 13 and 15, and the script. The test total is 222 (108 backend + 114 frontend), confirmed by Yi Xu's updated reports.

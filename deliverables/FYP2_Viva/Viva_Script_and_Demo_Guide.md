@@ -72,16 +72,16 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
 > The design rules from the literature are built in: gentle sound fades, one calm picture per page, large buttons, reduced motion and clear error messages.
 
 **Slide 12: Testing** (20 s)
-> For testing, we have 108 backend unit and feature tests with 798 assertions, and 101 Flutter widget tests, and all of them pass. I also ran 18 black-box system tests on the live server, traced to the requirements, including error cases like Gemini being down.
+> For testing, we have 108 backend and 114 Flutter tests, 222 in total, and all of them pass. I also ran 18 black-box system tests traced to the requirements. All 21 non-functional requirements were measured: sixteen are met and five are partly met.
 
 **Slide 13: User Testing** (25 s)
-> We tested with nine autistic teenagers at a pondok in Nilai. Most stayed calm, one covered his forehead during a story, the piano was the favourite for all three who tried it, and four were fine with the Al-Quran audio. The ustaz also tried the caregiver side and rated every feature easy or useful, with a SUS score of 100. That's only one person, so we still plan a bigger study with parents.
+> We tested with nine autistic teenagers at a pondok in Nilai. Eight answered our questions and one was observed only. No one showed discomfort with the music, and all eight liked the app. The weak point was ease of use, since most needed some help with the buttons. The ustaz agreed with 16 of our 18 caregiver statements and suggested a simpler interface.
 
 **Slide 14: Stakeholder Collaboration** (20 s)
 > We worked with the pondok, Dr. Wong Yiing Siing from the Music Department, our 89 survey respondents and our supervisor. *(optional)* For example, the testing day needed the app to work outside campus, so we moved the backend to the cloud.
 
 **Slide 15: Conclusion and Future Work** (15 s)
-> To sum up, all 13 modules are built and running, all 209 automated tests pass, and real users have tried the app. Next, we'd like to run a usability study with more parents, add a teacher account for centres, and release the app on Google Play.
+> To sum up, all 13 modules are built and running, all 222 automated tests pass, and real users have tried the app. Next, we'd like to run a usability study with more parents, make the child screens simpler, add a teacher account for centres, and release the app on Google Play.
 
 **Slide 16: References** (3 s)
 > These are the main references.
@@ -141,7 +141,7 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
 - Bring: phone (charged, app installed, demo accounts logged in), laptop with the slides PDF and the demo video offline, charger, HDMI or USB-C adapter, a printed copy of the report for your own reference.
 - You go in together with Yi Xu at 11:30 am. Plan on about 5 minutes for your part of the talk or demo, then questions. Let the panel lead.
 - If a live step fails (slow Wi-Fi or Gemini), say so calmly, then play that part of the demo video.
-- Be ready to show real evidence: test results (108 backend, 101 frontend, 18 system tests), the UAT photo (faces blurred), and the collaboration letter from Dr. Wong Yiing Siing.
+- Be ready to show real evidence: test results (108 backend, 114 frontend, 222 in total, 18 system tests, 21 NFRs measured), the UAT photo (faces blurred), and the collaboration letter from Dr. Wong Yiing Siing.
 - Know your module split by heart: M1, M2, M3, M7 from AP1, and M10, M12, M13 in AP2. Yi Xu has M4, M5, M6, M8, M9 and M11.
 - Bring the phone charged, with the demo accounts logged in, plus a backup (the recorded demo video on your laptop) in case the Wi-Fi is bad.
 - Questions you may get, so prepare short answers:
@@ -150,6 +150,6 @@ Slides: [Canva viva deck](https://www.canva.com/d/qpRYGGDdgCykcNk), 17 slides, p
   - "What if Gemini is down?" → Every AI step has a fallback. The tips still show in the learned order.
   - "How is children's privacy protected?" → Books are private by default, the hub is members only, no names are sent to AI, and music taste keeps only genre counts.
   - "Why four subtitle objectives when FYP 1 had three?" → The fourth was added in AP2 because the panel asked for more scope. The community hub, smart tips and recommendations needed their own objective. The three common objectives are the same, and number 3 now says "usability and acceptance" instead of "effectiveness".
-  - "What did the UAT show?" → 9 teenagers (7 on video, 2 in photos only). Most stayed calm, one covered his forehead during a story, piano was the favourite for the 3 who tried it, and 4 accepted the Al-Quran audio. Be clear that these are observations, not questionnaire scores. One caregiver (the ustaz) also answered the caregiver questionnaire: all positive, SUS 100.
-  - "How did you evaluate the caregiver side?" → The ustaz at the pondok, who cares for the teenagers every day, tried the caregiver screens and answered 21 questions plus the SUS by WhatsApp. He rated every feature easy, useful or yes, and the SUS score was 100. He did not want to be photographed, so there is no photo.
-  - "Is one person enough?" → No. It shows a real caregiver could use every feature, but one perfect score can be politeness and does not prove there are no problems. A study with five or more parents is planned (Section 9.7).
+  - "What did the UAT show?" → 9 teenagers. 8 answered every question (P1 to P8), and P9 has high support needs so he was observed only. No signs of discomfort with the music for anyone. All 8 liked the app and rated the Al-Quran happy. Ease of use was the weakest part (mascot and buttons mostly "okay", about 5 helps each, mostly piano keys and replay). These come from the videos, watched with sound, in the shared results sheet.
+  - "How did you evaluate the caregiver side?" → The ustaz, who cares for the teenagers every day, filled in our caregiver form: 18 statements from 1 to 5 and 5 open questions. He agreed with 16 of 18 (median 5). He gave 3 to smart tips and insights and 3 to uploading a book, because it was his first visit and smart tips need several sessions to appear. He said the community hub was least useful so far because he had not used it with other caregivers yet, and he suggested a simpler interface.
+  - "Is one person enough?" → No. It shows a real caregiver could use the caregiver side and found it suitable, but it is one teacher, not a parent. A study with five or more parents is planned (Section 9.7).
