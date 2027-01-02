@@ -1,0 +1,356 @@
+Backend tests (php artisan test --testdox). Run on 2 Jan 2027 against audiobook_system main at 9772774. Result: 115 tests, 860 assertions, all passed.
+
+PHPUnit 11.5.55 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.6
+Configuration: /home/user/audiobook_system/backend/phpunit.xml
+
+
+   PASS  Tests\Unit\AudioRhythmAnalyzerTest
+  ✓ finds the tempo of a steady beat                                     0.34s  
+  ✓ offbeat ticks do not double the tempo                                0.23s  
+  ✓ rain like noise has no beat and sounds bright                        0.11s  
+  ✓ finds a sudden loud moment                                           0.12s  
+  ✓ silence and short clips                                              0.01s  
+  ✓ fallback labels from rhythm alone                                    0.23s  
+  ✓ description reads plainly                                            0.08s  
+
+   PASS  Tests\Unit\BookRecommenderTest
+  ✓ more of what the child liked                                         0.04s  
+  ✓ books like ones they stopped early rank lower
+  ✓ children who liked this also liked that
+  ✓ a new child gets popular books and mood fits
+  ✓ music taste counts when given
+  ✓ a book just finished waits its turn
+  ✓ the list is varied and unfinished books are left out
+  ✓ difficulty a little above what they finish
+
+   PASS  Tests\Unit\DefaultBooksTest
+  ✓ seven easy five medium three hard with more malay                    0.01s  
+  ✓ every book is four pages with one question if interactive
+  ✓ sentences per page follow the difficulty
+  ✓ interactive books keep the question and answer layout
+  ✓ rows number split versions and describe each picture                 0.01s  
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true                                                    0.01s  
+
+   PASS  Tests\Unit\SettingsAdvisorTest
+  ✓ a child who keeps slowing down gets that speed
+  ✓ text size and voice choices become tips
+  ✓ recent choices outweigh old ones
+  ✓ rare choices are not enough
+  ✓ struggling suggests slower lit up words and turning by hand
+  ✓ older sessions without page details still count
+  ✓ tapping next on every page suggests auto turn
+  ✓ happy listening gives no tips
+  ✓ sessions older than the window are ignored
+  ✓ never more than three tips
+
+   PASS  Tests\Unit\TipLearnerTest
+  ✓ arms name the setting and the direction
+  ✓ beta draws centre on the belief
+  ✓ unsure beliefs spread out more than sure ones
+  ✓ a child borrows a little of what everyone learned
+  ✓ outcomes are judged by a clear margin
+
+   PASS  Tests\Feature\AudiobookVisibilityTest
+  ✓ library holds only my books and the older shared ones                0.59s  
+  ✓ upload is always private to its author                               0.02s  
+  ✓ generated book does not reach other caregivers                       0.03s  
+  ✓ other caregivers cannot change my book                               0.02s  
+  ✓ books with no owner cannot be edited                                 0.01s  
+  ✓ migration makes books made with the old public option private        0.01s  
+  ✓ difficulty reaches the story writer                                  0.01s  
+  ✓ my private book can be shared and opened by members                  0.04s  
+  ✓ someone elses book cannot be shared                                  0.02s  
+  ✓ deleting the post takes the book back out of the hub                 0.03s  
+
+   PASS  Tests\Feature\CommunitiesTest
+  ✓ starting a community makes you its owner                             0.02s  
+  ✓ two families who start their own communities do not see each other   0.04s  
+  ✓ an invite code lets a family into that community only                0.04s  
+  ✓ a code works once and not for yourself                               0.04s  
+  ✓ outsiders cannot reach posts people or books                         0.05s  
+  ✓ leaving a community                                                  0.04s  
+  ✓ members list shows the owner first                                   0.03s  
+
+   PASS  Tests\Feature\CommunitySharingTest
+  ✓ accepting a friend puts them in both chat lists                      0.05s  
+  ✓ existing friends without a chat get one from the migration           0.03s  
+  ✓ a book shared in chat can be opened by the friend                    0.05s  
+  ✓ cannot share a book you cannot open                                  0.06s  
+  ✓ saving a shared book makes one private copy                          0.06s  
+  ✓ hub books can be saved but unshared ones cannot                      0.05s  
+
+   PASS  Tests\Feature\ContactSettingsTest
+  ✓ settings start at defaults and save per person                       0.03s  
+  ✓ favorites are pinned on top of the chat list                         0.05s  
+  ✓ blocking stops messages both ways until unblocked                    0.06s  
+  ✓ blocked people are hidden from search requests and the feed          0.04s  
+  ✓ background can be a colour gradient picture or default               0.05s  
+
+   PASS  Tests\Feature\ContentListSpeedTest
+  ✓ the list marks default books and needs few queries                   0.05s  
+
+   PASS  Tests\Feature\DefaultBooksInstallTest
+  ✓ the migration installs them and new accounts get copies              0.05s  
+  ✓ each book gets the built in music that fits                          0.02s  
+
+   PASS  Tests\Feature\DeleteBookInUseTest
+  ✓ a book my child is partway through cannot be deleted                 0.02s  
+  ✓ a finished book can be deleted                                       0.02s  
+  ✓ a book left unfinished long ago can be deleted                       0.02s  
+  ✓ a book never played can be deleted                                   0.02s  
+
+   PASS  Tests\Feature\DrawDefaultBooksTest
+  ✓ draws every missing picture and shares it with copies                0.22s  
+  ✓ pictures whose files are gone are drawn again                        0.28s  
+  ✓ a failed run is finished next time                                   0.21s  
+
+   PASS  Tests\Feature\DrawMissingPicturesTest
+  ✓ draws what is missing and leaves the rest                            0.08s  
+  ✓ a copy reuses its originals pictures                                 0.06s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                        0.01s  
+
+   PASS  Tests\Feature\FriendRequestAnswersTest
+  ✓ sender sees an accept until they mark it seen                        0.04s  
+  ✓ sender sees a decline and can ask again afterwards                   0.04s  
+  ✓ can ask again even before seeing the decline                         0.03s  
+  ✓ answers are only shown to the sender                                 0.03s  
+  ✓ new member from an invite sees everyone to befriend                  0.04s  
+
+   PASS  Tests\Feature\HubReactionsTest
+  ✓ one emoji per person and repeats do not add up                       0.04s  
+  ✓ reactions and likes are separate                                     0.05s  
+  ✓ only the offered emoji are accepted                                  0.02s  
+
+   PASS  Tests\Feature\IndependentAccountTest
+  ✓ a teenager on their own gets an independent account and a profile    0.04s  
+  ✓ a parent account is a caregiver with no profile yet                  0.03s  
+  ✓ unknown account type is rejected                                     0.01s  
+
+   PASS  Tests\Feature\MusicGenreTaggingTest
+  ✓ sends the measured rhythm and reads back genre and emotions          0.01s  
+  ✓ works without measurements and drops an unknown genre                0.01s  
+  ✓ two listens that agree keep the genre and shared emotions first      0.01s  
+  ✓ two listens that disagree give others                                0.01s  
+  ✓ older genre names map to the merged genres
+  ✓ the genre is a filter tag but not an emotion tag                     0.01s  
+
+   PASS  Tests\Feature\MusicTasteSyncTest
+  ✓ sending the same days again replaces them and keeps older ones       0.03s  
+  ✓ another familys child is not found                                   0.01s  
+  ✓ a day before from is refused                                         0.01s  
+
+   PASS  Tests\Feature\MusicTrackOrderTest
+  ✓ own tracks come first newest on top                                  0.02s  
+
+   PASS  Tests\Feature\NarratorVoiceTest
+  ✓ a child can use either of the two voices only                        0.02s  
+  ✓ saved retired voices move to the nearest of the two                  0.01s  
+
+   PASS  Tests\Feature\RecommendationTest
+  ✓ recommends from the familys own library with a reason                0.03s  
+  ✓ only your own children                                               0.01s  
+
+   PASS  Tests\Feature\SettingsAdviceTest
+  ✓ recorded choices become tips without ai                              0.05s  
+  ✓ bad signal values are rejected                                       0.01s  
+
+   PASS  Tests\Feature\SignUpWithoutEmailTest
+  ✓ sign up without email then sign in with name and pin                 0.05s  
+  ✓ the same name and pin without email is refused                       0.13s  
+
+   PASS  Tests\Feature\StarterLibraryTest
+  ✓ the starters are the fifteen default books                           0.02s  
+  ✓ a new account gets its own private copies                            0.05s  
+  ✓ giving again adds nothing and skips books they already have          0.04s  
+  ✓ no demo books means sign up still works                              0.04s  
+  ✓ the six old starters are removed everywhere                          0.03s  
+
+   PASS  Tests\Feature\TipLearningTest
+  ✓ a kind of tip that keeps being dismissed stops coming                0.08s  
+  ✓ an applied tip that helped is learned from                           0.06s  
+  ✓ gemini reviews within the guardrails                                 0.04s  
+  ✓ without gemini the learned order is used                             0.04s  
+
+  Tests:    115 passed (860 assertions)
+  Duration: 5.15s
+
+Time: 00:05.082, Memory: 60.50 MB
+
+Audio Rhythm Analyzer (Tests\Unit\AudioRhythmAnalyzer)
+ ✔ Finds the tempo of a steady beat
+ ✔ Offbeat ticks do not double the tempo
+ ✔ Rain like noise has no beat and sounds bright
+ ✔ Finds a sudden loud moment
+ ✔ Silence and short clips
+ ✔ Fallback labels from rhythm alone
+ ✔ Description reads plainly
+
+Audiobook Visibility (Tests\Feature\AudiobookVisibility)
+ ✔ Library holds only my books and the older shared ones
+ ✔ Upload is always private to its author
+ ✔ Generated book does not reach other caregivers
+ ✔ Other caregivers cannot change my book
+ ✔ Books with no owner cannot be edited
+ ✔ Migration makes books made with the old public option private
+ ✔ Difficulty reaches the story writer
+ ✔ My private book can be shared and opened by members
+ ✔ Someone elses book cannot be shared
+ ✔ Deleting the post takes the book back out of the hub
+
+Book Recommender (Tests\Unit\BookRecommender)
+ ✔ More of what the child liked
+ ✔ Books like ones they stopped early rank lower
+ ✔ Children who liked this also liked that
+ ✔ A new child gets popular books and mood fits
+ ✔ Music taste counts when given
+ ✔ A book just finished waits its turn
+ ✔ The list is varied and unfinished books are left out
+ ✔ Difficulty a little above what they finish
+
+Communities (Tests\Feature\Communities)
+ ✔ Starting a community makes you its owner
+ ✔ Two families who start their own communities do not see each other
+ ✔ An invite code lets a family into that community only
+ ✔ A code works once and not for yourself
+ ✔ Outsiders cannot reach posts people or books
+ ✔ Leaving a community
+ ✔ Members list shows the owner first
+
+Community Sharing (Tests\Feature\CommunitySharing)
+ ✔ Accepting a friend puts them in both chat lists
+ ✔ Existing friends without a chat get one from the migration
+ ✔ A book shared in chat can be opened by the friend
+ ✔ Cannot share a book you cannot open
+ ✔ Saving a shared book makes one private copy
+ ✔ Hub books can be saved but unshared ones cannot
+
+Contact Settings (Tests\Feature\ContactSettings)
+ ✔ Settings start at defaults and save per person
+ ✔ Favorites are pinned on top of the chat list
+ ✔ Blocking stops messages both ways until unblocked
+ ✔ Blocked people are hidden from search requests and the feed
+ ✔ Background can be a colour gradient picture or default
+
+Content List Speed (Tests\Feature\ContentListSpeed)
+ ✔ The list marks default books and needs few queries
+
+Default Books (Tests\Unit\DefaultBooks)
+ ✔ Seven easy five medium three hard with more malay
+ ✔ Every book is four pages with one question if interactive
+ ✔ Sentences per page follow the difficulty
+ ✔ Interactive books keep the question and answer layout
+ ✔ Rows number split versions and describe each picture
+
+Default Books Install (Tests\Feature\DefaultBooksInstall)
+ ✔ The migration installs them and new accounts get copies
+ ✔ Each book gets the built in music that fits
+
+Delete Book In Use (Tests\Feature\DeleteBookInUse)
+ ✔ A book my child is partway through cannot be deleted
+ ✔ A finished book can be deleted
+ ✔ A book left unfinished long ago can be deleted
+ ✔ A book never played can be deleted
+
+Draw Default Books (Tests\Feature\DrawDefaultBooks)
+ ✔ Draws every missing picture and shares it with copies
+ ✔ Pictures whose files are gone are drawn again
+ ✔ A failed run is finished next time
+
+Draw Missing Pictures (Tests\Feature\DrawMissingPictures)
+ ✔ Draws what is missing and leaves the rest
+ ✔ A copy reuses its originals pictures
+
+Example (Tests\Feature\Example)
+ ✔ The application returns a successful response
+
+Example (Tests\Unit\Example)
+ ✔ That true is true
+
+Friend Request Answers (Tests\Feature\FriendRequestAnswers)
+ ✔ Sender sees an accept until they mark it seen
+ ✔ Sender sees a decline and can ask again afterwards
+ ✔ Can ask again even before seeing the decline
+ ✔ Answers are only shown to the sender
+ ✔ New member from an invite sees everyone to befriend
+
+Hub Reactions (Tests\Feature\HubReactions)
+ ✔ One emoji per person and repeats do not add up
+ ✔ Reactions and likes are separate
+ ✔ Only the offered emoji are accepted
+
+Independent Account (Tests\Feature\IndependentAccount)
+ ✔ A teenager on their own gets an independent account and a profile
+ ✔ A parent account is a caregiver with no profile yet
+ ✔ Unknown account type is rejected
+
+Music Genre Tagging (Tests\Feature\MusicGenreTagging)
+ ✔ Sends the measured rhythm and reads back genre and emotions
+ ✔ Works without measurements and drops an unknown genre
+ ✔ Two listens that agree keep the genre and shared emotions first
+ ✔ Two listens that disagree give others
+ ✔ Older genre names map to the merged genres
+ ✔ The genre is a filter tag but not an emotion tag
+
+Music Taste Sync (Tests\Feature\MusicTasteSync)
+ ✔ Sending the same days again replaces them and keeps older ones
+ ✔ Another familys child is not found
+ ✔ A day before from is refused
+
+Music Track Order (Tests\Feature\MusicTrackOrder)
+ ✔ Own tracks come first newest on top
+
+Narrator Voice (Tests\Feature\NarratorVoice)
+ ✔ A child can use either of the two voices only
+ ✔ Saved retired voices move to the nearest of the two
+
+Recommendation (Tests\Feature\Recommendation)
+ ✔ Recommends from the familys own library with a reason
+ ✔ Only your own children
+
+Settings Advice (Tests\Feature\SettingsAdvice)
+ ✔ Recorded choices become tips without ai
+ ✔ Bad signal values are rejected
+
+Settings Advisor (Tests\Unit\SettingsAdvisor)
+ ✔ A child who keeps slowing down gets that speed
+ ✔ Text size and voice choices become tips
+ ✔ Recent choices outweigh old ones
+ ✔ Rare choices are not enough
+ ✔ Struggling suggests slower lit up words and turning by hand
+ ✔ Older sessions without page details still count
+ ✔ Tapping next on every page suggests auto turn
+ ✔ Happy listening gives no tips
+ ✔ Sessions older than the window are ignored
+ ✔ Never more than three tips
+
+Sign Up Without Email (Tests\Feature\SignUpWithoutEmail)
+ ✔ Sign up without email then sign in with name and pin
+ ✔ The same name and pin without email is refused
+
+Starter Library (Tests\Feature\StarterLibrary)
+ ✔ The starters are the fifteen default books
+ ✔ A new account gets its own private copies
+ ✔ Giving again adds nothing and skips books they already have
+ ✔ No demo books means sign up still works
+ ✔ The six old starters are removed everywhere
+
+Tip Learner (Tests\Unit\TipLearner)
+ ✔ Arms name the setting and the direction
+ ✔ Beta draws centre on the belief
+ ✔ Unsure beliefs spread out more than sure ones
+ ✔ A child borrows a little of what everyone learned
+ ✔ Outcomes are judged by a clear margin
+
+Tip Learning (Tests\Feature\TipLearning)
+ ✔ A kind of tip that keeps being dismissed stops coming
+ ✔ An applied tip that helped is learned from
+ ✔ Gemini reviews within the guardrails
+ ✔ Without gemini the learned order is used
+
+OK (115 tests, 860 assertions)

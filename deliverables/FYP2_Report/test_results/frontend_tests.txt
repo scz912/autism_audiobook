@@ -1,108 +1,123 @@
-   Woah! You appear to be trying to run flutter as root.
-   We strongly recommend running the flutter tool without superuser privileges.
-  /
-📎
-00:00 +0: loading frontend/test/audio_safety_test.dart
-00:00 +0: frontend/test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) music is never louder than the ceiling
-00:00 +1: frontend/test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) warns only above the level where music competes with the voice
-00:00 +2: frontend/test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) the recommended level is below the warning and the ceiling
-00:00 +3: frontend/test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) fades last at least 300 ms (NFR5)
-00:00 +4: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
-00:00 +5: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
-00:00 +6: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
-00:00 +7: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
-00:00 +8: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
-00:00 +9: frontend/test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
-00:00 +10: frontend/test/adaptive_layout_test.dart: marquee: long text rests, then scrolls left and loops
-00:01 +11: frontend/test/adaptive_layout_test.dart: marquee: still with reduced motion
-00:01 +12: frontend/test/adaptive_layout_test.dart: two lines: a title that fits sits still
-00:01 +13: frontend/test/adaptive_layout_test.dart: two lines: a 3-line title scrolls up, rests 1.5s at the end, loops
-00:01 +14: frontend/test/adaptive_layout_test.dart: shelf: spheres clear a 48dp button bar (cups: false)
-00:01 +15: frontend/test/adaptive_layout_test.dart: shelf: spheres clear a 48dp button bar (cups: true)
-00:02 +16: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
-00:02 +17: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
-00:03 +18: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
-00:03 +19: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
-00:03 +20: frontend/test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
-00:04 +21: frontend/test/guardian_pin_dialog_test.dart: typing the PIN and tapping Exit does not leave a black screen
-00:05 +22: frontend/test/guardian_pin_dialog_test.dart: typing the PIN and tapping Exit does not leave a black screen
-00:05 +23: frontend/test/guardian_pin_dialog_test.dart: typing the PIN and tapping Exit does not leave a black screen
-00:05 +24: frontend/test/guardian_pin_dialog_test.dart: typing the PIN and tapping Exit does not leave a black screen
-00:05 +25: frontend/test/guardian_pin_dialog_test.dart: back while the PIN is checking does not leave a black screen
-00:05 +26: frontend/test/guardian_pin_dialog_test.dart: a wrong PIN keeps the dialog open
-00:11 +27: frontend/test/widget_test.dart: app builds without crashing
-00:11 +28: frontend/test/widget_test.dart: app builds without crashing
-00:11 +29: frontend/test/widget_test.dart: app builds without crashing
-00:11 +30: frontend/test/widget_test.dart: app builds without crashing
-00:11 +31: frontend/test/widget_test.dart: app builds without crashing
-00:11 +32: frontend/test/widget_test.dart: app builds without crashing
-00:11 +33: frontend/test/widget_test.dart: app builds without crashing
-00:11 +34: frontend/test/widget_test.dart: app builds without crashing
-00:11 +35: frontend/test/widget_test.dart: app builds without crashing
-00:11 +36: frontend/test/widget_test.dart: app builds without crashing
-00:11 +37: frontend/test/widget_test.dart: app builds without crashing
-00:12 +38: frontend/test/widget_test.dart: app builds without crashing
-00:12 +39: frontend/test/widget_test.dart: app builds without crashing
-00:12 +40: frontend/test/widget_test.dart: app builds without crashing
-00:12 +41: frontend/test/widget_test.dart: app builds without crashing
-00:12 +42: frontend/test/widget_test.dart: app builds without crashing
-00:12 +43: frontend/test/widget_test.dart: app builds without crashing
-00:12 +44: frontend/test/widget_test.dart: app builds without crashing
-00:12 +45: frontend/test/widget_test.dart: app builds without crashing
-00:12 +46: frontend/test/widget_test.dart: app builds without crashing
-00:12 +47: frontend/test/widget_test.dart: app builds without crashing
-00:12 +48: frontend/test/widget_test.dart: app builds without crashing
-00:12 +49: frontend/test/widget_test.dart: app builds without crashing
-00:12 +50: frontend/test/widget_test.dart: app builds without crashing
-00:12 +51: frontend/test/widget_test.dart: app builds without crashing
-00:12 +52: frontend/test/widget_test.dart: app builds without crashing
-00:12 +53: frontend/test/widget_test.dart: app builds without crashing
-00:12 +54: frontend/test/widget_test.dart: app builds without crashing
-00:12 +55: frontend/test/widget_test.dart: app builds without crashing
-00:12 +56: frontend/test/widget_test.dart: app builds without crashing
-00:12 +57: frontend/test/widget_test.dart: app builds without crashing
-00:12 +58: frontend/test/widget_test.dart: app builds without crashing
-00:12 +59: frontend/test/widget_test.dart: app builds without crashing
-00:12 +60: frontend/test/widget_test.dart: app builds without crashing
-00:12 +61: frontend/test/widget_test.dart: app builds without crashing
-00:12 +62: frontend/test/widget_test.dart: app builds without crashing
-00:12 +63: frontend/test/widget_test.dart: app builds without crashing
-00:12 +64: frontend/test/widget_test.dart: app builds without crashing
-00:12 +65: frontend/test/widget_test.dart: app builds without crashing
-00:12 +66: frontend/test/widget_test.dart: app builds without crashing
-00:12 +67: frontend/test/widget_test.dart: app builds without crashing
-00:12 +68: frontend/test/widget_test.dart: app builds without crashing
-00:12 +69: frontend/test/widget_test.dart: app builds without crashing
-00:12 +70: frontend/test/widget_test.dart: app builds without crashing
-00:12 +71: frontend/test/widget_test.dart: app builds without crashing
-00:12 +72: frontend/test/widget_test.dart: app builds without crashing
-00:12 +73: frontend/test/widget_test.dart: app builds without crashing
-00:12 +74: frontend/test/widget_test.dart: app builds without crashing
-00:12 +75: frontend/test/widget_test.dart: app builds without crashing
-00:12 +76: frontend/test/widget_test.dart: app builds without crashing
-00:12 +77: frontend/test/widget_test.dart: app builds without crashing
-00:12 +78: frontend/test/widget_test.dart: app builds without crashing
-00:12 +79: frontend/test/widget_test.dart: app builds without crashing
-00:12 +80: frontend/test/widget_test.dart: app builds without crashing
-00:12 +81: frontend/test/widget_test.dart: app builds without crashing
-00:12 +82: frontend/test/widget_test.dart: app builds without crashing
-00:12 +83: frontend/test/widget_test.dart: app builds without crashing
-00:12 +84: frontend/test/music_taste_test.dart: difficulty badge easy, medium and hard are green, yellow and orange
-00:12 +85: frontend/test/music_taste_test.dart: difficulty badge no difficulty: nothing shown
-00:12 +86: frontend/test/music_taste_test.dart: saving genre counts online plays per genre per day, from the first whole day kept
-00:12 +87: frontend/test/music_taste_test.dart: top genre banner every listening genre has a look of its own
-00:12 +88: frontend/test/music_taste_test.dart: top genre banner shows the genre, its line and the plays
-00:12 +89: frontend/test/guide_test.dart: guide blocks the page except the ringed spot it waits for
-00:13 +90: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
-00:13 +91: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
-00:13 +92: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
-00:13 +93: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
-00:13 +94: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
-00:13 +95: frontend/test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
-00:13 +96: frontend/test/guide_test.dart: overlay: Paige, Next and Skip work at 412.0 px
-00:13 +97: frontend/test/guide_test.dart: overlay: Paige, Next and Skip work at 412.0 px
-00:13 +98: frontend/test/guide_test.dart: taskbar shows icons only; names stay for screen readers
-00:14 +99: frontend/test/child_guide_test.dart: first visit: the guide starts, and picking a mood moves it on
-00:15 +100: frontend/test/child_guide_test.dart: a child who has seen it is not shown it again
-00:16 +101: All tests passed!
-DONE
+Frontend tests (flutter test --reporter expanded --concurrency=1).
+Run on 2 Jan 2027 against audiobook_system main at 9772774. Result: 117 tests, all passed.
+
+00:00 +0: test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) music is never louder than the ceiling
+00:00 +1: test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) warns only above the level where music competes with the voice
+00:00 +2: test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) the recommended level is below the warning and the ceiling
+00:00 +3: test/audio_safety_test.dart: AudioSafety (FR5, FR10, NFR5) fades last at least 300 ms (NFR5)
+00:00 +4: test/audio_safety_test.dart: entering Child Mode asks for the PIN with "Start" wording (FR16)
+00:01 +5: test/adaptive_layout_test.dart: wide: buttons sit beside the text
+00:01 +6: test/adaptive_layout_test.dart: narrow: buttons drop under the text, which keeps the width
+00:01 +7: test/adaptive_layout_test.dart: big text stacks sooner
+00:02 +8: test/adaptive_layout_test.dart: buttons still tap after stacking
+00:02 +9: test/adaptive_layout_test.dart: marquee: short text sits still
+00:02 +10: test/adaptive_layout_test.dart: marquee: long text rests, then scrolls left and loops
+00:02 +11: test/adaptive_layout_test.dart: marquee: still with reduced motion
+00:02 +12: test/adaptive_layout_test.dart: two lines: a title that fits sits still
+00:02 +13: test/adaptive_layout_test.dart: two lines: a 3-line title scrolls up, rests 1.5s at the end, loops
+00:02 +14: test/adaptive_layout_test.dart: shelf: spheres clear a 48dp button bar (cups: false)
+00:02 +15: test/adaptive_layout_test.dart: shelf: spheres clear a 48dp button bar (cups: true)
+00:02 +16: test/welcome_page_test.dart: hi -> language -> about -> who -> account at 320.0 px
+00:04 +17: test/welcome_page_test.dart: hi -> language -> about -> who -> account at 412.0 px
+00:04 +18: test/welcome_page_test.dart: Skip jumps to "who"; a parent account asks no age
+00:04 +19: test/welcome_page_test.dart: "Sign in" goes to the login page
+00:05 +20: test/piano_synth_test.dart: each key is audible and stays within range
+00:05 +21: test/piano_synth_test.dart: a recording places notes at their times and lets the last ring
+00:05 +22: test/piano_synth_test.dart: many keys at once are limited instead of clipping
+00:06 +23: test/piano_synth_test.dart: WAV header describes 16-bit mono at the synth rate
+00:06 +24: test/community_model_test.dart: a community is read from the server with its owner flag and size
+00:06 +25: test/community_model_test.dart: missing fields fall back safely
+00:06 +26: test/community_model_test.dart: an invite code knows which community it belongs to
+00:07 +27: test/guardian_pin_dialog_test.dart: typing the PIN and tapping Exit does not leave a black screen
+00:08 +28: test/guardian_pin_dialog_test.dart: back while the PIN is checking does not leave a black screen
+00:08 +29: test/guardian_pin_dialog_test.dart: a wrong PIN keeps the dialog open
+00:09 +30: test/widget_test.dart: app builds without crashing
+00:10 +31: test/music_taste_test.dart: catalogue genre -> listening genre Hip-Hop/Rap -> hiphop
+00:10 +32: test/music_taste_test.dart: catalogue genre -> listening genre K-Pop -> kpop
+00:10 +33: test/music_taste_test.dart: catalogue genre -> listening genre Pop -> pop
+00:10 +34: test/music_taste_test.dart: catalogue genre -> listening genre Malaysian Pop -> pop
+00:10 +35: test/music_taste_test.dart: catalogue genre -> listening genre Mandopop -> pop
+00:10 +36: test/music_taste_test.dart: catalogue genre -> listening genre Alternative -> rock
+00:10 +37: test/music_taste_test.dart: catalogue genre -> listening genre Soundtrack -> soundtrack
+00:10 +38: test/music_taste_test.dart: catalogue genre -> listening genre Singer/Songwriter -> folk
+00:10 +39: test/music_taste_test.dart: catalogue genre -> listening genre New Age -> ambient
+00:10 +40: test/music_taste_test.dart: catalogue genre -> listening genre Children's Music -> children
+00:10 +41: test/music_taste_test.dart: catalogue genre -> listening genre R&B/Soul -> rnb
+00:10 +42: test/music_taste_test.dart: catalogue genre -> listening genre Dance -> dance
+00:10 +43: test/music_taste_test.dart: catalogue genre -> listening genre Electronic -> electronic
+00:10 +44: test/music_taste_test.dart: catalogue genre -> listening genre Worldwide -> world
+00:10 +45: test/music_taste_test.dart: catalogue genre -> listening genre Christian & Gospel -> religious
+00:10 +46: test/music_taste_test.dart: catalogue genre -> listening genre not music -> nothing
+00:10 +47: test/music_taste_test.dart: catalogue genre -> listening genre every listening genre has an affinity row
+00:10 +48: test/music_taste_test.dart: YouTube titles -> song and artist artist - song (official video), VEVO channel
+00:10 +49: test/music_taste_test.dart: YouTube titles -> song and artist YouTube Music: title and "- Topic" channel
+00:10 +50: test/music_taste_test.dart: YouTube titles -> song and artist Japanese "Song / Artist" with an 【MV】 tag
+00:10 +51: test/music_taste_test.dart: YouTube titles -> song and artist Chinese song name in 【】, bilingual artist and title
+00:10 +52: test/music_taste_test.dart: YouTube titles -> song and artist Japanese song name in 「」
+00:10 +53: test/music_taste_test.dart: YouTube titles -> song and artist K-pop: Artist 'Song' on a label channel
+00:10 +54: test/music_taste_test.dart: YouTube titles -> song and artist K-pop: Latin name kept from "한글 (Latin)", M/V dropped
+00:10 +55: test/music_taste_test.dart: YouTube titles -> song and artist K-pop: " _ " separator, channel in brackets
+00:10 +56: test/music_taste_test.dart: YouTube titles -> song and artist apostrophes in English names are not quotes
+00:10 +57: test/music_taste_test.dart: YouTube titles -> song and artist the catalogue store follows the title script
+00:10 +58: test/music_taste_test.dart: YouTube titles -> song and artist extras after " | " are dropped
+00:10 +59: test/music_taste_test.dart: YouTube titles -> song and artist a compilation names its genre in words
+00:10 +60: test/music_taste_test.dart: YouTube titles -> song and artist lyrics and featuring are dropped
+00:10 +61: test/music_taste_test.dart: songs of unknown genre (Others) anything in YouTube Music is a song
+00:10 +62: test/music_taste_test.dart: songs of unknown genre (Others) a YouTube video that says it is a song
+00:10 +63: test/music_taste_test.dart: songs of unknown genre (Others) other YouTube videos are not
+00:10 +64: test/music_taste_test.dart: songs of unknown genre (Others) Others is shown on the card but never takes a top place
+00:10 +65: test/music_taste_test.dart: YouTube titles translated to English the title is read, and the channel points to the Japanese store
+00:10 +66: test/music_taste_test.dart: YouTube titles translated to English not for titles already in their own script, or Latin channels
+00:10 +67: test/music_taste_test.dart: YouTube titles translated to English channel extras are dropped
+00:10 +68: test/music_taste_test.dart: YouTube titles translated to English the genre comes from the channel's own song, not karaoke or others
+00:10 +69: test/music_taste_test.dart: catalogue results across scripts Korean title, English catalogue name, same artist
+00:11 +70: test/music_taste_test.dart: catalogue results across scripts simplified title, traditional catalogue name
+00:11 +71: test/music_taste_test.dart: catalogue results across scripts a Korean title with an unrelated top result is not trusted
+00:11 +72: test/music_taste_test.dart: catalogue results across scripts karaoke versions never win; the English name in brackets matches
+00:11 +73: test/music_taste_test.dart: catalogue results across scripts 『song | artist』 cover, with a " | " inside the brackets
+00:11 +74: test/music_taste_test.dart: catalogue results across scripts Japanese "song - artist / cover singer"
+00:11 +75: test/music_taste_test.dart: catalogue results across scripts title-only search: same title, one genre
+00:11 +76: test/music_taste_test.dart: catalogue results across scripts title-only search: a vague title across genres is not trusted
+00:11 +77: test/music_taste_test.dart: catalogue results across scripts the song found under a genre we cannot place is Others
+00:11 +78: test/music_taste_test.dart: catalogue results across scripts a karaoke version of the song is not the song, so not Others
+00:11 +79: test/music_taste_test.dart: catalogue results across scripts English titles still need shared words
+00:11 +80: test/music_taste_test.dart: trusting a catalogue result the same song passes
+00:11 +81: test/music_taste_test.dart: trusting a catalogue result a cat video does not match a random song
+00:11 +82: test/music_taste_test.dart: recommender (no AI) top genres: three most played, as shares
+00:11 +83: test/music_taste_test.dart: recommender (no AI) taste and a calm mood together
+00:11 +84: test/music_taste_test.dart: recommender (no AI) no mood today: taste alone
+00:11 +85: test/music_taste_test.dart: recommender (no AI) no music, still being made, or Others never win on taste
+00:11 +86: test/music_taste_test.dart: recommender (no AI) a clashing emotion lowers the mood fit
+00:11 +87: test/music_taste_test.dart: difficulty badge easy, medium and hard are green, yellow and orange
+00:11 +88: test/music_taste_test.dart: difficulty badge no difficulty: nothing shown
+00:11 +89: test/music_taste_test.dart: saving genre counts online plays per genre per day, from the first whole day kept
+00:11 +90: test/music_taste_test.dart: top genre banner every listening genre has a look of its own
+00:11 +91: test/music_taste_test.dart: top genre banner shows the genre, its line and the plays
+00:12 +92: test/guide_test.dart: guide blocks the page except the ringed spot it waits for
+00:12 +93: test/guide_test.dart: GuideController opens each step's tab and finishes after the last
+00:12 +94: test/guide_test.dart: GuideController a waiting step moves on only for its own event
+00:12 +95: test/guide_test.dart: GuideController skip ends the guide at once
+00:12 +96: test/guide_test.dart: GuideController remembers a finished guide per key
+00:12 +97: test/guide_test.dart: overlay: Paige, Next and Skip work at 320.0 px
+00:12 +98: test/guide_test.dart: overlay: Paige, Next and Skip work at 412.0 px
+00:13 +99: test/guide_test.dart: taskbar shows icons only; names stay for screen readers
+00:13 +100: test/whole_words_text_test.dart: shrinks a word that would not fit, so it is never split
+00:14 +101: test/whole_words_text_test.dart: leaves text alone when every word fits
+00:14 +102: test/quran_pack_test.dart: (setUpAll)
+00:14 +102: test/quran_pack_test.dart: bundled manifest lists all 114 chapters in order, with 6236 verses in total
+00:14 +103: test/quran_pack_test.dart: bundled manifest every chapter has a name, a download file and a size
+00:14 +104: test/quran_pack_test.dart: bundled manifest every chapter points at a nature element that exists
+00:14 +105: test/quran_pack_test.dart: bundled manifest every element GIF has an English and Malay name and its licence
+00:14 +106: test/quran_pack_test.dart: bundled manifest the pack downloads over HTTPS and credits its sources
+00:14 +107: test/quran_pack_test.dart: bundled manifest the full download size adds up every chapter and every GIF
+00:14 +108: test/quran_pack_test.dart: chapter names and search there is a Malay meaning for every chapter
+00:14 +109: test/quran_pack_test.dart: chapter names and search the meaning follows the app language
+00:14 +110: test/quran_pack_test.dart: chapter names and search search finds a chapter by number, name or meaning
+00:14 +111: test/quran_pack_test.dart: parsing a chapter element chosen by theme is marked as such
+00:14 +112: test/quran_pack_test.dart: parsing a downloaded chapter reads its verses and Bismillah clip
+00:14 +113: test/quran_pack_test.dart: parsing a chapter with no Bismillah or broken entries does not crash
+00:14 +114: test/quran_pack_test.dart: parsing a broken manifest gives empty lists instead of crashing
+00:14 +115: test/quran_pack_test.dart: (tearDownAll)
+00:15 +115: test/child_guide_test.dart: first visit: the guide starts, and picking a mood moves it on
+00:16 +116: test/child_guide_test.dart: a child who has seen it is not shown it again
+00:16 +117: All tests passed!

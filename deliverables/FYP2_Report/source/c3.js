@@ -558,12 +558,12 @@ function appendix() {
   add(H2('Appendix D: Collaboration Letter'));
   add(P('https://drive.google.com/drive/folders/1nfV9x0o46KqdMiSvi-Kcm76ehFzcoHT5?usp=drive_link', { align: d.AlignmentType.LEFT }));
   add(H2('Appendix E: Automated Test Run Output'));
-  add(P('Final lines of the backend test run (php artisan test, 19 December 2026):', { align: d.AlignmentType.LEFT }));
-  add(code(['PASS  Tests\\Feature\\TipLearningTest', '  ✓ a kind of tip that keeps being dismissed stops coming', '  ✓ an applied tip that helped is learned from', '  ✓ gemini reviews within the guardrails', '  ✓ without gemini the learned order is used', '', 'Tests:    108 passed (798 assertions)']));
+  add(P('Final lines of the backend test run (php artisan test --testdox, 2 January 2027):', { align: d.AlignmentType.LEFT }));
+  add(code(['Communities (Tests\\Feature\\Communities)', ' ✔ Starting a community makes you its owner', ' ✔ Two families who start their own communities do not see each other', ' ✔ An invite code lets a family into that community only', ' ✔ A code works once and not for yourself', ' ✔ Outsiders cannot reach posts people or books', ' ✔ Leaving a community', ' ✔ Members list shows the owner first', '...', 'OK (115 tests, 860 assertions)']));
   add(P(' ', { after: 120 }));
-  add(P('Final line of the frontend test run (flutter test, 19 December 2026):', { align: d.AlignmentType.LEFT }));
-  add(code(['00:16 +101: All tests passed!']));
-  add(P('The run on 2 January 2027 added the 13 Al-Quran pack tests (quran_pack_test). The final run the same day added the private community tests (7 in CommunitiesTest and 3 in community_model_test), and all 117 frontend tests and all 115 backend tests (860 assertions) passed, 232 in total.', { align: d.AlignmentType.LEFT }));
+  add(P('Final lines of the frontend test run (flutter test, 2 January 2027):', { align: d.AlignmentType.LEFT }));
+  add(code(['00:16 +116: test/child_guide_test.dart: a child who has seen it is not shown it again', '00:16 +117: All tests passed!']));
+  add(P('Compared with the 19 December 2026 run (108 backend and 101 frontend tests), the 2 January 2027 runs added the 13 Al-Quran pack tests (quran_pack_test) and the private community tests (7 in CommunitiesTest and 3 in community_model_test). All 117 frontend tests and all 115 backend tests (860 assertions) passed, 232 in total. The full test lists are in backend_tests.txt and frontend_tests.txt.', { align: d.AlignmentType.LEFT }));
   add(P(' ', { after: 120 }));
   add(P('The full outputs are saved as backend_tests.txt and frontend_tests.txt next to this report.', { align: d.AlignmentType.LEFT }));
   add(H2('Appendix F: Consent and Privacy Note for the UAT'));
